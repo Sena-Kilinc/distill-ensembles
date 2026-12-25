@@ -31,6 +31,8 @@ Ayrıntılı tablolar `results/main_table.csv` ve `results/claims.csv` dosyalar�
 Bütün işi tek bir dizüstü bilgisayarda yaptım: NVIDIA RTX 5080 Laptop GPU (16 GB), Windows, Python sanal ortamı uv ile. vLLM kullanmadım, üretim Hugging Face transformers ile yapılıyor.
 
 ```
+git clone https://github.com/Sena-Kilinc/distill-ensembles.git
+cd distill-ensembles
 uv venv
 .venv\Scripts\activate
 uv pip install torch --index-url https://download.pytorch.org/whl/cu128
