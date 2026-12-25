@@ -1,5 +1,5 @@
 # Hugging Face transformers ile toplu üretim. Ayrı bir süreçte çalışır; bitince GPU belleği tamamen boşalır.
-# Yarıda kalırsa (kapanma, hata) aynı komut tekrar çalıştırıldığında kaldığı yerden devam eder.
+# Yarıda kalırsa (kapanma, hata) aynı komutu tekrar çalıştır: kaldığı yerden devam eder.
 import argparse, json, os, time
 import torch
 from transformers import (AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig, GenerationConfig,
@@ -21,8 +21,8 @@ ap.add_argument("--quorum", type=float, default=1.0)     # 0.95: grubun %95'i bi
 ap.add_argument("--seed", type=int, default=42)
 a = ap.parse_args()
 torch.manual_seed(a.seed)
-# VRAM'in en fazla %85'i kullanılır. Windows, VRAM dolunca hata vermek yerine sistem RAM'ine taşıyor ve
-# üretim kat kat yavaşlıyor; bu sınırla taşma yerine bellek hatası alınır ve batch kendiliğinden küçülür.
+# Worker VRAM'in en fazla %85'ini kullanır. Windows, VRAM dolunca hata vermek yerine sistem RAM'ine taşıyor ve
+# üretim kat kat yavaşlıyor; bu sınır taşma yerine bellek hatası verdirir ve batch kendiliğinden küçülür.
 torch.cuda.set_per_process_memory_fraction(0.85)
 STOP = "\nProblem:"
 
@@ -32,7 +32,7 @@ tok.padding_side = "left"
 if tok.pad_token is None:
     tok.pad_token = tok.eos_token
 
-# Bütün modeller (Qwen3, Phi-4-mini, SmolLM3, OLMo-3) transformers'ın içinde var; depodaki özel kod kullanılmaz.
+# Bütün modeller (Qwen3, Phi-4-mini, SmolLM3, OLMo-3) transformers'ın içinde var; depodaki özel koda gerek yok.
 kw = dict(dtype=torch.bfloat16, device_map="cuda")
 if a.quantization == "bitsandbytes":
     kw["quantization_config"] = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
@@ -40,13 +40,13 @@ if a.quantization == "bitsandbytes":
                                                    bnb_4bit_use_double_quant=True)
 model = AutoModelForCausalLM.from_pretrained(a.model, **kw).eval()
 
-# Üretim ayarları her modelde aynı olsun diye modelin kendi varsayılanları yerine açıkça tanımlanır.
+# Üretim ayarlarını her modelde aynı tutmak için modelin kendi varsayılanları yerine açıkça veriyorum.
 eos = model.generation_config.eos_token_id or tok.eos_token_id
 EOS_IDS = torch.tensor(eos if isinstance(eos, list) else [eos], device="cuda")
 
 class StopWhenMostDone(StoppingCriteria):
     # Gruptaki bütün diziler en uzun dizi bitene kadar bekler. Dizilerin %95'i bitince kalan uzun
-    # çözümler kesilir: bunlar neredeyse hep yanlış ve "length" olarak işaretlenip zaten kullanılmaz.
+    # çözümleri worker keser: bunlar neredeyse hep yanlış, "length" etiketi aldıkları için de eğitime girmez.
     def __init__(self, n_seq):
         self.done = torch.zeros(n_seq, dtype=torch.bool, device="cuda")
     def __call__(self, input_ids, scores, **kw):
@@ -123,7 +123,7 @@ def run(out_path):
             f.flush()
             i += len(batch)
             el = time.time() - t0
-            # Uzun sorular önce işlendiği için kalan süre tahmini başta karamsardır, zamanla düşer.
+            # Worker uzun soruları önce işlediği için kalan süre tahmini başta karamsardır, zamanla düşer.
             print(f"{i}/{len(todo)} soru | {made / el:.0f} token/sn | kalan ~{el / i * (len(todo) - i) / 60:.0f} dk", flush=True)
     os.replace(part, out_path)
     print("yazıldı:", out_path, flush=True)
