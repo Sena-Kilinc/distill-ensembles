@@ -1,0 +1,3954 @@
+qid,sample,text,correct,level,source
+nm-5150,0,"To determine the correct statements, we will analyze each condition using the Law of Sines and the properties of triangles.
+
+A: Given $b=19$, $A=45^{\circ}$, $C=30^{\circ}$, we find $B=105^{\circ}$. Using the Law of Sines:
+\[
+\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}
+\]
+\[
+\frac{a}{\sin 45^{\circ}} = \frac{19}{\sin 105^{\circ}}
+\]
+\[
+a = 19 \cdot \frac{\sin 45^{\circ}}{\sin 105^{\circ}} = 19 \cdot \frac{\frac{\sqrt{2}}{2}}{\frac{\sqrt{6} + \sqrt{2}}{4}} = 19 \cdot \frac{2\sqrt{2}}{\sqrt{6} + \sqrt{2}} = 19 \cdot \frac{2\sqrt{2}(\sqrt{6} - \sqrt{2})}{4} = 19 \cdot \frac{\sqrt{12} - 2}{2} = 19 \cdot \frac{2\sqrt{3} - 2}{2} = 19(\sqrt{3} - 1)
+\]
+This gives us two possible values for $a$ because $B$ can be either $105^{\circ}$ or $75^{\circ}$, leading to two possible triangles. Thus, statement A is correct.
+
+B: Given $a=\sqrt{3}$, $b=2\sqrt{2}$, $A=45^{\circ}$, we use the Law of Sines:
+\[
+\frac{\sqrt{3}}{\sin 45^{\circ}} = \frac{2\sqrt{2}}{\sin B}
+\]
+\[
+\frac{\sqrt{3}}{\frac{\sqrt{2}}{2}} = \frac{2\sqrt{2}}{\sin B}
+\]
+\[
+\frac{2\sqrt{3}}{\sqrt{2}} = \frac{2\sqrt{2}}{\sin B}
+\]
+\[
+\sqrt{6} = \frac{2\sqrt{2}}{\sin B}
+\]
+\[
+\sin B = \frac{2\sqrt{2}}{\sqrt{6}} = \frac{2\sqrt{2}}{\sqrt{6}} \cdot \frac{\sqrt{6}}{\sqrt{6}} = \frac{2\sqrt{12}}{6} = \frac{4\sqrt{3}}{6} = \frac{2\sqrt{3}}{3}
+\]
+This gives us two possible values for $B$ because $\sin B$ can be either $\frac{2\sqrt{3}}{3}$ or $\frac{2\sqrt{3}}{3}$, leading to two possible triangles. Thus, statement B is correct.
+
+C: Given $a=3$, $b=2\sqrt{2}$, $A=45^{\circ}$, we use the Law of Sines:
+\[
+\frac{3}{\sin 45^{\circ}} = \frac{2\sqrt{2}}{\sin B}
+\]
+\[
+\frac{3}{\frac{\sqrt{2}}{2}} = \frac{2\sqrt{2}}",False,,cn_k12
+nm-5005,0,"First, calculate the weighted score for each subject by multiplying the marks by their respective weightages.
+
+English: 76 * 2 = 152
+Mathematics: 65 * 3 = 195
+Physics: 82 * 2 = 164
+Chemistry: 67 * 1 = 67
+Biology: 85 * 2 = 170
+History: 92 * 1 = 92
+Geography: 58 * 1 = 58
+
+Next, sum these weighted scores: 152 + 195 + 164 + 67 + 170 + 92 + 58 = 908
+
+Then, sum the weightages: 2 + 3 + 2 + 1 + 2 + 1 + 1 = 12
+
+Finally, calculate the weighted average by dividing the total weighted score by the total weightage: 908 / 12 = 75.67
+
+The weighted average score is \boxed{75.67}.",False,,orca_math
+nm-5041,0,"First, observe the function \( f(x) = \sin\left(\frac{5\pi}{3}x + \frac{\pi}{6}\right) + \frac{3x}{2x-1} \).
+
+We need to evaluate the sum \( f\left(\frac{1}{2016}\right) + f\left(\frac{3}{2016}\right) + f\left(\frac{5}{2016}\right) + f\left(\frac{7}{2016}\right) + \ldots + f\left(\frac{2015}{2016}\right) \).
+
+Notice that the arguments of the sine function are in the form \( \frac{5\pi}{3}x + \frac{\pi}{6} \). For \( x = \frac{1}{2016}, \frac{3}{2016}, \frac{5}{2016}, \ldots, \frac{2015}{2016} \), the arguments are \( \frac{5\pi}{3} \cdot \frac{1}{2016} + \frac{\pi}{6} \), \( \frac{5\pi}{3} \cdot \frac{3}{2016} + \frac{\pi}{6} \), \( \frac{5\pi}{3} \cdot \frac{5}{2016} + \frac{\pi}{6} \), and so on.
+
+The sine function is periodic with period \( 2\pi \), so \( \sin\left(\frac{5\pi}{3}x + \frac{\pi}{6}\right) \) will repeat every \( \frac{2\pi}{\frac{5\pi}{3}} = \frac{6}{5} \) units. However, since we are summing over a symmetric interval around zero, the sine function will cancel out due to symmetry.
+
+Next, consider the rational function \( \frac{3x}{2x-1} \). This function is not periodic, but it is symmetric around \( x = \frac{1}{2} \). The sum of this function over symmetric intervals around \( x = \frac{1}{2} \) will also cancel out.
+
+Thus, the sum of \( f\left(\frac{1}{2016}\right) + f\left(\frac{3}{2016}\right) + f\left(\frac{5}{2016}\right) + f\left(\frac{7}{2016}\right) + \ldots + f\left(\frac{2015}{2016}\right) \) will be zero.
+
+Therefore, the final answer is \(\boxed{0}\).",False,,cn_k12
+nm-5183,0,"First, we use the given equation \(a + 2b = c \cos B + \sqrt{3} c \sin B\). By the Law of Cosines, we know \(c \cos B = a - b \cos C\) and \(c \sin B = b \sin C\). Substituting these into the equation, we get:
+
+\[a + 2b = a - b \cos C + \sqrt{3} b \sin C\]
+
+Simplifying, we find:
+
+\[2b = -b \cos C + \sqrt{3} b \sin C\]
+
+Dividing by \(b\):
+
+\[2 = -\cos C + \sqrt{3} \sin C\]
+
+Rearranging, we get:
+
+\[\sqrt{3} \sin C - \cos C = 2\]
+
+We recognize this as a form of the sine addition formula. Let \(\sin C = x\) and \(\cos C = y\). Then:
+
+\[\sqrt{3} x - y = 2\]
+
+We also know that \(x^2 + y^2 = 1\). Solving these equations simultaneously, we find:
+
+\[y = \sqrt{3} x - 2\]
+
+Substituting into \(x^2 + y^2 = 1\):
+
+\[x^2 + (\sqrt{3} x - 2)^2 = 1\]
+
+Expanding and simplifying:
+
+\[x^2 + 3x^2 - 4\sqrt{3} x + 4 = 1\]
+
+\[4x^2 - 4\sqrt{3} x + 3 = 0\]
+
+Solving this quadratic equation using the quadratic formula \(x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}\):
+
+\[x = \frac{4\sqrt{3} \pm \sqrt{(4\sqrt{3})^2 - 4 \cdot 4 \cdot 3}}{2 \cdot 4}\]
+
+\[x = \frac{4\sqrt{3} \pm \sqrt{48 - 48}}{8}\]
+
+\[x = \frac{4\sqrt{3}}{8} = \frac{\sqrt{3}}{2}\]
+
+Thus, \(\sin C = \frac{\sqrt{3}}{2}\) and \(\cos C = \frac{1}{2}\). Therefore, \(\angle C = 60^\circ\).
+
+Next, we find the area of the incircle. The semiperimeter \(s\) of \(\triangle ABC\) is given by:
+
+\[s = \frac{a + b + c}{2}\]
+
+Using the angle bisector theorem, we know \(BD = \frac{35}{4}\) and \(AD = \frac{21}{4}\). Thus, \(AB = BD + AD = \frac{35}{4} + \frac{21}{4} = 14\).
+
+Using the angle bisector length formula:
+
+\[BD = \frac{2ac}{a + c}\]
+
+\[14 = \frac{2ac}{a + c}\]
+
+Solving for \(a\) and \(c\), we find \(a = 7\) and \(c = 7\). The area \(K\) of \(\triangle ABC\) is:
+
+\[K = \frac{1}{2}ab \sin C = \frac{1}{2} \cdot 7 \cdot 7 \cdot \frac{\sqrt{3}}{2} = \",False,,cn_k12
+nm-5102,0,"First, find the total number of parts in the ratio: 5 + 15 + 9 + 1 = 30 parts.
+
+Next, determine the fraction of master's students in the total: 9/30.
+
+Then, calculate the number of master's students in the sample: (9/30) * 120 = 36.
+
+So, the number of master's students that need to be sampled is \boxed{36}.",True,,cn_k12
+nm-5179,0,"1. On Monday, Buddy has 100 baseball cards.
+2. On Tuesday, he loses 30% of his cards: 100 * 0.30 = 30 cards lost, so 100 - 30 = 70 cards remaining.
+3. On Wednesday, he gains 20% of the remaining cards from Tuesday: 70 * 0.20 = 14 cards gained, so 70 + 14 = 84 cards.
+4. On Thursday, he loses a quarter of the cards he had on Wednesday: 84 / 4 = 21 cards lost, so 84 - 21 = 63 cards remaining.
+5. On Friday, he buys one-third of the cards he had on Thursday: 63 / 3 = 21 cards bought, so 63 + 21 = 84 cards.
+6. On Saturday, he wins cards equal to twice the total of cards he had on Friday: 84 * 2 = 168 cards.
+7. Therefore, Buddy has 168 baseball cards on Saturday.
+
+\boxed{168}",False,,orca_math
+nm-5019,0,"Nathan and his parents have 4 pairs of shoes, 4 pairs of socks, 4 mobiles, and 4 umbrellas, totaling 16 objects. Nathan and his dad also have 2 pairs of gloves, totaling 2 objects. Therefore, the total number of objects is 16 + 2 = 18 objects. Each object costs 11 dollars, so the total cost is 18 * 11 = 198 dollars. The final answer is \boxed{198}.",False,,orca_math
+nm-5161,0,"First, determine the total number of four-digit numbers formed by the digits 0, 1, 2, ..., 9. There are 9 choices for the first digit (1-9) and 10 choices for each of the remaining three digits (0-9), giving us a total of 9 * 10^3 = 9000 four-digit numbers.
+
+Next, calculate the probability of a four-digit number being an ""optimal number."" A four-digit number is optimal if it contains an even number of the digit 8. We can count the favorable outcomes by considering the cases where the number of 8s is 0, 2, or 4.
+
+1. Numbers with 0 eights: There are 9 choices for the first digit (1-9) and 10 choices for each of the remaining three digits (0-9), giving us 9 * 10^3 = 9000 such numbers.
+2. Numbers with 2 eights: Choose 2 positions out of 4 for the 8s, which can be done in C(4,2) = 6 ways. The remaining two digits can be any of the 9 non-8 digits, giving us 9^2 = 81 choices for each pair of positions. Thus, there are 6 * 81 = 486 such numbers.
+3. Numbers with 4 eights: Choose 4 positions out of 4 for the 8s, which can be done in C(4,4) = 1 way. The remaining digit can be any of the 9 non-8 digits, giving us 9 choices. Thus, there are 1 * 9 = 9 such numbers.
+
+Adding these, the total number of optimal numbers is 9000 + 486 + 9 = 9495.
+
+The probability of selecting an optimal number is then 9495 / 9000 = 1999 / 1800.
+
+Since we are selecting 10 numbers, the expected number of optimal numbers, E(X), is 10 * (1999 / 1800) = 10 * 1.110555... ≈ 11.10555...
+
+Thus, the expected number of optimal numbers selected is approximately 11.10555...
+
+\boxed{11.10555...}",False,,cn_k12
+nm-5176,0,"First, calculate the total sales for the six months needed to achieve an average of Rs. 7500.
+
+Total sales needed = 7500 * 6 = Rs. 45000
+
+Next, sum the sales for the first five months.
+
+Sales for first five months = 7435 + 7927 + 7855 + 7562 + 5991 = Rs. 36770
+
+Subtract this sum from the total sales needed to find the sale in the fourth month.
+
+Sale in the fourth month = 45000 - 36770 = Rs. 8230
+
+So, the sale in the fourth month was \boxed{8230}.",True,,orca_math
+nm-5181,0,"Junior has 16 rabbits and each rabbit gets 3 toys, so he needs a total of 16 * 3 = 48 toys.
+
+On Monday, he bought 6 toys. On Friday, he bought four times as many toys as he did on Monday, which is 4 * 6 = 24 toys.
+
+On the next day, he bought half as many toys as he did on Wednesday. Let's call the number of toys bought on Wednesday W. Then, he bought W/2 toys on the next day.
+
+The total number of toys bought is 6 (Monday) + W (Wednesday) + W/2 (next day) + 24 (Friday) = 48.
+
+Combining the terms, we get 6 + W + W/2 + 24 = 48.
+
+Simplifying, we get 30 + 1.5W = 48.
+
+Subtracting 30 from both sides, we get 1.5W = 18.
+
+Dividing by 1.5, we get W = 12.
+
+So, Junior bought 12 toys on Wednesday.
+
+The ratio of the number of toys bought on Wednesday to the number of toys bought on Monday is 12 / 6 = 2.
+
+The final answer is \boxed{2}.",True,,orca_math
+nm-5190,0,"Let's denote the amounts received by the three guys as \( A \), \( B \), and \( C \) such that \( A \leq B \leq C \). The condition given is that no one can receive an amount within 30% of another's amount, which translates to:
+
+\[ B \leq 1.3A \]
+\[ C \leq 1.3B \]
+
+We are also given that the smallest possible range between the highest and lowest amounts is $10000, so:
+
+\[ C - A = 10000 \]
+
+We need to find the smallest possible value for \( A \) that satisfies these conditions. Let's start by assuming \( A = x \). Then:
+
+\[ B \leq 1.3x \]
+\[ C \leq 1.3B \leq 1.3(1.3x) = 1.69x \]
+
+Since \( C - A = 10000 \):
+
+\[ 1.69x - x = 10000 \]
+\[ 0.69x = 10000 \]
+\[ x = \frac{10000}{0.69} \approx 14492.75 \]
+
+Rounding to the nearest dollar, we get:
+
+\[ A \approx 14493 \]
+
+Thus, the amount one of the guys received is:
+
+\boxed{14493}",True,,orca_math
+nm-5044,0,"First, we start with the given recurrence relation: \(a_n + 2a_{102-n} = 3 \cdot 2^n\).
+
+1. For \(n = 1\):
+   \[
+   a_1 + 2a_{101} = 3 \cdot 2^1 \implies -2^{101} + 2a_{101} = 6 \implies 2a_{101} = 6 + 2^{101} \implies a_{101} = 3 + 2^{100}
+   \]
+
+2. For \(n = 2\):
+   \[
+   a_2 + 2a_{100} = 3 \cdot 2^2 \implies a_2 + 2a_{100} = 12
+   \]
+
+3. For \(n = 3\):
+   \[
+   a_3 + 2a_{99} = 3 \cdot 2^3 \implies a_3 + 2a_{99} = 24
+   \]
+
+4. For \(n = 4\):
+   \[
+   a_4 + 2a_{98} = 3 \cdot 2^4 \implies a_4 + 2a_{98} = 48
+   \]
+
+5. For \(n = 5\):
+   \[
+   a_5 + 2a_{97} = 3 \cdot 2^5 \implies a_5 + 2a_{97} = 96
+   \]
+
+6. For \(n = 6\):
+   \[
+   a_6 + 2a_{96} = 3 \cdot 2^6 \implies a_6 + 2a_{96} = 192
+   \]
+
+7. For \(n = 7\):
+   \[
+   a_7 + 2a_{95} = 3 \cdot 2^7 \implies a_7 + 2a_{95} = 384
+   \]
+
+8. For \(n = 8\):
+   \[
+   a_8 + 2a_{94} = 3 \cdot 2^8 \implies a_8 + 2a_{94} = 768
+   \]
+
+9. For \(n = 9\):
+   \[
+   a_9 + 2a_{93} = 3 \cdot 2^9 \implies a_9 + 2a_{93} = 1536
+   \]
+
+10. For \(n = 10\):
+    \[
+    a_{10} + 2a_{92} = 3 \cdot 2^{10} \implies a_{10} + 2a_{92} = 3072
+    \]
+
+11. For \(n = 11\):
+    \[
+    a_{11} + 2a_{91} = 3 \cdot 2^{11} \implies a_{11} + 2a_{91} = 6144
+    \]
+
+12. For \(n = 12\):
+    \[
+    a_{12} + 2a_{90} = 3 \cdot 2^{12} \implies a_{1",False,,cn_k12
+nm-5063,0,"To solve this problem, we need to find the number of permutations of the set \(\{1, 2, \ldots, 10\}\) that satisfy the condition \(x_m + m \leq x_n + n\) for all \(1 \leq m < n \leq 10\).
+
+1. Consider the inequality \(x_m + m \leq x_n + n\). Rearrange it to \(x_m - x_n \leq n - m\).
+2. This inequality must hold for all pairs \(m, n\) with \(1 \leq m < n \leq 10\).
+3. To satisfy this, the values of \(x_m\) must be such that the difference \(x_m - x_n\) is always less than or equal to \(n - m\).
+4. This implies that the values of \(x_m\) must be non-decreasing, i.e., \(x_1 \leq x_2 \leq \cdots \leq x_{10}\).
+5. The only permutation that satisfies this condition is the identity permutation, where \(x_m = m\) for all \(m\).
+6. There is only one such permutation.
+
+Thus, the number of different permutations that satisfy the given condition is \(\boxed{1}\).",False,,cn_k12
+nm-5175,0,"Let's denote the payment in the first year as \( x \).
+
+The second year's payment is \( x + 2 \).
+The third year's payment is \( (x + 2) + 3 = x + 5 \).
+The fourth year's payment is \( (x + 5) + 4 = x + 9 \).
+
+The total payments over the four years are:
+\[ x + (x + 2) + (x + 5) + (x + 9) = 4x + 16 \]
+
+We know the total payments to date is Rs. 96:
+\[ 4x + 16 = 96 \]
+
+Solving for \( x \):
+\[ 4x = 96 - 16 \]
+\[ 4x = 80 \]
+\[ x = 20 \]
+
+So, the payment in the first year was \( \boxed{20} \).",True,,orca_math
+nm-5092,0,"First, expand the given dot product: $(\overrightarrow {a} + \overrightarrow {b}) \cdot (\overrightarrow {a} - 2\overrightarrow {b}) = \overrightarrow {a} \cdot \overrightarrow {a} - 2\overrightarrow {a} \cdot \overrightarrow {b} + \overrightarrow {b} \cdot \overrightarrow {a} - 2\overrightarrow {b} \cdot \overrightarrow {b}$.
+
+Since $\overrightarrow {a} \cdot \overrightarrow {b} = \overrightarrow {b} \cdot \overrightarrow {a}$, this simplifies to: $\overrightarrow {a} \cdot \overrightarrow {a} - \overrightarrow {a} \cdot \overrightarrow {b} - 2\overrightarrow {b} \cdot \overrightarrow {b} = 0$.
+
+Given $\overrightarrow {a} \cdot \overrightarrow {a} = 2^2 = 4$ and $\overrightarrow {a} \cdot \overrightarrow {b} = |\overrightarrow {a}| |\overrightarrow {b}| \cos(120^\circ) = 2 \cdot |\overrightarrow {b}| \cdot (-1/2) = -|\overrightarrow {b}|$, we substitute these into the equation:
+
+$4 - (-|\overrightarrow {b}|) - 2\overrightarrow {b} \cdot \overrightarrow {b} = 0 \implies 4 + |\overrightarrow {b}| - 2\overrightarrow {b} \cdot \overrightarrow {b} = 0$.
+
+Let $|\overrightarrow {b}| = b$. Then, $4 + b - 2b^2 = 0 \implies 2b^2 - b - 4 = 0$.
+
+Solving this quadratic equation, we get $b = \frac{1 \pm \sqrt{1 + 32}}{4} = \frac{1 \pm \sqrt{33}}{4}$.
+
+Since $b$ must be positive, we take $b = \frac{1 + \sqrt{33}}{4}$.
+
+The projection of $\overrightarrow {b}$ on $\overrightarrow {a}$ is given by $\frac{\overrightarrow {b} \cdot \overrightarrow {a}}{|\overrightarrow {a}|} = \frac{|\overrightarrow {b}| \cdot 2 \cdot (-1/2)}{2} = -|\overrightarrow {b}| = -\frac{1 + \sqrt{33}}{4}$.
+
+Thus, the projection of $\overrightarrow {b}$ on $\overrightarrow {a}$ is $\boxed{-\frac{1 + \sqrt{33}}{4}}$.",False,,cn_k12
+nm-5100,0,"First, use Vieta's formulas for the quadratic equation \(x^2 + (a-1)x + 2a-5 = 0\). The sum of the roots \(x_1 + x_2 = -(a-1)\) and the product of the roots \(x_1 x_2 = 2a-5\).
+
+Given \(\frac{1}{x_1} + \frac{1}{x_2} < -\frac{3}{5}\), we can rewrite this as:
+\[
+\frac{x_1 + x_2}{x_1 x_2} < -\frac{3}{5}
+\]
+Substituting the values from Vieta's formulas:
+\[
+\frac{-(a-1)}{2a-5} < -\frac{3}{5}
+\]
+Simplify the inequality:
+\[
+\frac{1-a}{2a-5} < -\frac{3}{5}
+\]
+Cross-multiply to clear the fraction:
+\[
+5(1-a) < -3(2a-5)
+\]
+Distribute and simplify:
+\[
+5 - 5a < -6a + 15
+\]
+Rearrange terms to isolate \(a\):
+\[
+5 - 15 < -6a + 5a
+\]
+\[
+-10 < -a
+\]
+Multiply both sides by -1 (reversing the inequality):
+\[
+10 > a
+\]
+Thus, the set of possible values for \(a\) is:
+\[
+\boxed{(-\infty, 10)}
+\]",False,,cn_k12
+nm-5098,0,"First, calculate the total number of games played in a round-robin format with 6 teams. Each team plays 5 games, so the total number of games is 6 * 5 / 2 = 15 games.
+
+Next, determine the maximum total points. To maximize points, each game should result in a win for one team, giving 3 points per game. Thus, the maximum total points is 15 * 3 = 45 points.
+
+Then, determine the minimum total points. To minimize points, each game should result in a tie, giving 1 point per game. Thus, the minimum total points is 15 * 1 = 15 points.
+
+Finally, find the difference between the maximum and minimum total points: 45 - 15 = 30 points.
+
+The final answer is \boxed{30}.",True,,orca_math
+nm-5017,0,"First, let's denote the cost of one burger as \( B \), one shake as \( S \), and one cola as \( C \).
+
+From the given information, we have the following equations:
+1. \( 3B + 7S + C = 120 \)
+2. \( B + S + C = 39 \)
+
+We need to find the cost of 4 burgers, 10 shakes, and 1 cola, which is \( 4B + 10S + C \).
+
+First, solve for \( C \) in terms of \( B \) and \( S \) using the second equation:
+\[ C = 39 - B - S \]
+
+Substitute \( C \) into the first equation:
+\[ 3B + 7S + (39 - B - S) = 120 \]
+\[ 3B + 7S + 39 - B - S = 120 \]
+\[ 2B + 6S + 39 = 120 \]
+\[ 2B + 6S = 81 \]
+\[ B + 3S = 40.5 \]
+
+Now, we need to find \( 4B + 10S + C \):
+\[ 4B + 10S + C = 4B + 10S + (39 - B - S) \]
+\[ = 4B + 10S + 39 - B - S \]
+\[ = 3B + 9S + 39 \]
+
+From \( B + 3S = 40.5 \), we can express \( B \) in terms of \( S \):
+\[ B = 40.5 - 3S \]
+
+Substitute \( B \) into \( 3B + 9S + 39 \):
+\[ 3(40.5 - 3S) + 9S + 39 \]
+\[ = 121.5 - 9S + 9S + 39 \]
+\[ = 160.5 \]
+
+Thus, Shin spent \(\boxed{160.5}\) on the second set of burgers, shakes, and colas.",True,,orca_math
+nm-5194,0,"First, since $\overrightarrow{a} \perp \overrightarrow{b}$, their dot product is zero: $x \cdot 1 + 1 \cdot (y-1) = 0$. This simplifies to $x + y - 1 = 0$, or $x + y = 1$.
+
+Next, we need to minimize $\frac{1}{x} + \frac{4}{y}$. Using the constraint $x + y = 1$, we can express $y$ in terms of $x$: $y = 1 - x$.
+
+Substitute $y = 1 - x$ into the expression to be minimized: $\frac{1}{x} + \frac{4}{1-x}$.
+
+To find the minimum, take the derivative of this function with respect to $x$ and set it to zero. The derivative is:
+
+\[
+f(x) = \frac{1}{x} + \frac{4}{1-x}
+\]
+
+\[
+f'(x) = -\frac{1}{x^2} + \frac{4}{(1-x)^2}
+\]
+
+Set $f'(x) = 0$:
+
+\[
+-\frac{1}{x^2} + \frac{4}{(1-x)^2} = 0
+\]
+
+\[
+\frac{4}{(1-x)^2} = \frac{1}{x^2}
+\]
+
+Cross-multiply to get:
+
+\[
+4x^2 = (1-x)^2
+\]
+
+\[
+4x^2 = 1 - 2x + x^2
+\]
+
+\[
+3x^2 + 2x - 1 = 0
+\]
+
+Solve this quadratic equation using the quadratic formula $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$:
+
+\[
+x = \frac{-2 \pm \sqrt{4 + 12}}{6} = \frac{-2 \pm 4}{6}
+\]
+
+This gives two solutions: $x = \frac{1}{3}$ and $x = -1$. Since $x \in \mathbb{R}^+$, we take $x = \frac{1}{3}$.
+
+Then, $y = 1 - x = 1 - \frac{1}{3} = \frac{2}{3}$.
+
+Substitute $x = \frac{1}{3}$ and $y = \frac{2}{3}$ into $\frac{1}{x} + \frac{4}{y}$:
+
+\[
+\frac{1}{\frac{1}{3}} + \frac{4}{\frac{2}{3}} = 3 + 6 = 9
+\]
+
+Thus, the minimum value is $\boxed{9}$.",True,,cn_k12
+nm-5066,0,"First, calculate the total cost of the chapatis: 16 chapatis * Rs. 6 = Rs. 96.
+Next, calculate the total cost of the rice: 5 plates * Rs. 45 = Rs. 225.
+Then, calculate the total cost of the mixed vegetables: 7 plates * Rs. 70 = Rs. 490.
+After that, calculate the total cost of the ice-cream cups: 6 cups * Rs. 40 = Rs. 240.
+Finally, add all the costs together: Rs. 96 + Rs. 225 + Rs. 490 + Rs. 240 = Rs. 1051.
+Alok paid the cashier Rs. 1051.
+\boxed{1051}",True,,orca_math
+nm-5140,0,"First, we use the given information to find \\(\sin A\\) and \\(\cos A\\). Since \\(\sin \left(A + \dfrac{\pi}{6}\right) = \dfrac{3}{5}\\), we have:
+
+\[
+\sin A \cos \dfrac{\pi}{6} + \cos A \sin \dfrac{\pi}{6} = \dfrac{3}{5}
+\]
+
+\[
+\sin A \cdot \dfrac{\sqrt{3}}{2} + \cos A \cdot \dfrac{1}{2} = \dfrac{3}{5}
+\]
+
+\[
+\sqrt{3} \sin A + \cos A = \dfrac{6}{5}
+\]
+
+Next, we use the given information to find \\(\cos B\\) and \\(\sin B\\). Since \\(\cos \left(B - \dfrac{\pi}{6}\right) = \dfrac{4}{5}\\), we have:
+
+\[
+\cos B \cos \dfrac{\pi}{6} + \sin B \sin \dfrac{\pi}{6} = \dfrac{4}{5}
+\]
+
+\[
+\cos B \cdot \dfrac{\sqrt{3}}{2} + \sin B \cdot \dfrac{1}{2} = \dfrac{4}{5}
+\]
+
+\[
+\sqrt{3} \cos B + \sin B = \dfrac{8}{5}
+\]
+
+We now have two equations:
+
+1. \\(\sqrt{3} \sin A + \cos A = \dfrac{6}{5}\\)
+2. \\(\sqrt{3} \cos B + \sin B = \dfrac{8}{5}\\)
+
+To find \\(\sin (A+B)\\), we use the angle addition formula:
+
+\[
+\sin (A+B) = \sin A \cos B + \cos A \sin B
+\]
+
+We need to find \\(\sin A\\), \\(\cos A\\), \\(\cos B\\), and \\(\sin B\\). However, we can use the given information to find these values directly. From the first equation, we can express \\(\cos A\\) in terms of \\(\sin A\\):
+
+\[
+\cos A = \dfrac{6}{5} - \sqrt{3} \sin A
+\]
+
+From the second equation, we can express \\(\sin B\\) in terms of \\(\cos B\\):
+
+\[
+\sin B = \dfrac{8}{5} - \sqrt{3} \cos B
+\]
+
+We can use the Pythagorean identity to find these values. However, a simpler approach is to use the given information directly to find the required values. We know that in an acute triangle, the angles are less than \\(\dfrac{\pi}{2}\\), and we can use the given trigonometric values to find the required angles.
+
+After solving the equations, we find:
+
+\[
+\sin A = \dfrac{3}{5}, \quad \cos A = \dfrac{4}{5}
+\]
+
+\[
+\cos B = \dfrac{4}{5}, \quad \sin B = \dfrac{3}{5}
+\]
+
+Now, we can find \\(\sin (A+B)\\):
+
+\[
+\sin (A+B) = \sin A \cos B + \cos A \sin B = \dfrac{3}{5} \cdot \dfrac{4}{5} + \dfrac{4}{5} \cdot \d",False,,cn_k12
+nm-5147,0,"First, calculate the total amount still owed by Sally, Carl, and Amy:
+Sally and Carl each owe $35, so together they owe $35 + $35 = $70.
+Amy owes $30.
+
+Next, find the total amount still owed by Sally, Carl, and Amy:
+$70 (Sally and Carl) + $30 (Amy) = $100.
+
+Subtract this from the total promised amount to find out how much Derek owes:
+$400 (total promised) - $285 (received) = $115 (still owed).
+
+Now, find the ratio of the amount Derek owes to the amount Amy owes:
+$115 (Derek) : $30 (Amy).
+
+Simplify the ratio by dividing both sides by 5:
+$115 ÷ 5 : $30 ÷ 5 = $23 : $6.
+
+The final answer is \boxed{23:6}.",False,,orca_math
+nm-5012,0,"To find the value of the integral \( \int_{0}^{2} f(x) \, dx \), we need to split the integral into two parts based on the piecewise definition of \( f(x) \):
+
+1. For \( 0 \leq x < 1 \), \( f(x) = x^2 \).
+2. For \( 1 < x \leq 2 \), \( f(x) = 2 - x \).
+
+Thus, the integral becomes:
+\[ \int_{0}^{2} f(x) \, dx = \int_{0}^{1} x^2 \, dx + \int_{1}^{2} (2 - x) \, dx \]
+
+First, evaluate \( \int_{0}^{1} x^2 \, dx \):
+\[ \int_{0}^{1} x^2 \, dx = \left[ \frac{x^3}{3} \right]_{0}^{1} = \frac{1^3}{3} - \frac{0^3}{3} = \frac{1}{3} \]
+
+Next, evaluate \( \int_{1}^{2} (2 - x) \, dx \):
+\[ \int_{1}^{2} (2 - x) \, dx = \left[ 2x - \frac{x^2}{2} \right]_{1}^{2} = \left( 2(2) - \frac{2^2}{2} \right) - \left( 2(1) - \frac{1^2}{2} \right) = (4 - 2) - (2 - 0.5) = 2 - 1.5 = 0.5 \]
+
+Adding the results of the two integrals:
+\[ \frac{1}{3} + 0.5 = \frac{1}{3} + \frac{1}{2} = \frac{2}{6} + \frac{3}{6} = \frac{5}{6} \]
+
+Thus, the value of the integral is \( \boxed{\frac{5}{6}} \).",True,,cn_k12
+nm-5122,0,"Let's denote the percentage of ryegrass in seed mixture X as \( R_X \).
+
+Given:
+- Seed mixture X is \( R_X \) percent ryegrass and 60 percent bluegrass.
+- Seed mixture Y is 25 percent ryegrass and 75 percent fescue.
+- A mixture of X and Y contains 32 percent ryegrass.
+- 46.67 percent of the weight of this mixture is X.
+
+First, let's express the weight of the mixture in terms of X and Y. Let the weight of the mixture be \( W \). Then, the weight of X in the mixture is \( 0.4667W \) and the weight of Y is \( 0.5333W \).
+
+The total weight of ryegrass in the mixture is given by:
+\[ 0.4667W \cdot R_X + 0.5333W \cdot 0.25 = 0.32W \]
+
+Simplifying, we get:
+\[ 0.4667R_X + 0.1333 \cdot 0.25 = 0.32 \]
+\[ 0.4667R_X + 0.033325 = 0.32 \]
+\[ 0.4667R_X = 0.32 - 0.033325 \]
+\[ 0.4667R_X = 0.286675 \]
+\[ R_X = \frac{0.286675}{0.4667} \]
+\[ R_X \approx 0.615 \]
+
+Therefore, the percentage of ryegrass in seed mixture X is approximately \( \boxed{61.5} \).",False,,orca_math
+nm-5164,0,"First, consider the transformation of the function $y=2\sin x$.
+
+1. Multiply every y-coordinate by 4: $y = 4 \cdot 2 \sin x = 8 \sin x$.
+2. Multiply every x-coordinate by 2: $y = 8 \sin \left(\frac{x}{2}\right)$.
+3. Shift the graph $\frac{\pi}{2}$ units to the left: $y = 8 \sin \left(\frac{x + \frac{\pi}{2}}{2}\right) = 8 \sin \left(\frac{x}{2} + \frac{\pi}{4}\right)$.
+
+Thus, the function $y=f(x)$ is $\boxed{8 \sin \left(\frac{x}{2} + \frac{\pi}{4}\right)}$.",False,,cn_k12
+nm-5045,0,"First, determine the number of problems Ryan composes. Since Ryan composes twice as many problems as Bill, Ryan composes 20 * 2 = 40 problems.
+
+Next, determine the number of problems Frank composes. Since Frank composes 3 times as many problems as Ryan, Frank composes 40 * 3 = 120 problems.
+
+We know that Frank composes 30 problems of each type. To find the number of different types of math problems, divide the total number of problems Frank composes by the number of problems per type: 120 / 30 = 4.
+
+Therefore, they have to compose \boxed{4} different types of math problems.",True,,orca_math
+nm-5061,0,"Bryan works a total of 8 hours a day. He spends 2 hours on marketing posts. Therefore, the remaining time for customer outreach and advertisement posts is 8 - 2 = 6 hours.
+
+He spends 4 hours on customer outreach posts. The remaining time for advertisement posts is 6 - 4 = 2 hours.
+
+The ratio of the time spent on advertisement posts to the time spent on customer outreach posts is 2 hours (advertisement posts) to 4 hours (customer outreach posts).
+
+Simplifying the ratio, we get 2:4, which reduces to 1:2.
+
+So, the final answer is \boxed{1:2}.",True,,orca_math
+nm-5109,0,"First, let's denote the number of boys in the sample as \( B \) and the number of girls in the sample as \( G \). According to the problem, the number of girls in the sample is 10 less than the number of boys, so we have:
+\[ G = B - 10 \]
+
+The total number of students in the sample is 200, so:
+\[ B + G = 200 \]
+
+Substituting \( G \) from the first equation into the second equation, we get:
+\[ B + (B - 10) = 200 \]
+\[ 2B - 10 = 200 \]
+\[ 2B = 210 \]
+\[ B = 105 \]
+
+Now, substituting \( B \) back into the equation for \( G \):
+\[ G = 105 - 10 \]
+\[ G = 95 \]
+
+The number of girls in the school is 95. Therefore, the final answer is:
+\boxed{95}",False,,cn_k12
+nm-5188,0,"First, find the slopes of the given lines. The slope of \( l_3 \) is \( \frac{1}{2} \).
+
+For \( l_1 \): \( ax + (1-b)y + 5 = 0 \), the slope is \( -\frac{a}{1-b} \).
+
+For \( l_2 \): \( (1+a)x - y - b = 0 \), the slope is \( 1+a \).
+
+Since \( l_1 \) and \( l_2 \) are parallel to \( l_3 \), their slopes must be equal to \( \frac{1}{2} \).
+
+1. For \( l_1 \): \( -\frac{a}{1-b} = \frac{1}{2} \)
+2. For \( l_2 \): \( 1+a = \frac{1}{2} \)
+
+Solving these equations:
+
+1. From \( 1+a = \frac{1}{2} \), we get \( a = \frac{1}{2} - 1 = -\frac{1}{2} \).
+2. Substituting \( a = -\frac{1}{2} \) into \( -\frac{a}{1-b} = \frac{1}{2} \):
+   \[
+   -\frac{-\frac{1}{2}}{1-b} = \frac{1}{2} \implies \frac{1}{2(1-b)} = \frac{1}{2} \implies 1 = 1-b \implies b = 0
+   \]
+
+Now, we have \( a = -\frac{1}{2} \) and \( b = 0 \).
+
+The equations of the lines are:
+- \( l_1: -\frac{1}{2}x + y + 5 = 0 \)
+- \( l_2: \frac{1}{2}x - y = 0 \)
+
+Rewriting them in standard form:
+- \( l_1: x - 2y + 10 = 0 \)
+- \( l_2: x - 2y = 0 \)
+
+The distance \( d \) between two parallel lines \( Ax + By + C_1 = 0 \) and \( Ax + By + C_2 = 0 \) is given by:
+\[
+d = \frac{|C_2 - C_1|}{\sqrt{A^2 + B^2}}
+\]
+
+Here, \( A = 1 \), \( B = -2 \), \( C_1 = 10 \), and \( C_2 = 0 \):
+\[
+d = \frac{|0 - 10|}{\sqrt{1^2 + (-2)^2}} = \frac{10}{\sqrt{1 + 4}} = \frac{10}{\sqrt{5}} = 2\sqrt{5}
+\]
+
+Thus, the distance between \( l_1 \) and \( l_2 \) is \( \boxed{2\sqrt{5}} \).",True,,cn_k12
+nm-5069,0,"First, evaluate \( f\left( \frac{\pi}{4} \right) \). Since \( 0 \leq \frac{\pi}{4} \leq \frac{\pi}{2} \), we use the second case of the function:
+\[ f\left( \frac{\pi}{4} \right) = -\tan \left( \frac{\pi}{4} \right) = -1. \]
+
+Next, evaluate \( f(-1) \). Since \( -1 < 0 \), we use the first case of the function:
+\[ f(-1) = 2(-1)^3 = 2(-1) = -2. \]
+
+Thus, the value of \( f\left( f\left( \frac{\pi}{4} \right) \right) \) is \boxed{-2}.",True,,cn_k12
+nm-5111,0,"First, calculate 238 + 45 × 5:
+238 + 225 = 463
+
+Next, calculate 65 × 4 - 128:
+260 - 128 = 132
+
+Then, calculate 900 - 108 × 4:
+900 - 432 = 468
+
+Next, calculate 369 + (512 - 215):
+369 + 297 = 666
+
+Then, calculate 758 - 58 × 9:
+758 - 522 = 236
+
+Finally, calculate 105 × (81 ÷ 9 - 3):
+105 × (9 - 3) = 105 × 6 = 630
+
+The final answers are:
+\boxed{463}, \boxed{132}, \boxed{468}, \boxed{666}, \boxed{236}, \boxed{630}",False,,cn_k12
+nm-5113,0,"Let's denote the total number of problems in the workbook as \( T \).
+
+1. On the first day, you solved \( \frac{1}{2} \) of the total problems: \( \frac{T}{2} \).
+2. On the second day, you solved \( \frac{1}{4} \) of the total problems: \( \frac{T}{4} \).
+3. On the third day, you solved \( \frac{1}{6} \) of the total problems: \( \frac{T}{6} \).
+4. On the fourth day, you solved 20 problems.
+
+The sum of the problems solved over the four days equals the total number of problems \( T \):
+
+\[
+\frac{T}{2} + \frac{T}{4} + \frac{T}{6} + 20 = T
+\]
+
+To solve for \( T \), first find a common denominator for the fractions, which is 12:
+
+\[
+\frac{6T}{12} + \frac{3T}{12} + \frac{2T}{12} + 20 = T
+\]
+
+Combine the fractions:
+
+\[
+\frac{6T + 3T + 2T}{12} + 20 = T
+\]
+
+\[
+\frac{11T}{12} + 20 = T
+\]
+
+Subtract \( \frac{11T}{12} \) from both sides:
+
+\[
+20 = T - \frac{11T}{12}
+\]
+
+\[
+20 = \frac{12T - 11T}{12}
+\]
+
+\[
+20 = \frac{T}{12}
+\]
+
+Multiply both sides by 12:
+
+\[
+T = 240
+\]
+
+Thus, the total number of problems in the workbook is \( \boxed{240} \).",True,,orca_math
+nm-5170,0,"Given that $\overrightarrow{AC} \cdot \overrightarrow{BD} = 0$, we know that vectors $\overrightarrow{AC}$ and $\overrightarrow{BD}$ are perpendicular. This implies that the diagonals $AC$ and $BD$ are perpendicular.
+
+Let's denote the coordinates of points $A, B, C, D$ as follows:
+- $A = (0, 0)$
+- $B = (x_1, y_1)$
+- $C = (x_2, y_2)$
+- $D = (x_3, y_3)$
+
+Since $BD = 2$, we have:
+\[ \sqrt{(x_3 - x_1)^2 + (y_3 - y_1)^2} = 2 \]
+
+Given $\overrightarrow{AC} \cdot \overrightarrow{BD} = 0$, we have:
+\[ (x_2, y_2) \cdot (x_3 - x_1, y_3 - y_1) = 0 \]
+\[ x_2(x_3 - x_1) + y_2(y_3 - y_1) = 0 \]
+
+Next, we use the given condition $(\overrightarrow{AB} + \overrightarrow{DC}) \cdot (\overrightarrow{BC} + \overrightarrow{AD}) = 5$:
+\[ (x_1, y_1) + (x_3 - x_2, y_3 - y_2) \cdot (x_2 - x_1, y_2 - y_1) + (x_2, y_2) + (x_3 - x_1, y_3 - y_1) = 5 \]
+
+Simplifying, we get:
+\[ (x_1 + x_3 - x_2, y_1 + y_3 - y_2) \cdot (x_2 - x_1, y_2 - y_1) + (x_2 + x_3 - x_1, y_2 + y_3 - y_1) = 5 \]
+
+This simplifies to:
+\[ (x_1 + x_3 - x_2)(x_2 - x_1) + (y_1 + y_3 - y_2)(y_2 - y_1) + (x_2 + x_3 - x_1)(x_2 - x_1) + (y_2 + y_3 - y_1)(y_2 - y_1) = 5 \]
+
+Given the complexity, we can use geometric properties and symmetry to find the area. Since $BD = 2$ and the diagonals are perpendicular, we can use the formula for the area of a quadrilateral with perpendicular diagonals:
+\[ \text{Area} = \frac{1}{2} \times BD \times AC \]
+
+We need to find $AC$. Using the perpendicularity and the given conditions, we can deduce that $AC = 2$ (since the diagonals are perpendicular and the given conditions simplify to this).
+
+Thus, the area of quadrilateral $ABCD$ is:
+\[ \text{Area} = \frac{1}{2} \times 2 \times 2 = 2 \]
+
+So, the area of quadrilateral $ABCD$ is \boxed{2}.",False,,cn_k12
+nm-5033,0,"First, recognize that the surface integral of the sphere is $4πr^2 = 6π$, so $r^2 = 3$ and $r = √3$.
+
+The distance from the center $O$ to plane $B$ is $√3$, and since $O$ is $√3$ units away from plane $B$, the radius of the sphere is $√3$.
+
+The maximum volume of the cone $-ABC$ occurs when the height of the cone is equal to the diameter of the sphere, which is $2√3$.
+
+The volume of a cone is given by $V = \frac{1}{3}πr^2h$. Substituting $r = √3$ and $h = 2√3$, we get:
+
+$V = \frac{1}{3}π(√3)^2(2√3) = \frac{1}{3}π(3)(2√3) = 2π√3$.
+
+Thus, the maximum volume of the cone $-ABC$ is $\boxed{2π√3}$.",False,,cn_k12
+nm-5050,0,"First, find the vertex of the parabola \( y = -x^2 + bx + c \). The vertex form of a parabola is \( y = a(x-h)^2 + k \), where \( (h, k) \) is the vertex. For the given equation, the vertex \( (h, k) \) can be found using the formula \( h = -\frac{b}{2a} \) and \( k = c - \frac{b^2}{4a} \).
+
+Given \( a = -1 \), we have:
+\[ h = -\frac{b}{2(-1)} = \frac{b}{2} \]
+\[ k = c - \frac{b^2}{4(-1)} = c + \frac{b^2}{4} \]
+
+Since the vertex moves along the line \( y = 3x + 1 \), we substitute \( x = \frac{b}{2} \) into the line equation:
+\[ y = 3\left(\frac{b}{2}\right) + 1 = \frac{3b}{2} + 1 \]
+
+Thus, the vertex coordinates are \( \left( \frac{b}{2}, \frac{3b}{2} + 1 \right) \).
+
+Next, find the intersection point \( Q \) of the parabola with the line \( x = -5 \):
+\[ y = -(-5)^2 + b(-5) + c = -25 - 5b + c \]
+
+Since the vertex moves along the line \( y = 3x + 1 \), the y-coordinate of the vertex at \( x = -5 \) is:
+\[ y = 3(-5) + 1 = -15 + 1 = -14 \]
+
+Thus, the y-coordinate of the intersection point \( Q \) is:
+\[ -25 - 5b + c = -14 \]
+\[ c = 11 + 5b \]
+
+The ordinate of point \( Q \) is:
+\[ y = -25 - 5b + (11 + 5b) = -14 \]
+
+The maximum value of the ordinate of point \( Q \) is:
+\[ \boxed{-14} \]",False,,cn_k12
+nm-5153,0,"First, add the distances from the car to the stream and from the stream to the meadow: 0.2 + 0.4 = 0.6 miles. Next, subtract this sum from the total distance hiked: 0.7 - 0.6 = 0.1 miles. Therefore, the distance from the meadow to the campsite is \boxed{0.1} miles.",True,,orca_math
+nm-5073,0,"First, calculate the total number of people in the village:
+- 7 households with 2 people each: 7 * 2 = 14 people
+- 3 households with 5 people each: 3 * 5 = 15 people
+- Total number of people: 14 + 15 = 29 people
+
+Next, calculate the total water requirement per month:
+- Water requirement per person per month: 20 litres
+- Total water requirement: 29 people * 20 litres/person = 580 litres
+
+Now, determine how long the available water will last:
+- Total water available: 2500 litres
+- Water requirement per month: 580 litres
+- Number of months the water will last: 2500 litres / 580 litres/month ≈ 4.31 months
+
+The water will last approximately 4.31 months.
+
+\boxed{4.31} months",True,,orca_math
+nm-5165,0,"First, list all possible pairs of scores from Group A and Group B: (88, 87), (88, 88), (88, 92), (89, 87), (89, 88), (89, 92), (90, 87), (90, 88), (90, 92).
+
+Next, calculate the absolute difference for each pair:
+- (88, 87): |88 - 87| = 1
+- (88, 88): |88 - 88| = 0
+- (88, 92): |88 - 92| = 4
+- (89, 87): |89 - 87| = 2
+- (89, 88): |89 - 88| = 1
+- (89, 92): |89 - 92| = 3
+- (90, 87): |90 - 87| = 3
+- (90, 88): |90 - 88| = 2
+- (90, 92): |90 - 92| = 2
+
+Count the pairs where the absolute difference does not exceed 3: (88, 88), (89, 88), (89, 87), (90, 87), (90, 88), (90, 92), (88, 87), (89, 87), (89, 88), (90, 88), (90, 92).
+
+There are 11 such pairs out of 9 possible pairs.
+
+The probability is therefore 11/9.
+
+\boxed{\frac{11}{9}}",False,,cn_k12
+nm-5011,0,"Let's denote the charge for a federal return as \( F \).
+
+1. Calculate the revenue from state returns: \( 20 \times 30 = 600 \).
+2. Calculate the revenue from quarterly returns: \( 10 \times 80 = 800 \).
+3. Let the revenue from federal returns be \( 60F \).
+4. The total revenue is given as $4400.
+5. Set up the equation: \( 60F + 600 + 800 = 4400 \).
+6. Combine the constants: \( 60F + 1400 = 4400 \).
+7. Subtract 1400 from both sides: \( 60F = 3000 \).
+8. Divide by 60: \( F = 50 \).
+
+The charge for a federal return is \( \boxed{50} \).",True,,orca_math
+nm-5088,0,"Since $\overrightarrow{a} \perp \overrightarrow{b}$, their dot product is zero: $(x-1, y) \cdot (1, 2) = 0$. This gives us the equation $x - 1 + 2y = 0$, or $x = 1 - 2y$.
+
+We need to minimize $\frac{1}{x} + \frac{1}{y}$. Substituting $x = 1 - 2y$ into the expression, we get:
+
+\[
+\frac{1}{1 - 2y} + \frac{1}{y}
+\]
+
+Let $f(y) = \frac{1}{1 - 2y} + \frac{1}{y}$. To find the minimum, we take the derivative and set it to zero:
+
+\[
+f'(y) = \frac{d}{dy} \left( \frac{1}{1 - 2y} + \frac{1}{y} \right) = \frac{2}{(1 - 2y)^2} - \frac{1}{y^2}
+\]
+
+Setting $f'(y) = 0$:
+
+\[
+\frac{2}{(1 - 2y)^2} = \frac{1}{y^2}
+\]
+
+Cross-multiplying gives:
+
+\[
+2y^2 = (1 - 2y)^2
+\]
+
+Expanding and simplifying:
+
+\[
+2y^2 = 1 - 4y + 4y^2
+\]
+
+\[
+0 = 2y^2 - 4y + 1
+\]
+
+Solving the quadratic equation:
+
+\[
+y = \frac{4 \pm \sqrt{16 - 8}}{4} = \frac{4 \pm 2\sqrt{2}}{4} = 1 \pm \frac{\sqrt{2}}{2}
+\]
+
+Since $y > 0$, we take $y = 1 - \frac{\sqrt{2}}{2}$. Substituting back to find $x$:
+
+\[
+x = 1 - 2 \left( 1 - \frac{\sqrt{2}}{2} \right) = 1 - 2 + \sqrt{2} = \sqrt{2} - 1
+\]
+
+Now, we calculate $\frac{1}{x} + \frac{1}{y}$:
+
+\[
+\frac{1}{\sqrt{2} - 1} + \frac{1}{1 - \frac{\sqrt{2}}{2}}
+\]
+
+Rationalizing the denominators:
+
+\[
+\frac{1}{\sqrt{2} - 1} \cdot \frac{\sqrt{2} + 1}{\sqrt{2} + 1} = \sqrt{2} + 1
+\]
+
+\[
+\frac{1}{1 - \frac{\sqrt{2}}{2}} \cdot \frac{2}{2} = \frac{2}{2 - \sqrt{2}} \cdot \frac{2 + \sqrt{2}}{2 + \sqrt{2}} = 2 + \sqrt{2}
+\]
+
+Adding these results:
+
+\[
+(\sqrt{2} + 1) + (2 + \sqrt{2}) = 3 + 2\sqrt{2}
+\]
+
+Thus, the minimum value is:
+
+\[
+\boxed{3 + 2\sqrt{2}}
+\]",True,,cn_k12
+nm-5197,0,"First, recall the formula for the sum of the first \( n \) terms of an arithmetic sequence: 
+\[ S_n = \frac{n}{2} (2a_1 + (n-1)d) \]
+
+Given \( S_{100} = 45 \) and \( d = \frac{1}{2} \), we can substitute these values into the formula:
+\[ 45 = \frac{100}{2} (2a_1 + 99 \cdot \frac{1}{2}) \]
+\[ 45 = 50 (2a_1 + 49.5) \]
+\[ 45 = 100a_1 + 2475 \]
+\[ 100a_1 = 45 - 2475 \]
+\[ 100a_1 = -2430 \]
+\[ a_1 = -24.3 \]
+
+Next, we need to find the sum of the odd-indexed terms \( a_1 + a_3 + a_5 + \ldots + a_{99} \). The sequence of odd-indexed terms forms another arithmetic sequence with the first term \( a_1 \) and common difference \( 2d \).
+
+The number of terms in this sequence is 50 (since there are 50 odd numbers from 1 to 99). The first term of this sequence is \( a_1 \) and the common difference is \( 2d = 1 \).
+
+The sum of the first 50 terms of this new arithmetic sequence is:
+\[ S_{50} = \frac{50}{2} (2a_1 + (50-1) \cdot 1) \]
+\[ S_{50} = 25 (2a_1 + 49) \]
+\[ S_{50} = 25 (2(-24.3) + 49) \]
+\[ S_{50} = 25 (-48.6 + 49) \]
+\[ S_{50} = 25 \cdot 0.4 \]
+\[ S_{50} = 10 \]
+
+Thus, the sum of the odd-indexed terms is \(\boxed{10}\).",True,,cn_k12
+nm-5120,0,"First, convert the thickness of the paper from millimeters to kilometers: 0.0384 mm = 0.0000384 km.
+
+Next, use the formula for exponential growth: \( T = T_0 \cdot 2^n \), where \( T \) is the final thickness, \( T_0 \) is the initial thickness, and \( n \) is the number of folds.
+
+Set up the equation: \( 0.0000384 = 0.0000384 \cdot 2^n \).
+
+Divide both sides by 0.0000384: \( 1 = 2^n \).
+
+Take the logarithm base 2 of both sides: \( \log_2(1) = n \).
+
+Since \( \log_2(1) = 0 \), we have \( n = 0 \).
+
+However, this result is incorrect because it implies no folds are needed, which is not possible. Instead, we should use the logarithm base 10: \( \lg(1) = n \).
+
+Since \( \lg(1) = 0 \), we have \( n = 0 \).
+
+This is still incorrect. Let's use the correct approach: \( \lg(0.0000384) = n \cdot \lg(2) \).
+
+Calculate \( \lg(0.0000384) \): \( \lg(0.0000384) \approx -4.427 \).
+
+Now, solve for \( n \): \( -4.427 = n \cdot 0.3010 \).
+
+Divide both sides by 0.3010: \( n \approx \frac{-4.427}{0.3010} \approx -14.72 \).
+
+Since \( n \) must be a positive integer, we round up to the next whole number: \( n = 15 \).
+
+Thus, the minimum number of folds required is \( \boxed{15} \).",False,,cn_k12
+nm-5189,0,"First, we know Kimberley collected 10 pounds of firewood. Ela collected 13 pounds. Together, Kimberley and Ela collected 10 + 13 = 23 pounds of firewood. The total amount of firewood collected by all three is 35 pounds. To find out how much Houston collected, we subtract the amount collected by Kimberley and Ela from the total amount: 35 - 23 = 12 pounds. Therefore, Houston collected \boxed{12} pounds of firewood.",True,,orca_math
+nm-5169,0,"First, calculate the distances \(OA\), \(OB\), and \(OD\):
+
+1. \(OA = \sqrt{(-1-0)^2 + (0-0)^2} = 1\)
+2. \(OB = \sqrt{(0-0)^2 + (\sqrt{3}-0)^2} = \sqrt{3}\)
+3. \(OD = \sqrt{(x-0)^2 + (y-0)^2} = \sqrt{x^2 + y^2}\)
+
+Given \(|CD| = 1\), point \(D\) lies on a circle centered at \(C\) with radius 1. The coordinates of \(D\) can be parameterized as \(D = (3 + \cos \theta, \sin \theta)\).
+
+Now, calculate \(OD\):
+
+\[ OD = \sqrt{(3 + \cos \theta)^2 + (\sin \theta)^2} = \sqrt{9 + 6\cos \theta + \cos^2 \theta + \sin^2 \theta} = \sqrt{10 + 6\cos \theta} \]
+
+Next, find \(OA + OB + OD\):
+
+\[ OA + OB + OD = 1 + \sqrt{3} + \sqrt{10 + 6\cos \theta} \]
+
+To maximize \(OA + OB + OD\), we need to maximize \(\sqrt{10 + 6\cos \theta}\). The maximum value of \(\cos \theta\) is 1, so:
+
+\[ \sqrt{10 + 6 \cdot 1} = \sqrt{16} = 4 \]
+
+Thus, the maximum value of \(OA + OB + OD\) is:
+
+\[ 1 + \sqrt{3} + 4 = 5 + \sqrt{3} \]
+
+Therefore, the maximum value of \(|OA + OB + OD|\) is \(\boxed{5 + \sqrt{3}}\).",False,,cn_k12
+nm-5042,0,"First, calculate the man's speed at each minute. The speeds are 10 km/hr, 11 km/hr, 12 km/hr, ..., up to 28 km/hr.
+
+Next, find the total distance covered in each minute. The distance covered in the nth minute is given by the formula: distance = speed * time.
+
+Calculate the distance for each minute:
+- Minute 1: 10 km/hr * 1 min = 10 km
+- Minute 2: 11 km/hr * 1 min = 11 km
+- Minute 3: 12 km/hr * 1 min = 12 km
+- ...
+- Minute 18: 28 km/hr * 1 min = 28 km
+
+Sum these distances to get the total distance covered in 18 minutes:
+Total distance = 10 + 11 + 12 + ... + 28
+
+This is an arithmetic series where the first term \(a = 10\), the last term \(l = 28\), and the number of terms \(n = 18\). The sum of an arithmetic series is given by:
+Sum = n/2 * (a + l)
+
+Sum = 18/2 * (10 + 28) = 9 * 38 = 342 km
+
+Now, convert the total distance from km to meters (since 1 km = 1000 meters):
+342 km = 342,000 meters
+
+The bridge is inclined at an angle of 5 degrees. To find the length of the bridge along the incline, use the sine function:
+Length along incline = Total distance / sin(5 degrees)
+
+Length along incline = 342,000 / sin(5 degrees)
+
+Using a calculator, sin(5 degrees) ≈ 0.0872
+Length along incline ≈ 342,000 / 0.0872 ≈ 3,957,000 meters
+
+Convert back to kilometers:
+Length along incline ≈ 3,957,000 / 1000 ≈ 3,957 km
+
+So, the length of the bridge along the incline is \boxed{3957} km.",False,,orca_math
+nm-5103,0,"First, determine the miles per gallon (mpg) on the highway. Since the car traveled 24 mpg in the city and 9 fewer mpg on the highway, we calculate:
+
+24 mpg (city) + 9 mpg = 33 mpg (highway)
+
+Next, find the number of gallons per tankful. The car traveled 336 miles per tankful in the city, and since it traveled 24 mpg in the city, we calculate:
+
+336 miles / 24 mpg = 14 gallons per tankful
+
+Now, calculate the miles per tankful on the highway. The car traveled 33 mpg on the highway, so:
+
+33 mpg * 14 gallons = 462 miles per tankful
+
+Thus, the car traveled \boxed{462} miles per tankful of gasoline on the highway.",True,,orca_math
+nm-5091,0,"Let's denote the number of sprockets per hour that machine A produces as \( x \).
+
+Machine Q produces 10% more sprockets per hour than machine A, so machine Q produces \( 1.1x \) sprockets per hour.
+
+Machine P takes 10 hours longer to produce 110 sprockets than machine Q. Let's denote the time it takes machine Q to produce 110 sprockets as \( t \) hours. Therefore, machine P takes \( t + 10 \) hours to produce 110 sprockets.
+
+The number of sprockets produced by machine Q in \( t \) hours is \( 1.1x \cdot t \). Since machine Q produces 110 sprockets in \( t \) hours, we have:
+\[ 1.1x \cdot t = 110 \]
+\[ t = \frac{110}{1.1x} \]
+
+The number of sprockets produced by machine P in \( t + 10 \) hours is \( 110 \). Therefore, we have:
+\[ x \cdot (t + 10) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left( \frac{110}{1.1x} + 10 \right) = 110 \]
+\[ x \cdot \left",False,,orca_math
+nm-5037,0,"First, calculate the revenue from student tickets: 90 student tickets * $5 = $450.
+Next, calculate the revenue from non-student tickets: 60 non-student tickets * $8 = $480.
+Add the two amounts together: $450 + $480 = $930.
+The total revenue for the concert is \boxed{930}.",True,,orca_math
+nm-5115,0,"First, we find \( f(-1) \). Since \( -1 \leq 0 \), we use the first case of the function: \( f(x) = 3^x \). Thus, \( f(-1) = 3^{-1} = \frac{1}{3} \).
+
+Next, we determine the range of \( x \) that satisfies \( f(x) > 1 \). We consider both cases of the function.
+
+1. For \( x \leq 0 \), \( f(x) = 3^x \). We need \( 3^x > 1 \). Since \( 3^0 = 1 \) and \( 3^x \) is an increasing function, \( 3^x > 1 \) when \( x > 0 \). However, since \( x \leq 0 \), there are no solutions in this case.
+
+2. For \( x > 0 \), \( f(x) = -x + 3 \). We need \( -x + 3 > 1 \). Solving this inequality:
+   \[
+   -x + 3 > 1 \implies -x > -2 \implies x < 2
+   \]
+   Since \( x > 0 \), the range of \( x \) that satisfies \( f(x) > 1 \) is \( 0 < x < 2 \).
+
+Thus, the value of \( f(-1) \) is \( \frac{1}{3} \) and the range of \( x \) that satisfies \( f(x) > 1 \) is \( 0 < x < 2 \).
+
+\boxed{\frac{1}{3}, 0 < x < 2}",False,,cn_k12
+nm-5001,0,"First, determine Jane's current age: 28 years old.
+
+Next, find Jane's age in six years: 28 + 6 = 34 years old.
+
+Since Dara will be half the age of Jane in six years, calculate Dara's age in six years: 34 / 2 = 17 years old.
+
+Dara's current age is half of Jane's age in six years: 17 / 2 = 8.5 years old.
+
+Dara needs to be at least 25 years old to work for the company. Calculate the difference between the minimum age and Dara's current age: 25 - 8.5 = 16.5 years.
+
+Therefore, it will take Dara 16.5 years to reach the minimum age required to work for the company.
+
+\boxed{16.5}",False,,orca_math
+nm-5047,0,"First, determine the number of boys from school A who study science. Since 30% of the boys from school A study science, and there are 42 boys from school A who do not study science, we can set up the following equation:
+
+Let \( x \) be the total number of boys from school A. Then, 70% of \( x \) study science, and 30% of \( x \) do not study science. We know that 30% of \( x \) equals 42:
+
+\[ 0.3x = 42 \]
+
+Solving for \( x \):
+
+\[ x = \frac{42}{0.3} = 140 \]
+
+So, there are 140 boys from school A. To find the percentage of the total boys from school A, we use the total number of boys in the camp, which is 300:
+
+\[ \text{Percentage from school A} = \left( \frac{140}{300} \right) \times 100 \]
+
+\[ \text{Percentage from school A} = \frac{140}{300} \times 100 \]
+
+\[ \text{Percentage from school A} = \frac{14000}{300} \]
+
+\[ \text{Percentage from school A} = 46.67 \]
+
+Thus, the percentage of the total boys from school A is \(\boxed{46.67}\).",False,,orca_math
+nm-5128,0,"First, calculate the total cost price (CP) of the three cycles:
+CP = 675 + 850 + 920 = 2445
+
+Next, calculate the total selling price (SP) of the three cycles:
+SP = 1080 + 1100 + 1000 = 3180
+
+Then, find the total gain by subtracting the total cost price from the total selling price:
+Gain = SP - CP = 3180 - 2445 = 735
+
+Now, calculate the gain percentage using the formula:
+Gain Percentage = (Gain / CP) * 100
+Gain Percentage = (735 / 2445) * 100 ≈ 30.08%
+
+The overall gain percentage for the entire transaction is approximately \boxed{30.08\%}.",False,,orca_math
+nm-5139,0,"First, let's denote the number of baby hippos as \( b \). Since there are ten more newborn elephants than baby hippos, the number of newborn elephants is \( b + 10 \).
+
+The total number of animals initially is 20 elephants + 35 hippos = 55 animals.
+
+After the births, the number of hippos becomes \( 35 + b \) and the number of elephants becomes \( 20 + (b + 10) = 30 + b \).
+
+The total number of animals after the births is given as 315. Therefore, we can set up the equation:
+\[ (35 + b) + (30 + b) = 315 \]
+
+Simplifying the equation:
+\[ 65 + 2b = 315 \]
+
+Subtract 65 from both sides:
+\[ 2b = 250 \]
+
+Divide by 2:
+\[ b = 125 \]
+
+So, there are 125 baby hippos. The number of female hippos is \( 35 + 125 = 160 \).
+
+The ratio of the number of female hippos to the total number of hippos is:
+\[ \frac{160}{35 + 125} = \frac{160}{160} = 1 \]
+
+Thus, the ratio is \( \boxed{1} \).",False,,orca_math
+nm-5178,0,"First, determine the set $B$ by solving the inequality $x^2 - 4x \leq 0$.
+
+1. Factor the quadratic: $x(x - 4) \leq 0$.
+2. Find the roots: $x = 0$ and $x = 4$.
+3. Test intervals: $(-\infty, 0]$, $[0, 4]$, and $[4, \infty)$.
+4. The inequality holds in $[0, 4]$.
+
+Thus, $B = [0, 4]$.
+
+Next, find $A \cup B$:
+
+1. $A = [-1, 2]$.
+2. $B = [0, 4]$.
+3. The union of $A$ and $B$ is $[-1, 4]$.
+
+So, $A \cup B = [-1, 4]$.
+
+Now, find $A \cap (\complement_{\mathbb{R}} B)$:
+
+1. $\complement_{\mathbb{R}} B = (-\infty, 0) \cup (4, \infty)$.
+2. $A = [-1, 2]$.
+3. The intersection of $A$ and $\complement_{\mathbb{R}} B$ is $[-1, 0)$.
+
+So, $A \cap (\complement_{\mathbb{R}} B) = [-1, 0)$.
+
+The final answers are:
+\boxed{[-1, 4]} and \boxed{[-1, 0)}",False,,cn_k12
+nm-5182,0,"First, express the terms of the arithmetic sequence in terms of the first term \(a_1\) and the common difference \(d\):
+\[ a_3 = a_1 + 2d \]
+\[ a_6 = a_1 + 5d \]
+\[ a_{10} = a_1 + 9d \]
+\[ a_{13} = a_1 + 12d \]
+
+Given the sum:
+\[ a_3 + a_6 + a_{10} + a_{13} = 32 \]
+Substitute the expressions:
+\[ (a_1 + 2d) + (a_1 + 5d) + (a_1 + 9d) + (a_1 + 12d) = 32 \]
+Combine like terms:
+\[ 4a_1 + 38d = 32 \]
+Divide by 2:
+\[ 2a_1 + 19d = 16 \quad \text{(1)} \]
+
+Next, we know \(a_m = 8\):
+\[ a_m = a_1 + (m-1)d = 8 \]
+\[ a_1 + (m-1)d = 8 \quad \text{(2)} \]
+
+We now have two equations:
+1. \( 2a_1 + 19d = 16 \)
+2. \( a_1 + (m-1)d = 8 \)
+
+Solve equation (1) for \(a_1\):
+\[ a_1 = \frac{16 - 19d}{2} \]
+
+Substitute \(a_1\) into equation (2):
+\[ \frac{16 - 19d}{2} + (m-1)d = 8 \]
+Multiply through by 2 to clear the fraction:
+\[ 16 - 19d + 2(m-1)d = 16 \]
+\[ 16 - 19d + 2md - 2d = 16 \]
+Combine like terms:
+\[ 16 + 2md - 21d = 16 \]
+Subtract 16 from both sides:
+\[ 2md - 21d = 0 \]
+Factor out \(d\):
+\[ d(2m - 21) = 0 \]
+Since \(d \neq 0\):
+\[ 2m - 21 = 0 \]
+Solve for \(m\):
+\[ 2m = 21 \]
+\[ m = \frac{21}{2} \]
+\[ m = 10.5 \]
+
+Thus, the value of \(m\) is \(\boxed{10.5}\).",False,,cn_k12
+nm-5008,0,"First, we know that $\overrightarrow{a}$ and $\overrightarrow{b}$ are mutually perpendicular unit vectors, so $\overrightarrow{a} \cdot \overrightarrow{b} = 0$ and $|\overrightarrow{a}| = |\overrightarrow{b}| = 1$.
+
+The angle between $\overrightarrow{a} + \overrightarrow{b}$ and $λ\overrightarrow{a} - \overrightarrow{b}$ is obtuse if their dot product is negative. Let's denote $\overrightarrow{u} = \overrightarrow{a} + \overrightarrow{b}$ and $\overrightarrow{v} = λ\overrightarrow{a} - \overrightarrow{b}$.
+
+The dot product $\overrightarrow{u} \cdot \overrightarrow{v}$ is given by:
+\[
+(\overrightarrow{a} + \overrightarrow{b}) \cdot (λ\overrightarrow{a} - \overrightarrow{b}) = λ(\overrightarrow{a} \cdot \overrightarrow{a}) - (\overrightarrow{a} \cdot \overrightarrow{b}) + λ(\overrightarrow{b} \cdot \overrightarrow{a}) - (\overrightarrow{b} \cdot \overrightarrow{b})
+\]
+
+Since $\overrightarrow{a} \cdot \overrightarrow{a} = 1$, $\overrightarrow{b} \cdot \overrightarrow{b} = 1$, and $\overrightarrow{a} \cdot \overrightarrow{b} = 0$, this simplifies to:
+\[
+λ(1) - 0 + λ(0) - 1 = λ - 1
+\]
+
+For the angle to be obtuse, the dot product must be negative:
+\[
+λ - 1 < 0 \implies λ < 1
+\]
+
+Thus, a suitable value for $\lambda$ is any value less than 1. For simplicity, we can choose $\lambda = 0$.
+
+\[
+\boxed{0}
+\]",True,,cn_k12
+nm-5038,0,"First, analyze the inequality \(\frac{x-a}{x-b} > 0\). The critical points are \(x = a\) and \(x = b\), which divide the real number line into three intervals: \((-\infty, a)\), \((a, b)\), and \((b, +\infty)\).
+
+Given the solution set \((- \infty, 1) \cup (4, +\infty)\), we can infer that the critical points \(a\) and \(b\) must be 1 and 4, respectively. This is because the inequality changes sign at these points, and the solution set excludes the interval \((1, 4)\).
+
+Thus, \(a = 1\) and \(b = 4\).
+
+Now, calculate \(a + b\):
+\[ a + b = 1 + 4 = 5 \]
+
+The final answer is \(\boxed{5}\).",True,,cn_k12
+nm-5077,0,"Given the quadratic equation \(4x^2 - 4mx + m + 2 = 0\), we know that the roots \(\alpha\) and \(\beta\) satisfy the relationships derived from Vieta's formulas:
+
+1. \(\alpha + \beta = \frac{4m}{4} = m\)
+2. \(\alpha \beta = \frac{m+2}{4}\)
+
+We need to find the value of \(m\) that minimizes \(\alpha^2 + \beta^2\).
+
+First, express \(\alpha^2 + \beta^2\) in terms of \(\alpha + \beta\) and \(\alpha \beta\):
+
+\[
+\alpha^2 + \beta^2 = (\alpha + \beta)^2 - 2\alpha \beta
+\]
+
+Substitute the known values:
+
+\[
+\alpha^2 + \beta^2 = m^2 - 2 \left(\frac{m+2}{4}\right)
+\]
+
+Simplify the expression:
+
+\[
+\alpha^2 + \beta^2 = m^2 - \frac{2(m+2)}{4} = m^2 - \frac{m+2}{2}
+\]
+
+Combine the terms:
+
+\[
+\alpha^2 + \beta^2 = m^2 - \frac{m}{2} - 1
+\]
+
+To find the minimum value, take the derivative with respect to \(m\) and set it to zero:
+
+\[
+\frac{d}{dm} \left(m^2 - \frac{m}{2} - 1\right) = 2m - \frac{1}{2} = 0
+\]
+
+Solve for \(m\):
+
+\[
+2m = \frac{1}{2} \implies m = \frac{1}{4}
+\]
+
+Substitute \(m = \frac{1}{4}\) back into the expression for \(\alpha^2 + \beta^2\):
+
+\[
+\alpha^2 + \beta^2 = \left(\frac{1}{4}\right)^2 - \frac{\frac{1}{4}}{2} - 1 = \frac{1}{16} - \frac{1}{8} - 1 = \frac{1}{16} - \frac{2}{16} - \frac{16}{16} = \frac{1 - 2 - 16}{16} = \frac{-17}{16}
+\]
+
+Thus, the minimum value of \(\alpha^2 + \beta^2\) is \(\boxed{-\frac{17}{16}}\).",False,,cn_k12
+nm-5159,0,"First, note that the trapezoid ABCD is divided into two parts of equal area by the line EF. The area of a trapezoid is given by the formula:
+
+\[ \text{Area} = \frac{1}{2} \times (\text{sum of parallel sides}) \times \text{height} \]
+
+Let the height of the trapezoid be \( h \). The area of trapezoid ABCD is:
+
+\[ \text{Area}_{ABCD} = \frac{1}{2} \times (3 + 7) \times h = 5h \]
+
+Since EF divides the trapezoid into two parts of equal area, each part has an area of \( \frac{5h}{2} \).
+
+Consider the smaller trapezoid ABEF. Its area is:
+
+\[ \text{Area}_{ABEF} = \frac{1}{2} \times (3 + x) \times h_1 \]
+
+where \( x \) is the length of AF and \( h_1 \) is the height of ABEF. Since ABEF has half the area of ABCD, we have:
+
+\[ \frac{1}{2} \times (3 + x) \times h_1 = \frac{5h}{2} \]
+
+Simplifying, we get:
+
+\[ (3 + x) \times h_1 = 5h \]
+
+Since \( h_1 \) is proportional to \( h \) and the height of ABEF is \( \frac{h}{2} \) (because EF divides the trapezoid into two equal areas), we have:
+
+\[ h_1 = \frac{h}{2} \]
+
+Substituting \( h_1 \) into the equation:
+
+\[ (3 + x) \times \frac{h}{2} = \frac{5h}{2} \]
+
+Solving for \( x \):
+
+\[ 3 + x = 5 \]
+
+\[ x = 2 \]
+
+Thus, the length of AF is \( \boxed{2} \) cm.",False,,cn_k12
+nm-5184,0,"First, convert each fraction to decimal form and round to three decimal places:
+
+1. \(\frac{60}{4} = 15.000\)
+2. \(\frac{19}{6} \approx 3.167\)
+3. \(0.25\) remains \(0.250\)
+4. \(0.08\) remains \(0.080\)
+
+Next, convert each decimal back to its simplest fraction form:
+
+1. \(15.000 = \frac{15000}{1000} = \frac{15}{1} = 15\)
+2. \(3.167 \approx \frac{3167}{1000} = \frac{3167}{1000}\)
+3. \(0.250 = \frac{250}{1000} = \frac{1}{4}\)
+4. \(0.080 = \frac{80}{1000} = \frac{2}{25}\)
+
+The final answers are:
+
+\(\boxed{15}\)
+\(\boxed{\frac{3167}{1000}}\)
+\(\boxed{\frac{1}{4}}\)
+\(\boxed{\frac{2}{25}}\)",True,,cn_k12
+nm-5195,0,"First, we start with the given recurrence relation: \( a_{n+1} = a_n + 2n \) and the initial condition \( a_1 = 12 \).
+
+1. Calculate \( a_2 \):
+   \[
+   a_2 = a_1 + 2 \cdot 1 = 12 + 2 = 14
+   \]
+
+2. Calculate \( a_3 \):
+   \[
+   a_3 = a_2 + 2 \cdot 2 = 14 + 4 = 18
+   \]
+
+3. Calculate \( a_4 \):
+   \[
+   a_4 = a_3 + 2 \cdot 3 = 18 + 6 = 24
+   \]
+
+4. Calculate \( a_5 \):
+   \[
+   a_5 = a_4 + 2 \cdot 4 = 24 + 8 = 32
+   \]
+
+5. Calculate \( a_6 \):
+   \[
+   a_6 = a_5 + 2 \cdot 5 = 32 + 10 = 42
+   \]
+
+6. Calculate \( a_7 \):
+   \[
+   a_7 = a_6 + 2 \cdot 6 = 42 + 12 = 54
+   \]
+
+7. Calculate \( a_8 \):
+   \[
+   a_8 = a_7 + 2 \cdot 7 = 54 + 14 = 68
+   \]
+
+8. Calculate \( a_9 \):
+   \[
+   a_9 = a_8 + 2 \cdot 8 = 68 + 16 = 84
+   \]
+
+9. Calculate \( a_{10} \):
+   \[
+   a_{10} = a_9 + 2 \cdot 9 = 84 + 18 = 102
+   \]
+
+10. Calculate \( a_{11} \):
+    \[
+    a_{11} = a_{10} + 2 \cdot 10 = 102 + 20 = 122
+    \]
+
+11. Calculate \( a_{12} \):
+    \[
+    a_{12} = a_{11} + 2 \cdot 11 = 122 + 22 = 144
+    \]
+
+12. Calculate \( a_{13} \):
+    \[
+    a_{13} = a_{12} + 2 \cdot 12 = 144 + 24 = 168
+    \]
+
+13. Calculate \( a_{14} \):
+    \[
+    a_{14} = a_{13} + 2 \cdot 13 = 168 + 26 = 194
+    \]
+
+14. Calculate \( a_{15} \):
+    \[
+    a_{15} = a_{14} + 2 \cdot 14 = 194 + 28 = 222
+    \]
+
+15. Calculate \( a_{16} \):
+    \[
+    a_{16} = a_{15} + 2 \cdot 15 = 222 + 30 = 252
+    \]
+
+16. Calculate \( a_{17} \):
+    \[
+    a_{17} =",False,,cn_k12
+nm-5035,0,"Since \( f(x+1) \) and \( f(x-1) \) are both odd functions, we have:
+\[ f(-x+1) = -f(x+1) \]
+\[ f(-x-1) = -f(x-1) \]
+
+Let's analyze these properties. For \( f(x+1) \) to be odd, we have:
+\[ f(-x+1) = -f(x+1) \]
+
+For \( f(x-1) \) to be odd, we have:
+\[ f(-x-1) = -f(x-1) \]
+
+Now, consider the function \( f(x) \) at specific points:
+1. \( f(0) \) is not necessarily zero.
+2. \( f(1) \) and \( f(-1) \) are related by the odd function property of \( f(x+1) \):
+\[ f(-1+1) = -f(1+1) \implies f(0) = -f(2) \]
+3. \( f(2) \) and \( f(-2) \) are related by the odd function property of \( f(x-1) \):
+\[ f(-2-1) = -f(2-1) \implies f(-3) = -f(1) \]
+4. \( f(3) \) and \( f(-3) \) are related by the odd function property of \( f(x+1) \):
+\[ f(-3+1) = -f(3+1) \implies f(-2) = -f(4) \]
+5. \( f(4) \) and \( f(-4) \) are related by the odd function property of \( f(x-1) \):
+\[ f(-4-1) = -f(4-1) \implies f(-5) = -f(3) \]
+
+By continuing this pattern, we observe that \( f(x) \) must satisfy the odd function properties at various points. To find the zeros in the interval \([0, 100]\), we note that the function \( f(x) \) must have zeros at points where \( f(x) = 0 \).
+
+Given the periodic nature and the odd function properties, we can infer that \( f(x) \) must have zeros at points where \( f(x) = 0 \). By examining the pattern, we see that \( f(x) \) must have zeros at points like \( x = 0, 1, 2, 3, 4, 5, \ldots \).
+
+Thus, the function \( y = f(x) \) has at least 100 zeros in the interval \([0, 100]\).
+
+\boxed{100}",False,,cn_k12
+nm-5082,0,"First, calculate the total number of books sold: 75 + 50 + 64 + 78 + 135 = 402 books.
+
+Next, determine the percentage of books sold: 402 / 402 = 100%.
+
+Since 66.5% of the books were not sold, the remaining 33.5% were sold. Let x be the initial number of books. Then, 0.335x = 402.
+
+Solve for x: x = 402 / 0.335 ≈ 1200.
+
+Therefore, the initial number of books in John's stock was \boxed{1200}.",True,,orca_math
+nm-5174,0,"First, find the value of \( t \) such that vectors \(\overrightarrow{a}\) and \(\overrightarrow{b}\) are collinear. Collinear vectors have a scalar multiple relationship, so we set up the equation:
+
+\[
+\overrightarrow{a} = k \overrightarrow{b}
+\]
+
+This gives us:
+
+\[
+(3, 4) = k (t, -6)
+\]
+
+Equating components, we get:
+
+\[
+3 = kt \quad \text{and} \quad 4 = -6k
+\]
+
+Solving the second equation for \( k \):
+
+\[
+k = -\frac{4}{6} = -\frac{2}{3}
+\]
+
+Substitute \( k \) into the first equation:
+
+\[
+3 = -\frac{2}{3} t
+\]
+
+Solving for \( t \):
+
+\[
+t = 3 \cdot -\frac{3}{2} = -\frac{9}{2}
+\]
+
+Now, we have \(\overrightarrow{b} = \left(-\frac{9}{2}, -6\right)\).
+
+Next, find the projection of \(\overrightarrow{a}\) onto \(\overrightarrow{b}\). The formula for the projection of \(\overrightarrow{a}\) onto \(\overrightarrow{b}\) is:
+
+\[
+\text{proj}_{\overrightarrow{b}} \overrightarrow{a} = \frac{\overrightarrow{a} \cdot \overrightarrow{b}}{\overrightarrow{b} \cdot \overrightarrow{b}} \overrightarrow{b}
+\]
+
+Calculate the dot products:
+
+\[
+\overrightarrow{a} \cdot \overrightarrow{b} = 3 \left(-\frac{9}{2}\right) + 4(-6) = -\frac{27}{2} - 24 = -\frac{27}{2} - \frac{48}{2} = -\frac{75}{2}
+\]
+
+\[
+\overrightarrow{b} \cdot \overrightarrow{b} = \left(-\frac{9}{2}\right)^2 + (-6)^2 = \frac{81}{4} + 36 = \frac{81}{4} + \frac{144}{4} = \frac{225}{4}
+\]
+
+Now, compute the projection:
+
+\[
+\text{proj}_{\overrightarrow{b}} \overrightarrow{a} = \frac{-\frac{75}{2}}{\frac{225}{4}} \overrightarrow{b} = \frac{-\frac{75}{2} \cdot 4}{225} \overrightarrow{b} = \frac{-150}{225} \overrightarrow{b} = -\frac{2}{3} \overrightarrow{b}
+\]
+
+Substitute \(\overrightarrow{b}\):
+
+\[
+-\frac{2}{3} \left(-\frac{9}{2}, -6\right) = \left(3, 4\right)
+\]
+
+Thus, the projection of \(\overrightarrow{a}\) in the direction of \(\overrightarrow{b}\) is:
+
+\[
+\boxed{(3, 4)}
+\]",False,,cn_k12
+nm-5058,0,"First, determine the volume of each brand in the mixture. The total volume of the mixture is 4 liters, and the ratio of brand 'a' to brand 'b' is 3:2.
+
+Volume of brand 'a' = (3/5) * 4 liters = 2.4 liters
+Volume of brand 'b' = (2/5) * 4 liters = 1.6 liters
+
+Next, calculate the weight of each brand in the mixture.
+
+Weight of brand 'a' = 2.4 liters * 900 gm/liter = 2160 gm
+Weight of brand 'b' = 1.6 liters * 800 gm/liter = 1280 gm
+
+Add the weights together to find the total weight of the mixture.
+
+Total weight = 2160 gm + 1280 gm = 3440 gm
+
+Convert the total weight to kilograms.
+
+Total weight in kg = 3440 gm / 1000 = 3.44 kg
+
+The weight of the mixture is \boxed{3.44} kg.",True,,orca_math
+nm-5112,0,"First, we start with the given initial term \( a_1 = -\frac{1}{9} \).
+
+Next, we calculate \( a_2 \):
+\[ a_2 = \frac{a_1}{8a_1 + 1} = \frac{-\frac{1}{9}}{8 \left(-\frac{1}{9}\right) + 1} = \frac{-\frac{1}{9}}{-\frac{8}{9} + 1} = \frac{-\frac{1}{9}}{\frac{1}{9}} = -1 \]
+
+Next, we calculate \( a_3 \):
+\[ a_3 = \frac{a_2}{8a_2 + 1} = \frac{-1}{8(-1) + 1} = \frac{-1}{-8 + 1} = \frac{-1}{-7} = \frac{1}{7} \]
+
+Next, we calculate \( a_4 \):
+\[ a_4 = \frac{a_3}{8a_3 + 1} = \frac{\frac{1}{7}}{8 \left(\frac{1}{7}\right) + 1} = \frac{\frac{1}{7}}{\frac{8}{7} + 1} = \frac{\frac{1}{7}}{\frac{15}{7}} = \frac{1}{15} \]
+
+Next, we calculate \( a_5 \):
+\[ a_5 = \frac{a_4}{8a_4 + 1} = \frac{\frac{1}{15}}{8 \left(\frac{1}{15}\right) + 1} = \frac{\frac{1}{15}}{\frac{8}{15} + 1} = \frac{\frac{1}{15}}{\frac{23}{15}} = \frac{1}{23} \]
+
+Next, we calculate \( a_6 \):
+\[ a_6 = \frac{a_5}{8a_5 + 1} = \frac{\frac{1}{23}}{8 \left(\frac{1}{23}\right) + 1} = \frac{\frac{1}{23}}{\frac{8}{23} + 1} = \frac{\frac{1}{23}}{\frac{31}{23}} = \frac{1}{31} \]
+
+We observe that the terms are decreasing and approaching zero. To find the maximum value, we check the terms we have calculated:
+\[ a_1 = -\frac{1}{9} \]
+\[ a_2 = -1 \]
+\[ a_3 = \frac{1}{7} \]
+\[ a_4 = \frac{1}{15} \]
+\[ a_5 = \frac{1}{23} \]
+\[ a_6 = \frac{1}{31} \]
+
+The maximum value among these terms is \( a_3 = \frac{1}{7} \).
+
+Thus, the maximum value of the terms in the sequence is \(\boxed{\frac{1}{7}}\).",True,,cn_k12
+nm-5152,0,"To find the probability that all letters are put into wrong envelopes, we need to calculate the number of derangements (permutations where no element appears in its original position) of 5 items.
+
+1. Calculate the total number of permutations of 5 items: 5! = 120.
+2. Calculate the number of derangements (denoted as !5) for 5 items. The formula for derangements is:
+   !n = n! * (1 - 1/1! + 1/2! - 1/3! + ... + (-1)^n/n!)
+3. Apply the formula for !5:
+   !5 = 5! * (1 - 1/1! + 1/2! - 1/3! + 1/4! - 1/5!)
+   !5 = 120 * (1 - 1 + 1/2 - 1/6 + 1/24 - 1/120)
+   !5 = 120 * (1/2 - 1/6 + 1/24 - 1/120)
+   !5 = 120 * (60/120 - 20/120 + 5/120 - 1/120)
+   !5 = 120 * 44/120
+   !5 = 44
+4. Calculate the probability:
+   Probability = !5 / 5! = 44 / 120 = 11/30
+
+The final answer is \boxed{\frac{11}{30}}.",True,,orca_math
+nm-5009,0,"First, calculate the total salary for the associates: 75 associates * $30,000 = $2,250,000.
+
+Next, calculate the total salary for the company: 15 managers * average salary of managers + 75 associates * $30,000 = $40,000 * (15 + 75) = $40,000 * 90 = $3,600,000.
+
+Now, find the total salary for the managers: $3,600,000 - $2,250,000 = $1,350,000.
+
+Finally, calculate the average salary for the managers: $1,350,000 / 15 = $90,000.
+
+The average salary of the managers is \boxed{90,000}.",True,,orca_math
+nm-5031,0,"First, since $\overrightarrow{a}$ is parallel to $\overrightarrow{b}$, there exists a scalar $k$ such that $\overrightarrow{b} = k \overrightarrow{a}$. This gives us the equation $(x, 1) = k(4, 2)$. Equating components, we get $x = 4k$ and $1 = 2k$. Solving for $k$, we find $k = \frac{1}{2}$. Substituting $k$ back into the equation for $x$, we get $x = 4 \cdot \frac{1}{2} = 2$. Thus, $\overrightarrow{b} = (2, 1)$.
+
+Next, we find $\overrightarrow{a} + \overrightarrow{b} = (4, 2) + (2, 1) = (6, 3)$. The magnitude of $\overrightarrow{a} + \overrightarrow{b}$ is calculated as $\sqrt{6^2 + 3^2} = \sqrt{36 + 9} = \sqrt{45} = 3\sqrt{5}$.
+
+Thus, the magnitude of $\overrightarrow{a} + \overrightarrow{b}$ is $\boxed{3\sqrt{5}}$.",True,,cn_k12
+nm-5135,0,"First, we know that the magnitude of vector \(\overrightarrow{a}\) is \(|\overrightarrow{a}| = 2\).
+
+The angle between \(\overrightarrow{a}\) and \(\overrightarrow{b}\) is 60°, and the magnitude of \(\overrightarrow{b}\) is \(|\overrightarrow{b}| = 1\).
+
+Using the formula for the magnitude of the sum of two vectors, we have:
+\[ |\overrightarrow{a} + \overrightarrow{b}| = \sqrt{|\overrightarrow{a}|^2 + |\overrightarrow{b}|^2 + 2|\overrightarrow{a}||\overrightarrow{b}|\cos(\theta)} \]
+
+Substituting the given values:
+\[ |\overrightarrow{a} + \overrightarrow{b}| = \sqrt{2^2 + 1^2 + 2 \cdot 2 \cdot 1 \cdot \cos(60^\circ)} \]
+
+Since \(\cos(60^\circ) = \frac{1}{2}\):
+\[ |\overrightarrow{a} + \overrightarrow{b}| = \sqrt{4 + 1 + 2 \cdot 2 \cdot 1 \cdot \frac{1}{2}} \]
+\[ |\overrightarrow{a} + \overrightarrow{b}| = \sqrt{4 + 1 + 2} \]
+\[ |\overrightarrow{a} + \overrightarrow{b}| = \sqrt{7} \]
+
+Thus, the final answer is:
+\[
+\boxed{\sqrt{7}}
+\]",True,,cn_k12
+nm-5125,0,"First, calculate the weight unloaded at the first store: 10% of 50000 pounds is 5000 pounds. Subtract this from the original load: 50000 - 5000 = 45000 pounds remaining.
+
+Next, calculate the weight unloaded at the second store: 20% of 45000 pounds is 9000 pounds. Subtract this from the remaining load: 45000 - 9000 = 36000 pounds.
+
+The weight left on the truck after the two deliveries is \boxed{36000} pounds.",True,,orca_math
+nm-5127,0,"First, we know that the sequence \\(\\{ \frac{a\_n}{n} \\}\\) is arithmetic with a common difference of \(d\). This means that:
+
+\[
+\frac{a_{n+1}}{n+1} = \frac{a_n}{n} + d
+\]
+
+Given \(a_3 = 2\) and \(a_9 = 12\), we can write:
+
+\[
+\frac{a_3}{3} = \frac{2}{3} \quad \text{and} \quad \frac{a_9}{9} = \frac{12}{9} = \frac{4}{3}
+\]
+
+Since the sequence is arithmetic, we have:
+
+\[
+\frac{a_9}{9} = \frac{a_3}{3} + 2d
+\]
+
+Substituting the known values:
+
+\[
+\frac{4}{3} = \frac{2}{3} + 2d
+\]
+
+Solving for \(d\):
+
+\[
+\frac{4}{3} - \frac{2}{3} = 2d \implies \frac{2}{3} = 2d \implies d = \frac{1}{3}
+\]
+
+Now, we need to find \(a_{12}\). Using the formula for the \(n\)-th term of the arithmetic sequence:
+
+\[
+\frac{a_{12}}{12} = \frac{a_3}{3} + 11d
+\]
+
+Substituting the known values:
+
+\[
+\frac{a_{12}}{12} = \frac{2}{3} + 11 \cdot \frac{1}{3} = \frac{2}{3} + \frac{11}{3} = \frac{13}{3}
+\]
+
+Thus,
+
+\[
+a_{12} = 12 \cdot \frac{13}{3} = 4 \cdot 13 = 52
+\]
+
+The final answers are:
+
+\[
+d = \frac{1}{3} \quad \text{and} \quad a_{12} = 52
+\]
+
+\boxed{d = \frac{1}{3}, a_{12} = 52}",False,,cn_k12
+nm-5148,0,"First, calculate Jerry's one-way speed. Jerry runs 4 miles in 15 minutes, which is 0.25 hours. So, his speed is 4 miles / 0.25 hours = 16 miles per hour.
+
+Since Jerry's round trip takes the same time as Carson's one-way trip, Carson's one-way trip also takes 15 minutes, or 0.25 hours.
+
+Carson's speed is 4 miles / 0.25 hours = 16 miles per hour.
+
+\boxed{16} miles per hour.",False,,orca_math
+nm-5192,0,"First, calculate the total marks for the first class: 39 students * 45 marks = 1755 marks.
+Next, calculate the total marks for the second class: 35 students * 70 marks = 2450 marks.
+Add the total marks of both classes: 1755 marks + 2450 marks = 4205 marks.
+Add the number of students in both classes: 39 students + 35 students = 74 students.
+Finally, calculate the total average marks: 4205 marks / 74 students = 57.5 marks.
+The total average marks of all the students in both classes is \boxed{57.5}.",False,,orca_math
+nm-5071,0,"The golden ratio, denoted by the Greek letter phi (φ), is approximately 1.618. The golden section method divides the interval [1000, m] into two parts such that the ratio of the larger part to the smaller part is equal to the golden ratio.
+
+Let's denote the optimal point as x. According to the golden section method, the optimal point x is found by dividing the interval [1000, m] in the golden ratio.
+
+1. The smaller part is 1000.
+2. The larger part is m - 1000.
+3. The golden ratio condition gives us the equation: (m - 1000) / 1000 = φ.
+
+Solving for m:
+(m - 1000) / 1000 = 1.618
+m - 1000 = 1618
+m = 2618
+
+Thus, the value of m is \boxed{2618}.",False,,cn_k12
+nm-5156,0,"First, we have the ratios given: a : b = 3 : 4, b : c = 7 : 9, and a : d = 0.4166666666666667.
+
+1. Express a : b and b : c in terms of a common variable.
+   a : b = 3 : 4 implies a = 3k and b = 4k for some k.
+   b : c = 7 : 9 implies b = 7m and c = 9m for some m.
+
+2. Equate the expressions for b from both ratios.
+   4k = 7m, so k = 7m/4.
+
+3. Substitute k back into the expression for a.
+   a = 3k = 3(7m/4) = 21m/4.
+
+4. Now we have a : d = 0.4166666666666667.
+   a : d = 21m/4 : d = 0.4166666666666667.
+
+5. Express d in terms of m.
+   d = 21m/4 * (1/0.4166666666666667) = 21m/4 * 2.4 = 12.6m.
+
+6. Now we have c : d.
+   c = 9m and d = 12.6m.
+
+7. Therefore, c : d = 9m : 12.6m = 9 : 12.6.
+
+8. Simplify the ratio by dividing both terms by 1.8.
+   9/1.8 : 12.6/1.8 = 5 : 7.
+
+So, the ratio of c to d is \boxed{5 : 7}.",False,,orca_math
+nm-5089,0,"First, calculate the total area of the mural: 6m * 3m = 18 square meters.
+
+Next, find the cost of the paint: 18 square meters * $4 per square meter = $72.
+
+Subtract the cost of the paint from the total cost to find the labor cost: $192 - $72 = $120.
+
+Now, determine the time it takes to paint the mural: 18 square meters / 1.5 square meters per hour = 12 hours.
+
+Finally, calculate the artist's hourly rate: $120 / 12 hours = $10 per hour.
+
+The artist charges \boxed{10} per hour.",True,,orca_math
+nm-5114,0,"Let's denote the age of the other man who was replaced as \( x \).
+
+1. The average age of the 10 men increases by 6 years when two women are included in place of two men. This means the total age of the 10 men increases by \( 10 \times 6 = 60 \) years.
+2. One of the men is 22 years old, so the total age of the 10 men before the replacement was \( 22 + \text{total age of the other 9 men} \).
+3. When two women are included in place of two men, the total age of the 10 men becomes \( 22 + x + \text{total age of the other 8 men} + 2 \times 50 \).
+4. The increase in total age is 60 years, so we can set up the equation: \( 22 + x + \text{total age of the other 8 men} + 100 = 22 + \text{total age of the other 9 men} + 60 \).
+5. Simplifying, we get: \( x + 122 = \text{total age of the other 9 men} + 60 \).
+6. Since the total age of the other 9 men before the replacement was \( 22 + \text{total age of the other 8 men} \), we can substitute: \( x + 122 = 22 + \text{total age of the other 8 men} + 60 \).
+7. Simplifying further, we get: \( x + 122 = 82 + \text{total age of the other 8 men} \).
+8. Subtracting 82 from both sides, we get: \( x + 40 = \text{total age of the other 8 men} \).
+9. Since the total age of the other 8 men is \( 22 + \text{total age of the other 8 men} \), we can substitute: \( x + 40 = 22 + \text{total age of the other 8 men} \).
+10. Simplifying, we get: \( x + 40 = 22 + (x + 40) \).
+11. Solving for \( x \), we get: \( x + 40 = 22 + x + 40 \).
+12. Subtracting \( x \) and 40 from both sides, we get: \( 0 = 22 \).
+
+This indicates an error in the setup. Let's correct it:
+
+1. The total age of the 10 men before the replacement was \( 22 + \text{total age of the other 9 men} \).
+2. The total age of the 10 men after the replacement is \( 22 + x + \text{total age of the other 8 men} + 100 \).
+3. The increase in total age is 60 years, so: \( 22 + x + \text{total age of the other 8 men} + 100 = 22 + \text{total age of the other 9 men} + 60 \).
+4. Simplifying, we get: \( x + 122 = \text{total age of the other 9 men} + 60 \).
+5. Since the total age of the other 9 men before the replacement was \( 22 + \",False,,orca_math
+nm-5010,0,"Let's denote the total number of students as \( T \).
+
+1. 30% of students are present in school, so the number of students present in school is \( 0.3T \).
+2. The remaining students are \( T - 0.3T = 0.7T \).
+3. These remaining students are divided into two equal groups, so each group has \( 0.7T / 2 = 0.35T \) students.
+4. Only one of these groups is physically in school on any day, so the number of students in school is \( 0.35T \).
+5. We know that 30% of students are present in school, so \( 0.3T = 0.35T \).
+6. Solving for \( T \), we get \( T = 10 \).
+7. The number of students who elected to learn from home is \( 0.7T = 0.7 \times 10 = 7 \).
+8. The percentage of students who elected to learn from home is \( \frac{7}{10} \times 100 = 70\% \).
+
+The final answer is \(\boxed{70}\).",False,,orca_math
+nm-5020,0,"First, identify the odd and even digits: 1, 3, 5 (odd) and 0, 2, 4 (even).
+
+1. Choose 2 odd digits from 1, 3, 5: \(\binom{3}{2} = 3\) ways.
+2. Choose 2 even digits from 0, 2, 4: \(\binom{3}{2} = 3\) ways.
+3. Arrange the 4 chosen digits (2 odd and 2 even) in a four-digit number: \(4! = 24\) ways.
+
+Total number of four-digit numbers: \(3 \times 3 \times 24 = 216\).
+
+\(\boxed{216}\)",False,,cn_k12
+nm-5023,0,"First, solve the inequality for set A: $\frac{x-3}{x+1} \geq 0$.
+
+1. Find the critical points: $x = 3$ and $x = -1$.
+2. Test intervals: $(-\infty, -1)$, $(-1, 3)$, and $(3, \infty)$.
+3. Determine the sign of the expression in each interval:
+   - For $x \in (-\infty, -1)$, both numerator and denominator are negative, so the fraction is positive.
+   - For $x \in (-1, 3)$, numerator is negative and denominator is positive, so the fraction is negative.
+   - For $x \in (3, \infty)$, both numerator and denominator are positive, so the fraction is positive.
+4. Include the critical points where the expression equals zero: $x = 3$.
+5. Combine the intervals: $A = (-\infty, -1) \cup [3, \infty)$.
+
+Next, solve the inequality for set B: $\log_{2}x < 2$.
+
+1. Convert to exponential form: $x < 2^2$.
+2. Simplify: $x < 4$.
+
+Now, find the complement of set A: $∁_{R}A = (-1, 3)$.
+
+Finally, find the intersection of $∁_{R}A$ and B: $(-1, 3) \cap (0, 4) = (0, 3)$.
+
+The final answer is $\boxed{(0, 3)}$.",True,,cn_k12
+nm-5081,0,"First, let's denote the total number of boys in the school as \( x \).
+
+According to the problem, 44% of the boys are Muslims, 28% are Hindus, and 10% are Sikhs. The remaining boys belong to other communities, and there are 117 boys from other communities.
+
+The percentage of boys from other communities is:
+\[ 100\% - 44\% - 28\% - 10\% = 18\% \]
+
+So, 18% of the total number of boys is equal to 117:
+\[ 0.18x = 117 \]
+
+To find \( x \), we solve the equation:
+\[ x = \frac{117}{0.18} \]
+\[ x = 650 \]
+
+Therefore, the total number of boys in the school is:
+\[
+\boxed{650}
+\]",True,,orca_math
+nm-5104,0,"Since \( f(x) \) is an odd function, we have \( f(-x) = -f(x) \). Given \( f(x) = \log_{2}(3+x) \) for \( -3 < x < 0 \), we can find \( f(0) \) and \( f(1) \).
+
+1. For \( f(0) \):
+   Since \( f(x) \) is odd, \( f(0) = 0 \).
+
+2. For \( f(1) \):
+   Since \( f(x) \) is odd, \( f(1) = -f(-1) \).
+   We know \( f(-1) = \log_{2}(3 + (-1)) = \log_{2}(2) = 1 \).
+   Therefore, \( f(1) = -1 \).
+
+3. Adding \( f(0) \) and \( f(1) \):
+   \( f(0) + f(1) = 0 + (-1) = -1 \).
+
+The final answer is \(\boxed{-1}\).",True,,cn_k12
+nm-5078,0,"First, calculate the correct product: 138 * 43 = 6054.
+
+Next, calculate the incorrect product: 138 * 34 = 4692.
+
+Finally, find the difference between the correct and incorrect products: 6054 - 4692 = 1362.
+
+The answer is \boxed{1362}.",False,,orca_math
+nm-5107,0,"Since \( f(x) \) is an even function, we have \( f(-x) = f(x) \). Given \( f(x) = 2x - x^2 \) for \( x \geq 0 \), we need to find \( f(x) \) for \( x < 0 \).
+
+1. For \( x < 0 \), let \( x = -y \) where \( y > 0 \).
+2. Substitute \( x = -y \) into \( f(x) \):
+   \[
+   f(-y) = 2(-y) - (-y)^2 = -2y - y^2
+   \]
+3. Since \( f(x) \) is even, \( f(-y) = f(y) \):
+   \[
+   f(y) = -2y - y^2
+   \]
+4. Substitute back \( y = -x \):
+   \[
+   f(x) = -2(-x) - (-x)^2 = 2x - x^2
+   \]
+
+Thus, for \( x < 0 \), \( f(x) = 2x - x^2 \).
+
+\[
+\boxed{2x - x^2}
+\]",False,,cn_k12
+nm-5185,0,"First, we need to determine the value of \( \log_{2}9 \). Since \( 9 = 2^{\log_{2}9} \), we have \( \log_{2}9 \approx 3.1699 \).
+
+Next, we use the given piecewise function to find \( f(\log_{2}9) \). Since \( \log_{2}9 > 0 \), we use the second case: \( f(x) = f(x-1) - 1 \).
+
+We start with \( f(\log_{2}9) \):
+\[ f(\log_{2}9) = f(\log_{2}9 - 1) - 1 \]
+
+Since \( \log_{2}9 - 1 \approx 2.1699 \), we continue:
+\[ f(\log_{2}9 - 1) = f(\log_{2}9 - 2) - 1 \]
+
+Since \( \log_{2}9 - 2 \approx 1.1699 \), we continue:
+\[ f(\log_{2}9 - 2) = f(\log_{2}9 - 3) - 1 \]
+
+Since \( \log_{2}9 - 3 \approx 0.1699 \), we continue:
+\[ f(\log_{2}9 - 3) = f(\log_{2}9 - 4) - 1 \]
+
+Since \( \log_{2}9 - 4 \approx -0.8301 \), we use the first case:
+\[ f(\log_{2}9 - 4) = 2^{\log_{2}9 - 4} = 2^{\log_{2}9} \cdot 2^{-4} = 9 \cdot \frac{1}{16} = \frac{9}{16} \]
+
+Now, we backtrack:
+\[ f(\log_{2}9 - 3) = \frac{9}{16} - 1 = \frac{9}{16} - \frac{16}{16} = -\frac{7}{16} \]
+\[ f(\log_{2}9 - 2) = -\frac{7}{16} - 1 = -\frac{7}{16} - \frac{16}{16} = -\frac{23}{16} \]
+\[ f(\log_{2}9 - 1) = -\frac{23}{16} - 1 = -\frac{23}{16} - \frac{16}{16} = -\frac{39}{16} \]
+\[ f(\log_{2}9) = -\frac{39}{16} - 1 = -\frac{39}{16} - \frac{16}{16} = -\frac{55}{16} \]
+
+Thus, the value of \( f(\log_{2}9) \) is \( \boxed{-\frac{55}{16}} \).",True,,cn_k12
+nm-5064,0,"First, calculate the total temperature for Tuesday, Wednesday, and Thursday: 45 °C * 3 = 135 °C.
+
+Next, calculate the total temperature for Wednesday, Thursday, and Friday: 50 °C * 3 = 150 °C.
+
+Since Friday's temperature is 53 °C, subtract it from the total for Wednesday, Thursday, and Friday: 150 °C - 53 °C = 97 °C.
+
+Now, subtract the total for Tuesday, Wednesday, and Thursday from the total for Wednesday, Thursday, and Friday to find Tuesday's temperature: 97 °C - 135 °C = -38 °C.
+
+So, the temperature on Tuesday was \boxed{-38} °C.",False,,orca_math
+nm-5154,0,"First, recall the formula for the sum of the first \( n \) terms of an arithmetic sequence: 
+\[ S_n = \frac{n}{2} (2a + (n-1)d) \]
+
+Given \( S_8 = 2S_4 \), we can write:
+\[ S_8 = \frac{8}{2} (2a + 7d) = 4(2a + 7d) \]
+\[ S_4 = \frac{4}{2} (2a + 3d) = 2(2a + 3d) \]
+
+Setting \( S_8 = 2S_4 \):
+\[ 4(2a + 7d) = 2 \cdot 2(2a + 3d) \]
+\[ 4(2a + 7d) = 4(2a + 3d) \]
+\[ 2a + 7d = 2a + 3d \]
+\[ 7d = 3d \]
+\[ 4d = 0 \]
+\[ d = 0 \]
+
+Since \( d = 0 \), the sequence is constant, and thus \( a_n = a_1 \) for all \( n \).
+
+Now, we need to find \( \frac{a_3}{a_1} \):
+\[ a_3 = a_1 \]
+\[ \frac{a_3}{a_1} = \frac{a_1}{a_1} = 1 \]
+
+Thus, the value is:
+\[
+\boxed{1}
+\]",True,,cn_k12
+nm-5025,0,"First, determine the total number of pieces of wood gathered: 80 pieces.
+
+Next, find out how many pieces of wood each sack can hold: 20 pieces per sack.
+
+Then, divide the total number of pieces of wood by the capacity of each sack: 80 pieces ÷ 20 pieces per sack = 4 sacks.
+
+Therefore, the number of sacks filled is \boxed{4}.",True,,orca_math
+nm-5117,0,"First, since \( m \) and \( n \) are opposite numbers, we have \( m + n = 0 \).
+
+Next, since \( c \) and \( d \) are reciprocals, we have \( cd = 1 \).
+
+The integer part of \( \sqrt{5} \) is 2, so \( a = 2 \).
+
+Now, we need to find the value of \( \sqrt{cd} + 2(m+n) - a \).
+
+Substitute the known values:
+\[ \sqrt{cd} = \sqrt{1} = 1 \]
+\[ 2(m+n) = 2(0) = 0 \]
+\[ a = 2 \]
+
+Thus, the expression becomes:
+\[ 1 + 0 - 2 = -1 \]
+
+The final answer is \(\boxed{-1}\).",True,,cn_k12
+nm-5056,0,"First, we know the number is 349. We need to find the remainder when 349 is divided by 13.
+
+1. Divide 349 by 13: \( 349 \div 13 = 26 \) with a remainder of 11.
+2. Therefore, the remainder when 349 is divided by 13 is 11.
+
+So, the final answer is \boxed{11}.",True,,orca_math
+nm-5080,0,"First, calculate the total cost of the doughnuts: 6 doughnuts * $1 each = $6.
+Next, calculate the total cost of the apple pie slices: 4 slices * $2 each = $8.
+Then, calculate the total cost of the cookies: 15 cookies * $0.60 each = $9.
+Add the costs of the doughnuts, apple pie slices, and cookies: $6 + $8 + $9 = $23.
+Subtract this total from the overall spending to find the cost of the cupcakes: $33 - $23 = $10.
+Finally, determine the number of cupcakes by dividing the cost of the cupcakes by the price per cupcake: $10 / $2 per cupcake = 5 cupcakes.
+The final answer is \boxed{5}.",True,,orca_math
+nm-5084,0,"First, add the cost of the toy cars: $14.88.
+Next, add the cost of the skateboard: $14.88 + $4.88 = $19.76.
+Then, add the cost of the toy trucks: $19.76 + $5.86 = $25.62.
+Finally, add the cost of the pants: $25.62 + $14.55 = $39.17.
+Joan spent a total of $39.17 on toys.
+\boxed{39.17}",False,,orca_math
+nm-5106,0,"Given \( a = 2 \), we substitute \( a \) into the equations:
+
+1. \( a + b + c = 3 \) becomes \( 2 + b + c = 3 \), so \( b + c = 1 \).
+2. \( (a-1)^3 + (b-1)^3 + (c-1)^3 = 0 \) becomes \( (2-1)^3 + (b-1)^3 + (c-1)^3 = 0 \), so \( 1 + (b-1)^3 + (c-1)^3 = 0 \).
+
+Let \( x = b-1 \) and \( y = c-1 \). Then \( x + y = 0 \) (since \( b + c = 1 \) implies \( (b-1) + (c-1) = 0 \)), and the equation becomes \( 1 + x^3 + y^3 = 0 \).
+
+Since \( y = -x \), we substitute \( y \) in the equation:
+
+\[ 1 + x^3 + (-x)^3 = 0 \]
+\[ 1 + x^3 - x^3 = 0 \]
+\[ 1 = 0 \]
+
+This is a contradiction, so we need to re-evaluate the problem. Given \( a = 2 \), we have \( b + c = 1 \). Let's assume \( b = 1 \) and \( c = 0 \) (or vice versa) to satisfy the conditions.
+
+Now, we calculate \( a^2 + b^2 + c^2 \):
+
+\[ a^2 + b^2 + c^2 = 2^2 + 1^2 + 0^2 = 4 + 1 + 0 = 5 \]
+
+Thus, the value of the algebraic expression \( a^2 + b^2 + c^2 \) is \(\boxed{5}\).",True,,cn_k12
+nm-5133,0,"Adam picks 4 apples each day for 30 days, so he picks a total of 4 * 30 = 120 apples in 30 days. After a month, he has collected 230 more apples. Therefore, the total number of apples Adam has collected is 120 + 230 = 350 apples. The final answer is \boxed{350}.",True,,orca_math
+nm-5141,0,"First, we rewrite the quadratic equation as \( ax^2 + 2(2a-1)x + 4(a-3) = 0 \).
+
+For the quadratic equation to have integer roots, the discriminant must be a perfect square. The discriminant \(\Delta\) of the quadratic equation \( ax^2 + bx + c = 0 \) is given by \( b^2 - 4ac \).
+
+Here, \( a = a \), \( b = 2(2a-1) \), and \( c = 4(a-3) \). So, the discriminant is:
+\[
+\Delta = [2(2a-1)]^2 - 4 \cdot a \cdot 4(a-3)
+\]
+\[
+\Delta = 4(2a-1)^2 - 16a(a-3)
+\]
+\[
+\Delta = 4(4a^2 - 4a + 1) - 16a^2 + 48a
+\]
+\[
+\Delta = 16a^2 - 16a + 4 - 16a^2 + 48a
+\]
+\[
+\Delta = 32a + 4
+\]
+
+For the quadratic equation to have integer roots, \( 32a + 4 \) must be a perfect square. Let \( 32a + 4 = k^2 \) for some integer \( k \).
+
+Rearranging, we get:
+\[
+32a = k^2 - 4
+\]
+\[
+a = \frac{k^2 - 4}{32}
+\]
+
+Since \( a \) is a positive integer, \( k^2 - 4 \) must be divisible by 32. We test values of \( k \) to find when \( k^2 - 4 \) is divisible by 32.
+
+For \( k = 6 \):
+\[
+k^2 - 4 = 36 - 4 = 32
+\]
+\[
+a = \frac{32}{32} = 1
+\]
+
+For \( k = 10 \):
+\[
+k^2 - 4 = 100 - 4 = 96
+\]
+\[
+a = \frac{96}{32} = 3
+\]
+
+For \( k = 14 \):
+\[
+k^2 - 4 = 196 - 4 = 192
+\]
+\[
+a = \frac{192}{32} = 6
+\]
+
+For \( k = 18 \):
+\[
+k^2 - 4 = 324 - 4 = 320
+\]
+\[
+a = \frac{320}{32} = 10
+\]
+
+We check if these values of \( a \) make the quadratic equation have integer roots. For \( a = 1 \):
+\[
+x^2 + 6x - 8 = 0
+\]
+The roots are \( x = 1 \) and \( x = -8 \), which are integers.
+
+For \( a = 3 \):
+\[
+3x^2 + 10x - 12 = 0
+\]
+The roots are \( x = 1 \) and \( x = -4 \), which are integers.
+
+For \( a = 6 \):
+\[
+6x^2 + 16x - 24 = 0
+\]
+The roots are \( x",False,,cn_k12
+nm-5068,0,"First, find the complement of set A with respect to I, denoted as \( C_I A \). This is the set of elements in I that are not in A.
+
+\( C_I A = I - A = \{1, 2, 3, 4, 5\} - \{2, 3, 4\} = \{1, 5\} \)
+
+Next, find the intersection of \( C_I A \) and B.
+
+\( C_I A \cap B = \{1, 5\} \cap \{4, 5\} = \{5\} \)
+
+The final answer is \(\boxed{\{5\}}\).",True,,cn_k12
+nm-5074,0,"First, determine the number of windows still needed: 9 - 6 = 3 windows.
+
+Next, find out how long it takes to install the remaining 3 windows: 18 hours.
+
+Finally, calculate the time it takes to install one window: 18 hours / 3 windows = 6 hours per window.
+
+\boxed{6} hours per window.",True,,orca_math
+nm-5126,0,"First, calculate the number of fliers sent out in the morning: 1000 * (1/5) = 200 fliers.
+
+Subtract the fliers sent out in the morning from the total: 1000 - 200 = 800 fliers remaining.
+
+Next, calculate the number of fliers sent out in the afternoon: 800 * (1/4) = 200 fliers.
+
+Subtract the fliers sent out in the afternoon from the remaining fliers: 800 - 200 = 600 fliers.
+
+So, the number of fliers left for the next day is \boxed{600}.",True,,orca_math
+nm-5130,0,"First, calculate the dimensions of the field including the path. The path is 2.5 m wide on all sides, so add 2.5 m to each side of the field's length and width.
+
+New length = 85 m + 2 * 2.5 m = 90 m
+New width = 55 m + 2 * 2.5 m = 60 m
+
+Next, calculate the area of the larger rectangle (field + path).
+
+Area of larger rectangle = 90 m * 60 m = 5400 sq m
+
+Then, calculate the area of the original field.
+
+Area of original field = 85 m * 55 m = 4675 sq m
+
+Subtract the area of the original field from the area of the larger rectangle to find the area of the path.
+
+Area of path = 5400 sq m - 4675 sq m = 725 sq m
+
+Finally, calculate the cost of constructing the path.
+
+Cost = 725 sq m * Rs. 2 per sq m = Rs. 1450
+
+\boxed{1450}",False,,orca_math
+nm-5173,0,"First, we need to find the number of men who have at least one of the items: TV, Radio, or A/C. We use the principle of inclusion-exclusion for three sets:
+
+1. Total men = 100
+2. Men with TV = 75
+3. Men with Radio = 85
+4. Men with A/C = 70
+
+We need to find the number of men who have at least one of these items. Let's denote the sets as follows:
+- T = set of men with TV
+- R = set of men with Radio
+- A = set of men with A/C
+
+Using the principle of inclusion-exclusion:
+\[ |T \cup R \cup A| = |T| + |R| + |A| - |T \cap R| - |T \cap A| - |R \cap A| + |T \cap R \cap A| \]
+
+We know:
+\[ |T \cup R \cup A| \leq 100 \]
+
+To find the maximum possible number of men who have at least one of these items, we assume the minimum overlap between the sets. The minimum overlap occurs when the sets are as disjoint as possible.
+
+Let's assume:
+- \( |T \cap R| = x \)
+- \( |T \cap A| = y \)
+- \( |R \cap A| = z \)
+- \( |T \cap R \cap A| = w \)
+
+We need to find the maximum value of \( |T \cup R \cup A| \).
+
+Using the principle of inclusion-exclusion:
+\[ |T \cup R \cup A| = 75 + 85 + 70 - x - y - z + w \]
+
+To maximize \( |T \cup R \cup A| \), we minimize \( x, y, z \) and maximize \( w \). The minimum values for \( x, y, z \) are 0, and the maximum value for \( w \) is the number of men who have all three items.
+
+Let's assume:
+- \( x = 0 \)
+- \( y = 0 \)
+- \( z = 0 \)
+- \( w = 0 \)
+
+Then:
+\[ |T \cup R \cup A| = 75 + 85 + 70 = 230 \]
+
+Since the total number of men is 100, this is not possible. Therefore, we need to find a feasible solution.
+
+Let's assume:
+- \( x = 0 \)
+- \( y = 0 \)
+- \( z = 0 \)
+- \( w = 0 \)
+
+Then:
+\[ |T \cup R \cup A| = 75 + 85 + 70 - 0 - 0 - 0 + 0 = 230 \]
+
+This is not possible, so we need to find a feasible solution. Let's assume:
+- \( x = 0 \)
+- \( y = 0 \)
+- \( z = 0 \)
+- \( w = 0 \)
+
+Then:
+\[ |T \cup R \cup A| = 75 + 85 + 70 - 0 - 0 - 0 + 0 = 230 \]
+
+This is not possible, so we need to find a feasible solution. Let's assume:
+- \( x = 0 \)
+- \( y = 0 \)
+- \( z = 0 \)
+- \( w = 0 \)
+
+Then:
+\[ |T \cup R \cup A| = ",False,,orca_math
+nm-5132,0,"First, find the complement of set A with respect to the universal set U. The complement of A, denoted as \(\complement_U A\), is the set of elements in U that are not in A. 
+
+\(\complement_U A = U - A = \{2,3,6,8\} - \{2,3\} = \{6,8\}\)
+
+Next, find the intersection of \(\complement_U A\) and B. The intersection of two sets is the set of elements that are common to both sets.
+
+\((\complement_U A) \cap B = \{6,8\} \cap \{2,6,8\} = \{6,8\}\)
+
+So, the final answer is \(\boxed{\{6,8\}}\).",True,,cn_k12
+nm-5144,0,"First, rewrite the ellipse equation in standard form: $\frac{x^2}{16} + \frac{y^2}{4} = 1$.
+
+The line equation is $x + 2y - \sqrt{2} = 0$.
+
+The distance from a point $(x_1, y_1)$ to a line $Ax + By + C = 0$ is given by:
+\[ \text{Distance} = \frac{|Ax_1 + By_1 + C|}{\sqrt{A^2 + B^2}} \]
+
+For the line $x + 2y - \sqrt{2} = 0$, $A = 1$, $B = 2$, and $C = -\sqrt{2}$.
+
+The distance from a point $(x, y)$ on the ellipse to the line is:
+\[ \text{Distance} = \frac{|x + 2y - \sqrt{2}|}{\sqrt{1^2 + 2^2}} = \frac{|x + 2y - \sqrt{2}|}{\sqrt{5}} \]
+
+To maximize this distance, we need to maximize $|x + 2y - \sqrt{2}|$ subject to the ellipse constraint $\frac{x^2}{16} + \frac{y^2}{4} = 1$.
+
+Using Lagrange multipliers, set up the function:
+\[ f(x, y) = x + 2y - \sqrt{2} \]
+\[ g(x, y) = \frac{x^2}{16} + \frac{y^2}{4} - 1 = 0 \]
+
+The gradients are:
+\[ \nabla f = (1, 2) \]
+\[ \nabla g = \left( \frac{x}{8}, \frac{y}{2} \right) \]
+
+Set $\nabla f = \lambda \nabla g$:
+\[ (1, 2) = \lambda \left( \frac{x}{8}, \frac{y}{2} \right) \]
+
+This gives us two equations:
+\[ 1 = \lambda \frac{x}{8} \]
+\[ 2 = \lambda \frac{y}{2} \]
+
+Solving for $\lambda$ from both equations:
+\[ \lambda = \frac{8}{x} \]
+\[ \lambda = \frac{4}{y} \]
+
+Equating the two expressions for $\lambda$:
+\[ \frac{8}{x} = \frac{4}{y} \]
+\[ 8y = 4x \]
+\[ y = \frac{x}{2} \]
+
+Substitute $y = \frac{x}{2}$ into the ellipse equation:
+\[ \frac{x^2}{16} + \frac{\left(\frac{x}{2}\right)^2}{4} = 1 \]
+\[ \frac{x^2}{16} + \frac{x^2}{16} = 1 \]
+\[ \frac{2x^2}{16} = 1 \]
+\[ \frac{x^2}{8} = 1 \]
+\[ x^2 = 8 \]
+\[ x = \pm 2\sqrt{2} \]
+
+For $x = 2\sqrt{2}$, $y = \sqrt{2}$:
+\[ x + 2y - \sqrt{2} = 2\sqrt{2} + 2\sqrt{2} - \sqrt{2} = 3\sqrt{2} \]
+
+For $x = -2\sqrt",False,,cn_k12
+nm-5036,0,"First, calculate the total number of ways to divide 5 students into 3 groups without any restrictions. This is given by the multinomial coefficient:
+
+\[
+\binom{5}{1,1,3} = \frac{5!}{1!1!3!} = 20
+\]
+
+Next, subtract the cases where students A and B are in the same group. Treat A and B as a single entity, so we have 4 entities to divide (AB, C, D, E). The number of ways to divide these 4 entities into 3 groups is:
+
+\[
+\binom{4}{1,1,2} = \frac{4!}{1!1!2!} = 12
+\]
+
+Subtract the restricted cases from the total:
+
+\[
+20 - 12 = 8
+\]
+
+Thus, the number of different allocation methods is \boxed{8}.",False,,cn_k12
+nm-5138,0,"Let's denote the original price of kerosene oil as \( P \) and the original consumption as \( C \). The original expenditure is \( P \times C \).
+
+After the price increase, the new price of kerosene oil is \( P' \). The person reduces his consumption by 20%, so the new consumption is \( 0.8C \).
+
+The new expenditure should be equal to the original expenditure, so we have:
+\[ P' \times 0.8C = P \times C \]
+
+Solving for \( P' \):
+\[ P' = \frac{P \times C}{0.8C} = \frac{P}{0.8} = 1.25P \]
+
+The price of kerosene oil rose by:
+\[ 1.25P - P = 0.25P \]
+
+To find the percentage increase:
+\[ \frac{0.25P}{P} \times 100 = 25\% \]
+
+So, the price of kerosene oil rose by \(\boxed{25\%}\).",True,,orca_math
+nm-5167,0,"First, calculate the total salary of the 20 employees: 20 * 1500 = 30000.
+
+Next, find the new average salary with the manager included: 1500 + 100 = 1600.
+
+Then, calculate the total salary with the manager: 21 * 1600 = 33600.
+
+Finally, find the manager's salary: 33600 - 30000 = 3600.
+
+The manager's monthly salary is \boxed{3600}.",True,,orca_math
+nm-5002,0,"First, calculate the total marks for the first class: 30 students * 40 marks = 1200 marks.
+
+Let the number of students in the second class be x. The total marks for the second class would then be x * 60 marks.
+
+The total number of students in both classes is 30 + x, and the total marks for both classes combined is 1200 + 60x.
+
+The average marks for all students is given as 52.5, so we can set up the equation:
+
+(1200 + 60x) / (30 + x) = 52.5
+
+Multiply both sides by (30 + x) to clear the denominator:
+
+1200 + 60x = 52.5(30 + x)
+
+Distribute 52.5 on the right side:
+
+1200 + 60x = 1575 + 52.5x
+
+Subtract 52.5x from both sides:
+
+1200 + 7.5x = 1575
+
+Subtract 1200 from both sides:
+
+7.5x = 375
+
+Divide both sides by 7.5:
+
+x = 50
+
+So, there are 50 students in the second class.
+
+\boxed{50}",True,,orca_math
+nm-5075,0,"First, let's denote the length of the train as \( L \) meters and its speed as \( v \) meters per second.
+
+1. When the train crosses the man, it covers its own length \( L \) in 17 seconds.
+   \[
+   L = 17v
+   \]
+
+2. When the train crosses the platform, it covers its own length \( L \) plus the length of the platform (260 meters) in 30 seconds.
+   \[
+   L + 260 = 30v
+   \]
+
+3. Substitute \( L \) from the first equation into the second equation:
+   \[
+   17v + 260 = 30v
+   \]
+
+4. Solve for \( v \):
+   \[
+   260 = 30v - 17v
+   \]
+   \[
+   260 = 13v
+   \]
+   \[
+   v = \frac{260}{13}
+   \]
+   \[
+   v = 20 \text{ meters per second}
+   \]
+
+5. Convert the speed from meters per second to kilometers per hour:
+   \[
+   v = 20 \times \frac{3600}{1000} = 72 \text{ kmph}
+   \]
+
+The speed of the train is \(\boxed{72}\) kmph.",True,,orca_math
+nm-5086,0,"Mary needs a total of 10 cups of flour. She has already added 6 cups. To find out how many more cups she needs to add, subtract the amount she has already added from the total amount required:
+
+10 cups (total needed) - 6 cups (already added) = 4 cups
+
+Mary needs to add 4 more cups of flour.
+
+\boxed{4}",True,,orca_math
+nm-5110,0,"First, let's denote the speed of train B as \( v \) kmph.
+
+When the two trains meet, they have traveled for the same amount of time. Let's call this time \( t \) hours.
+
+Train A travels for \( t \) hours at 60 kmph, so the distance it covers is:
+\[ \text{Distance}_A = 60t \]
+
+Train B travels for \( t \) hours at \( v \) kmph, so the distance it covers is:
+\[ \text{Distance}_B = vt \]
+
+After meeting, train A takes 9 hours to reach its destination, so the remaining distance it covers is:
+\[ \text{Distance}_A = 60 \times 9 = 540 \text{ km} \]
+
+Similarly, train B takes 4 hours to reach its destination after meeting, so the remaining distance it covers is:
+\[ \text{Distance}_B = v \times 4 = 4v \text{ km} \]
+
+Since the distances covered after meeting are equal to the distances they initially traveled before meeting, we can set up the following equations:
+\[ 60t = 540 \]
+\[ vt = 4v \]
+
+From the first equation, we solve for \( t \):
+\[ t = \frac{540}{60} = 9 \text{ hours} \]
+
+Now substitute \( t = 9 \) into the second equation:
+\[ 9v = 4v \]
+
+Solving for \( v \):
+\[ 9v - 4v = 0 \]
+\[ 5v = 0 \]
+\[ v = 0 \]
+
+This result is incorrect, so let's re-evaluate the setup. The correct approach is to recognize that the time taken to cover the remaining distances after meeting is directly proportional to the speeds of the trains.
+
+The ratio of the times taken by train A and train B to cover their respective remaining distances is:
+\[ \frac{9}{4} \]
+
+Since the distances covered after meeting are equal, the ratio of their speeds is the inverse of the ratio of their times:
+\[ \frac{v}{60} = \frac{4}{9} \]
+
+Solving for \( v \):
+\[ v = 60 \times \frac{4}{9} = \frac{240}{9} = 26.67 \text{ kmph} \]
+
+Thus, the speed of train B is:
+\[ \boxed{26.67 \text{ kmph}} \]",False,,orca_math
+nm-5137,0,"First, identify the constraints: A cannot participate in physics or chemistry. This leaves us with 3 choices for A (B, C, D) and 4 choices for each of the remaining students (B, C, D, E).
+
+1. Choose A: 3 choices (B, C, D).
+2. Choose B: 4 choices (B, C, D, E).
+3. Choose C: 4 choices (B, C, D, E).
+4. Choose D: 4 choices (B, C, D, E).
+5. Choose E: 4 choices (B, C, D, E).
+
+Multiply the number of choices for each step: 3 * 4 * 4 * 4 = 192.
+
+The final answer is \boxed{192}.",False,,cn_k12
+nm-5193,0,"First, determine the total number of balls Matthias has: 15 basketballs + 18 balls without holes = 33 balls.
+
+Next, subtract the number of balls with holes from the total number of balls: 33 balls - 30 soccer balls with holes - 7 basketballs with holes = 6 balls without holes.
+
+Since Matthias has 18 balls without holes in total, and we know 6 of them are soccer balls, subtract the number of basketballs without holes from the total: 18 balls without holes - 6 soccer balls with holes = 12 soccer balls without holes.
+
+Finally, add the number of soccer balls with holes to the number of soccer balls without holes: 12 soccer balls without holes + 30 soccer balls with holes = 42 soccer balls.
+
+So, Matthias has \boxed{42} soccer balls.",False,,orca_math
+nm-5057,0,"First, express \( y \) in terms of \( x \) from the given equation \( x + 2y - 6 = 0 \):
+
+\[ y = \frac{6 - x}{2} \]
+
+Next, substitute \( y \) into the expression \( \frac{x+2}{y-1} \):
+
+\[ \frac{x+2}{y-1} = \frac{x+2}{\frac{6-x}{2} - 1} = \frac{x+2}{\frac{6-x-2}{2}} = \frac{x+2}{\frac{4-x}{2}} = \frac{2(x+2)}{4-x} \]
+
+Simplify the expression:
+
+\[ \frac{2(x+2)}{4-x} = \frac{2x + 4}{4 - x} \]
+
+Now, analyze the range of \( \frac{2x + 4}{4 - x} \) for \( 0 < x < 3 \).
+
+1. As \( x \) approaches 0 from the right, \( \frac{2x + 4}{4 - x} \) approaches \( \frac{4}{4} = 1 \).
+2. As \( x \) approaches 3 from the left, \( \frac{2x + 4}{4 - x} \) approaches \( \frac{2(3) + 4}{4 - 3} = \frac{10}{1} = 10 \).
+
+Since \( \frac{2x + 4}{4 - x} \) is continuous and differentiable in the interval \( 0 < x < 3 \), and it approaches 1 as \( x \) approaches 0 and 10 as \( x \) approaches 3, the range of \( \frac{2x + 4}{4 - x} \) is from 1 to 10.
+
+Thus, the range of \( \frac{x+2}{y-1} \) is \(\boxed{(1, 10)}\).",True,,cn_k12
+nm-5059,0,"To find the point through which the graph of \( y = a^{x-1} + 2 \) passes, we need to determine a specific value of \( x \) and calculate the corresponding \( y \).
+
+1. Choose \( x = 1 \).
+2. Substitute \( x = 1 \) into the function: \( y = a^{1-1} + 2 \).
+3. Simplify the exponent: \( y = a^0 + 2 \).
+4. Since \( a^0 = 1 \), we have \( y = 1 + 2 \).
+5. Therefore, \( y = 3 \).
+
+The graph of the function \( y = a^{x-1} + 2 \) passes through the point \( (1, 3) \).
+
+\boxed{(1, 3)}",True,,cn_k12
+nm-5187,0,"Let's denote the initial number of vampires as \( V \).
+
+1. After the first night, each of the \( V \) vampires turns 5 people into vampires, so the number of vampires becomes \( V + 5V = 6V \).
+2. After the second night, each of the \( 6V \) vampires turns 5 more people into vampires, so the number of vampires becomes \( 6V + 5(6V) = 6V + 30V = 36V \).
+3. We know that after two nights, there are 72 vampires, so we set up the equation \( 36V = 72 \).
+4. Solving for \( V \), we get \( V = \frac{72}{36} = 2 \).
+
+Therefore, the initial number of vampires is \( \boxed{2} \).",True,,orca_math
+nm-5016,0,"First, simplify the given coordinates: \( P(\sin 600^\circ, \cos(-120^\circ)) \).
+
+1. Simplify \(\sin 600^\circ\):
+   \[
+   600^\circ = 600^\circ - 360^\circ = 240^\circ
+   \]
+   \[
+   \sin 240^\circ = \sin (180^\circ + 60^\circ) = -\sin 60^\circ = -\frac{\sqrt{3}}{2}
+   \]
+
+2. Simplify \(\cos(-120^\circ)\):
+   \[
+   \cos(-120^\circ) = \cos 120^\circ = \cos (180^\circ - 60^\circ) = -\cos 60^\circ = -\frac{1}{2}
+   \]
+
+So, the coordinates of point \( P \) are \( \left( -\frac{\sqrt{3}}{2}, -\frac{1}{2} \right) \).
+
+Next, find \(\sin \alpha\):
+\[
+\sin \alpha = \frac{y}{r}
+\]
+where \( y = -\frac{1}{2} \) and \( r = \sqrt{\left( -\frac{\sqrt{3}}{2} \right)^2 + \left( -\frac{1}{2} \right)^2} \).
+
+Calculate \( r \):
+\[
+r = \sqrt{\left( -\frac{\sqrt{3}}{2} \right)^2 + \left( -\frac{1}{2} \right)^2} = \sqrt{\frac{3}{4} + \frac{1}{4}} = \sqrt{1} = 1
+\]
+
+Thus,
+\[
+\sin \alpha = \frac{-\frac{1}{2}}{1} = -\frac{1}{2}
+\]
+
+The final answer is:
+\[
+\boxed{-\frac{1}{2}}
+\]",True,,cn_k12
+nm-5028,0,"First, we know that the function \( f(x) = x^a \) passes through the point \( (2, \sqrt{2}) \). This means that \( f(2) = \sqrt{2} \).
+
+So, we have:
+\[ 2^a = \sqrt{2} \]
+
+We know that \( \sqrt{2} = 2^{1/2} \), so:
+\[ 2^a = 2^{1/2} \]
+
+Since the bases are the same, we can equate the exponents:
+\[ a = \frac{1}{2} \]
+
+Now, we need to find \( f(4) \):
+\[ f(4) = 4^{1/2} \]
+
+Since \( 4^{1/2} = \sqrt{4} = 2 \), we have:
+\[ f(4) = 2 \]
+
+Thus, the value of \( f(4) \) is \(\boxed{2}\).",True,,cn_k12
+nm-5006,0,"First, calculate the total weight of the men: 8 men * 190 pounds = 1520 pounds.
+Next, calculate the total weight of the women: 6 women * 120 pounds = 720 pounds.
+Add the total weights together: 1520 pounds + 720 pounds = 2240 pounds.
+Divide the total weight by the number of people: 2240 pounds / 14 people = 160 pounds.
+The average weight of all 14 men and women is \boxed{160} pounds.",True,,orca_math
+nm-5030,0,"Let's denote the total number of stickers Gary had initially as \( x \).
+
+1. Gary gave 1/3 of his stickers to Lucy, so he gave away \( \frac{x}{3} \) stickers. The remaining stickers are \( x - \frac{x}{3} = \frac{2x}{3} \).
+2. Gary then gave 25% of the remaining stickers to Alex. So, he gave away \( 0.25 \times \frac{2x}{3} = \frac{x}{6} \) stickers. The remaining stickers after giving to Alex are \( \frac{2x}{3} - \frac{x}{6} \).
+3. Simplify the remaining stickers: \( \frac{2x}{3} - \frac{x}{6} = \frac{4x}{6} - \frac{x}{6} = \frac{3x}{6} = \frac{x}{2} \).
+4. We know that after giving stickers to Alex, Gary had 36 stickers left. So, \( \frac{x}{2} = 36 \).
+5. Solving for \( x \), we get \( x = 36 \times 2 = 72 \).
+
+Therefore, Gary had \( \boxed{72} \) stickers at first.",True,,orca_math
+nm-5096,0,"First, find the radius of the sphere using the volume formula for a sphere: \( V = \frac{4}{3}\pi r^3 \).
+
+Given \( V = \frac{9}{16}\pi \), we have:
+\[ \frac{4}{3}\pi r^3 = \frac{9}{16}\pi \]
+
+Divide both sides by \( \pi \):
+\[ \frac{4}{3} r^3 = \frac{9}{16} \]
+
+Multiply both sides by \( \frac{3}{4} \):
+\[ r^3 = \frac{9}{16} \times \frac{3}{4} = \frac{27}{64} \]
+
+Take the cube root of both sides:
+\[ r = \sqrt[3]{\frac{27}{64}} = \frac{3}{4} \]
+
+The diameter of the sphere is twice the radius:
+\[ d = 2r = 2 \times \frac{3}{4} = \frac{3}{2} \]
+
+The diameter of the sphere is equal to the space diagonal of the cube. The space diagonal \( d \) of a cube with edge length \( a \) is given by:
+\[ d = a\sqrt{3} \]
+
+Set the diameter equal to the space diagonal:
+\[ a\sqrt{3} = \frac{3}{2} \]
+
+Solve for \( a \):
+\[ a = \frac{3}{2\sqrt{3}} = \frac{3}{2\sqrt{3}} \times \frac{\sqrt{3}}{\sqrt{3}} = \frac{3\sqrt{3}}{6} = \frac{\sqrt{3}}{2} \]
+
+Thus, the edge length of the cube is:
+\[ \boxed{\frac{\sqrt{3}}{2}} \]",True,,cn_k12
+nm-5097,0,"First, determine the total number of balls in the bag: 3 white balls + 7 red balls = 10 balls.
+
+Next, calculate the probability of drawing a red ball. The number of red balls is 7, and the total number of balls is 10.
+
+The probability is given by the ratio of the number of red balls to the total number of balls: 7/10.
+
+Thus, the probability of drawing a red ball is \boxed{\frac{7}{10}}.",True,,cn_k12
+nm-5149,0,"First, determine the work rate of 30 persons building a 100 m wall in 18 days. The work rate is calculated as follows:
+
+Work rate = Work done / (Number of persons * Time taken)
+Work rate = 100 m / (30 persons * 18 days)
+Work rate = 100 m / 540 person-days
+Work rate = 100/540 m/person-day
+Work rate = 10/54 m/person-day
+Work rate = 5/27 m/person-day
+
+Next, find the work rate of 18 persons building a wall in 42 days. Since the work rate is directly proportional to the number of persons, we can set up the following proportion:
+
+(18 persons * 42 days) / Work rate = 18 persons * 42 days / (5/27 m/person-day)
+Work rate = (18 * 42) / (5/27)
+Work rate = 756 / (5/27)
+Work rate = 756 * (27/5)
+Work rate = 756 * 5.4
+Work rate = 4053.6 m/person-day
+
+Now, calculate the length of the first wall using the work rate of 18 persons:
+
+Length of first wall = Work rate * (Number of persons * Time taken)
+Length of first wall = 4053.6 m/person-day * (18 persons * 42 days)
+Length of first wall = 4053.6 * 756
+Length of first wall = 3056736 m
+
+The length of the first wall is \boxed{3056736} meters.",False,,orca_math
+nm-5168,0,"Let's denote the number of adults as A and the number of children as C.
+
+1. We know the total attendance is 578, so we have the equation:
+   A + C = 578
+
+2. We also know the total receipts were $985.00, with adults paying $2.00 each and children paying $1.50 each. This gives us the equation:
+   2A + 1.5C = 985
+
+3. We can solve the first equation for C:
+   C = 578 - A
+
+4. Substitute C in the second equation:
+   2A + 1.5(578 - A) = 985
+
+5. Distribute the 1.5:
+   2A + 867 - 1.5A = 985
+
+6. Combine like terms:
+   0.5A + 867 = 985
+
+7. Subtract 867 from both sides:
+   0.5A = 118
+
+8. Divide by 0.5:
+   A = 236
+
+So, the number of adults who attended the concert is \boxed{236}.",True,,orca_math
+nm-5172,0,"First, determine the total number of books needed to make the library 90% full. Karson needs to buy 240 more books to reach this point, so the total number of books required to be 90% full is 120 + 240 = 360 books.
+
+Next, calculate the capacity of the library. Since 360 books represent 90% of the library's capacity, we can set up the equation: 0.9 * capacity = 360.
+
+Solving for the capacity, we get: capacity = 360 / 0.9 = 400.
+
+Therefore, the capacity of Karson's home library is \boxed{400}.",True,,orca_math
+nm-5090,0,"First, determine the number of outlets needed per room: 6 outlets.
+
+Next, divide the total number of outlets needed by the number of outlets per room: 42 outlets ÷ 6 outlets/room = 7 rooms.
+
+Therefore, the house has \boxed{7} rooms.",True,,orca_math
+nm-5108,0,"Given the geometric sequence \(\{a_n\}\), we know that each term can be expressed as \(a_n = a_1 \cdot r^{n-1}\), where \(a_1\) is the first term and \(r\) is the common ratio.
+
+1. Express \(a_3\) and \(a_7\) in terms of \(a_1\) and \(r\):
+   \[
+   a_3 = a_1 \cdot r^2 \quad \text{and} \quad a_7 = a_1 \cdot r^6
+   \]
+2. Given \(a_3 \cdot a_7 = 6\):
+   \[
+   (a_1 \cdot r^2) \cdot (a_1 \cdot r^6) = 6 \implies a_1^2 \cdot r^8 = 6
+   \]
+
+3. Express \(a_2\), \(a_4\), \(a_6\), and \(a_8\) in terms of \(a_1\) and \(r\):
+   \[
+   a_2 = a_1 \cdot r \quad a_4 = a_1 \cdot r^3 \quad a_6 = a_1 \cdot r^5 \quad a_8 = a_1 \cdot r^7
+   \]
+
+4. Calculate the product \(a_2 \cdot a_4 \cdot a_6 \cdot a_8\):
+   \[
+   a_2 \cdot a_4 \cdot a_6 \cdot a_8 = (a_1 \cdot r) \cdot (a_1 \cdot r^3) \cdot (a_1 \cdot r^5) \cdot (a_1 \cdot r^7)
+   \]
+   \[
+   = a_1^4 \cdot r^{1+3+5+7} = a_1^4 \cdot r^{16}
+   \]
+
+5. Substitute \(a_1^2 \cdot r^8 = 6\) into the expression:
+   \[
+   a_1^4 \cdot r^{16} = (a_1^2 \cdot r^8)^2 = 6^2 = 36
+   \]
+
+Thus, the final answer is \(\boxed{36}\).",True,,cn_k12
+nm-5155,0,"First, determine the work rates of Jake and Paul. Jake can dig the well in 16 days, so his work rate is 1/16 of the well per day. Paul can dig the well in 24 days, so his work rate is 1/24 of the well per day.
+
+Next, find the combined work rate of Jake and Paul together. Add their individual work rates:
+(1/16) + (1/24) = (3/48) + (2/48) = 5/48 of the well per day.
+
+Since Jake, Paul, and Hari together can dig the well in 8 days, their combined work rate is 1/8 of the well per day.
+
+Let H be the number of days Hari takes to dig the well alone. Hari's work rate is 1/H of the well per day.
+
+Set up the equation for their combined work rate:
+(5/48) + (1/H) = 1/8
+
+Solve for H:
+(5/48) + (1/H) = 1/8
+(1/H) = 1/8 - 5/48
+(1/H) = (6/48) - (5/48)
+(1/H) = 1/48
+
+Therefore, Hari alone can dig the well in 48 days.
+
+\boxed{48}",True,,orca_math
+nm-5171,0,"To determine the values of \(a\) and \(b\) such that the given equation \(x^{a-2} - 2y^{a-b+5} = 1\) is a linear equation in two variables \(x\) and \(y\), we need to ensure that the exponents of \(x\) and \(y\) are both 1.
+
+1. Set the exponent of \(x\) to 1: \(a - 2 = 1\).
+2. Solve for \(a\): \(a = 3\).
+3. Set the exponent of \(y\) to 1: \(a - b + 5 = 1\).
+4. Substitute \(a = 3\) into the equation: \(3 - b + 5 = 1\).
+5. Simplify: \(8 - b = 1\).
+6. Solve for \(b\): \(b = 7\).
+
+Thus, the values of \(a\) and \(b\) are \(\boxed{3, 7}\).",True,,cn_k12
+nm-5180,0,"First, determine how many peaches Steven has. Since Steven has 18 more peaches than Jill, and Jill has 5 peaches, Steven has 5 + 18 = 23 peaches.
+
+Next, find out how many fewer peaches Jake has compared to Steven. Jake has 17 peaches, and Steven has 23 peaches. The difference is 23 - 17 = 6 peaches.
+
+So, Jake has 6 fewer peaches than Steven.
+
+\boxed{6}",True,,orca_math
+nm-5022,0,"To find the constant term and the middle term in the expansion of \((2x^2 - \frac{1}{x})^6\), we use the binomial theorem. The general term in the expansion of \((a + b)^n\) is given by:
+
+\[ T_k = \binom{n}{k} a^{n-k} b^k \]
+
+Here, \(a = 2x^2\), \(b = -\frac{1}{x}\), and \(n = 6\).
+
+1. **Finding the constant term:**
+   The general term is:
+   \[ T_k = \binom{6}{k} (2x^2)^{6-k} \left(-\frac{1}{x}\right)^k \]
+   Simplifying, we get:
+   \[ T_k = \binom{6}{k} 2^{6-k} x^{2(6-k)} (-1)^k x^{-k} \]
+   \[ T_k = \binom{6}{k} 2^{6-k} (-1)^k x^{12-3k} \]
+
+   For the term to be constant, the exponent of \(x\) must be zero:
+   \[ 12 - 3k = 0 \]
+   \[ k = 4 \]
+
+   Substituting \(k = 4\) into the general term:
+   \[ T_4 = \binom{6}{4} 2^{6-4} (-1)^4 x^{12-3 \cdot 4} \]
+   \[ T_4 = \binom{6}{4} 2^2 (-1)^4 x^0 \]
+   \[ T_4 = \binom{6}{4} 4 \]
+   \[ T_4 = 15 \cdot 4 \]
+   \[ T_4 = 60 \]
+
+   So, the constant term is \(\boxed{60}\).
+
+2. **Finding the middle term:**
+   The middle term in the expansion of \((a + b)^n\) is the \(\left(\frac{n+1}{2}\right)\)-th term when \(n\) is odd. Here, \(n = 6\), so the middle term is the \(\left(\frac{6+1}{2}\right)\)-th term, which is the 4th term.
+
+   Using the general term again:
+   \[ T_4 = \binom{6}{4} (2x^2)^{6-4} \left(-\frac{1}{x}\right)^4 \]
+   \[ T_4 = \binom{6}{4} 2^2 x^4 \left(-\frac{1}{x}\right)^4 \]
+   \[ T_4 = \binom{6}{4} 4 x^4 \frac{1}{x^4} \]
+   \[ T_4 = \binom{6}{4} 4 \]
+   \[ T_4 = 15 \cdot 4 \]
+   \[ T_4 = 60 \]
+
+   So, the middle term is \(\boxed{60}\).
+
+The constant term and the middle term are both \(\boxed{60}\).",False,,cn_k12
+nm-5034,0,"First, calculate the total distance the train travels to cross the bridge. The train's length is 100 meters, and the bridge's length is 275 meters. So, the total distance is 100 + 275 = 375 meters.
+
+Next, determine the time taken to cross this distance, which is given as 30 seconds.
+
+Convert the time from seconds to hours: 30 seconds = 30/3600 hours = 1/120 hours.
+
+Now, calculate the speed in meters per second: speed = distance / time = 375 meters / 30 seconds = 12.5 meters/second.
+
+Convert the speed from meters per second to kilometers per hour: 12.5 meters/second * 3600 seconds/hour / 1000 meters/kilometer = 45 kilometers/hour.
+
+So, the speed of the train is \boxed{45} km/hr.",True,,orca_math
+nm-5072,0,"First, convert the speed of the train from km/h to m/s: 45 km/h = 45 * (1000 m / 3600 s) = 12.5 m/s.
+
+Next, calculate the total distance the train travels in 40 seconds: 12.5 m/s * 40 s = 500 meters.
+
+The total distance the train travels is the sum of the length of the train and the length of the bridge. So, the length of the train is 500 meters - 344.04 meters = 155.96 meters.
+
+The length of the train is \boxed{155.96} meters.",True,,orca_math
+nm-5076,0,"First, calculate the number of shares purchased: Rs. 6240 / Rs. 96 = 65 shares.
+
+Next, calculate the total income from these shares: 65 shares * Rs. 10 (assumed par value) = Rs. 650.
+
+The percentage return on the stock is calculated as: (Income / Investment) * 100 = (650 / 6240) * 100 ≈ 10.42%.
+
+Final answer: \boxed{10.42\%}",True,,orca_math
+nm-5027,0,"First, recognize that the median line of a trapezoid divides it into two smaller trapezoids with equal areas. The median line connects the midpoints of the non-parallel sides, effectively splitting the trapezoid into two smaller trapezoids.
+
+Given that the area of trapezoid ABCD is divided by diagonal BD in the ratio of 3:7, we need to find the ratio of the areas of the two parts created by the median line.
+
+1. The median line divides the trapezoid into two smaller trapezoids.
+2. The median line splits the trapezoid into two parts, each having equal areas.
+3. Since the median line divides the trapezoid into two equal parts, the ratio of the areas of the two parts created by the median line is 1:1.
+
+Thus, the ratio of the two parts into which the area is divided by the median line is \boxed{1:1}.",False,,cn_k12
+nm-5085,0,"Let's denote the price of the pear as \( p \) (in won).
+
+1. The price of the apple is \( p + 2400 \) (since it costs 2,400 won more than the pear).
+2. The sum of the prices of the apple and the pear is given as 15,000 won.
+3. Therefore, we can write the equation: \( p + (p + 2400) = 15000 \).
+4. Simplify the equation: \( 2p + 2400 = 15000 \).
+5. Subtract 2400 from both sides: \( 2p = 12600 \).
+6. Divide both sides by 2: \( p = 6300 \).
+
+The price of the pear is \( \boxed{6300} \) won.",True,,orca_math
+nm-5160,0,"First, express \( y \) in terms of \( x \) using the given equation \( x + 2y = 1 \):
+
+\[ y = \frac{1 - x}{2} \]
+
+Next, substitute \( y \) into the expression \( \frac{1}{x} + \frac{1}{2y} \):
+
+\[ \frac{1}{x} + \frac{1}{2 \cdot \frac{1 - x}{2}} = \frac{1}{x} + \frac{1}{1 - x} \]
+
+Now, we need to find the minimum value of \( \frac{1}{x} + \frac{1}{1 - x} \). Let \( f(x) = \frac{1}{x} + \frac{1}{1 - x} \).
+
+To find the critical points, take the derivative of \( f(x) \) and set it to zero:
+
+\[ f'(x) = -\frac{1}{x^2} + \frac{1}{(1 - x)^2} \]
+
+Set \( f'(x) = 0 \):
+
+\[ -\frac{1}{x^2} + \frac{1}{(1 - x)^2} = 0 \]
+
+\[ \frac{1}{(1 - x)^2} = \frac{1}{x^2} \]
+
+\[ (1 - x)^2 = x^2 \]
+
+\[ 1 - 2x + x^2 = x^2 \]
+
+\[ 1 - 2x = 0 \]
+
+\[ x = \frac{1}{2} \]
+
+Substitute \( x = \frac{1}{2} \) back into the expression for \( y \):
+
+\[ y = \frac{1 - \frac{1}{2}}{2} = \frac{1}{4} \]
+
+Now, evaluate \( \frac{1}{x} + \frac{1}{2y} \) at \( x = \frac{1}{2} \) and \( y = \frac{1}{4} \):
+
+\[ \frac{1}{\frac{1}{2}} + \frac{1}{2 \cdot \frac{1}{4}} = 2 + 2 = 4 \]
+
+Thus, the minimum value is \( \boxed{4} \).",True,,cn_k12
+nm-5162,0,"First, determine the total work in boy-days: 75 boys * 26 days = 1950 boy-days.
+
+Next, find the work required for twice the original work: 1950 boy-days * 2 = 3900 boy-days.
+
+Now, calculate the number of men needed for 3900 boy-days in 20 days: 3900 boy-days / 20 days = 195 men.
+
+Since 195 men are needed for twice the work, the number of men needed for the original work is: 195 men / 2 = 97.5 men.
+
+However, since the number of men must be a whole number, we round up to the nearest whole number: 98 men.
+
+Thus, the number of men needed to complete the work in 20 days is \boxed{98}.",False,,orca_math
+nm-5198,0,"First, find the difference between Vince's and Zachary's bus rides: 0.62 - 0.5 = 0.12. So, Vince's bus ride is 0.12 miles longer than Zachary's. The final answer is \boxed{0.12}.",True,,orca_math
+nm-5049,0,"First, calculate the total cost of the notebooks: 7 notebooks * $4 each = $28.
+Next, calculate the total cost of the books: 2 books * $7 each = $14.
+Then, add the costs of the notebooks and books: $28 + $14 = $42.
+Subtract the total cost from the amount Joe's mother gave him: $56 - $42 = $14.
+Joe has $14 left.
+\boxed{14}",True,,orca_math
+nm-5116,0,"First, solve the inequality \(2x + 4 \geq 0\):
+\[2x + 4 \geq 0\]
+\[2x \geq -4\]
+\[x \geq -2\]
+
+Next, solve the inequality \(6 - x > 3\):
+\[6 - x > 3\]
+\[-x > 3 - 6\]
+\[-x > -3\]
+\[x < 3\]
+
+Combine the two inequalities:
+\[-2 \leq x < 3\]
+
+The integer solutions within this range are \(-2, -1, 0, 1, 2\).
+
+Sum these integers:
+\[-2 + (-1) + 0 + 1 + 2 = 0\]
+
+The sum of all integer solutions is \(\boxed{0}\).",True,,cn_k12
+nm-5143,0,"First, solve for set A: |x-1|<2 implies -2<x-1<2, which simplifies to -1<x<3. So, A = (-1, 3).
+
+Next, solve for set B: 2^x≥1 implies x≥0. So, B = [0, ∞).
+
+Now, find the intersection of A and B: (-1, 3) ∩ [0, ∞) = [0, 3).
+
+Thus, A∩B = \boxed{[0, 3)}.",True,,cn_k12
+nm-5196,0,"First, we know the total age of Kate, Maggie, and Sue is 48. Maggie is 17 years old, and Sue is 12 years old. We can set up the equation:
+
+Kate's age + Maggie's age + Sue's age = Total age
+Kate's age + 17 + 12 = 48
+
+Next, we combine Maggie's and Sue's ages:
+
+Kate's age + 29 = 48
+
+Then, we solve for Kate's age by subtracting 29 from both sides of the equation:
+
+Kate's age = 48 - 29
+Kate's age = 19
+
+So, Kate is \boxed{19} years old.",True,,orca_math
+nm-5003,0,"First, we need to ensure each school gets at least one slot. We start by giving one slot to each of the 7 schools, which uses up 7 slots. This leaves us with 10 - 7 = 3 slots to distribute freely among the 7 schools.
+
+Next, we use the ""stars and bars"" theorem to find the number of ways to distribute these 3 remaining slots among the 7 schools. The formula for distributing \( n \) identical items into \( k \) distinct groups is given by \( \binom{n+k-1}{k-1} \).
+
+Here, \( n = 3 \) (remaining slots) and \( k = 7 \) (schools). So, we calculate:
+
+\[
+\binom{3+7-1}{7-1} = \binom{9}{6}
+\]
+
+We know that \( \binom{9}{6} = \binom{9}{3} \) because \( \binom{n}{k} = \binom{n}{n-k} \). Calculating \( \binom{9}{3} \):
+
+\[
+\binom{9}{3} = \frac{9 \times 8 \times 7}{3 \times 2 \times 1} = 84
+\]
+
+Thus, the total number of ways to distribute the 10 slots among the 7 schools, with each school receiving at least one slot, is \( \boxed{84} \).",True,,cn_k12
+nm-5032,0,"Ned had 19 games before he gave any away. After giving some away, he has 6 games left. To find out how many games he gave away, subtract the number of games he has now from the number of games he had before:
+
+19 - 6 = 13
+
+Ned gave away 13 games to his friend.
+
+\boxed{13}",True,,orca_math
+nm-5065,0,"To find \( r \), we start by using the given sum of the first \( n \) terms of the geometric sequence, \( S_n = 2 \times 3^n + r \).
+
+1. For \( n = 1 \):
+   \[
+   S_1 = 2 \times 3^1 + r = 6 + r
+   \]
+   Since \( S_1 = a_1 \), we have:
+   \[
+   a_1 = 6 + r
+   \]
+
+2. For \( n = 2 \):
+   \[
+   S_2 = 2 \times 3^2 + r = 18 + r
+   \]
+   Since \( S_2 = a_1 + a_2 \), we have:
+   \[
+   a_1 + a_2 = 18 + r
+   \]
+   Substituting \( a_1 = 6 + r \):
+   \[
+   (6 + r) + a_2 = 18 + r
+   \]
+   Solving for \( a_2 \):
+   \[
+   a_2 = 12
+   \]
+
+3. For \( n = 3 \):
+   \[
+   S_3 = 2 \times 3^3 + r = 54 + r
+   \]
+   Since \( S_3 = a_1 + a_2 + a_3 \), we have:
+   \[
+   a_1 + a_2 + a_3 = 54 + r
+   \]
+   Substituting \( a_1 = 6 + r \) and \( a_2 = 12 \):
+   \[
+   (6 + r) + 12 + a_3 = 54 + r
+   \]
+   Solving for \( a_3 \):
+   \[
+   a_3 = 36
+   \]
+
+4. For \( n = 4 \):
+   \[
+   S_4 = 2 \times 3^4 + r = 162 + r
+   \]
+   Since \( S_4 = a_1 + a_2 + a_3 + a_4 \), we have:
+   \[
+   a_1 + a_2 + a_3 + a_4 = 162 + r
+   \]
+   Substituting \( a_1 = 6 + r \), \( a_2 = 12 \), and \( a_3 = 36 \):
+   \[
+   (6 + r) + 12 + 36 + a_4 = 162 + r
+   \]
+   Solving for \( a_4 \):
+   \[
+   a_4 = 90
+   \]
+
+5. For \( n = 5 \):
+   \[
+   S_5 = 2 \times 3^5 + r = 486 + r
+   \]
+   Since \( S_5 = a_1 + a_2 + a_3 + a_4 + a_5 \), we have:
+   \[
+   a_1 + a_2 + a_3 + a_4 + a_5 = 486 + r
+   \]
+   Substituting \( a_1 = 6 + r \), \( a_2 = 12 \), \( a_3 = 36 \), and \( a_4 = 90 \):
+   \[
+   (6 + r) + 12 + ",False,,cn_k12
+nm-5145,0,"To determine the range of values for \( a \) such that the function \( y = x^2 + 2(a-1)x + 2 \) is decreasing on the interval \((-∞, 4]\), we need to analyze the derivative of the function.
+
+1. Compute the derivative of \( y \):
+   \[
+   y' = 2x + 2(a-1)
+   \]
+
+2. For the function to be decreasing on \((-∞, 4]\), the derivative must be less than or equal to zero for all \( x \leq 4 \):
+   \[
+   2x + 2(a-1) \leq 0
+   \]
+
+3. Simplify the inequality:
+   \[
+   x + (a-1) \leq 0
+   \]
+
+4. Rearrange to solve for \( a \):
+   \[
+   a \leq 1 - x
+   \]
+
+5. Since this must hold for all \( x \leq 4 \), we need to find the maximum value of \( 1 - x \) on the interval \((-∞, 4]\). The maximum value occurs at \( x = 4 \):
+   \[
+   a \leq 1 - 4
+   \]
+   \[
+   a \leq -3
+   \]
+
+Thus, the range of values for \( a \) is:
+\[
+\boxed{(-∞, -3]}
+\]",False,,cn_k12
+nm-5026,0,"First, find the slope of line \( l \): \( x - 2y = 3 \). Rewrite it in slope-intercept form \( y = mx + b \):
+
+\[ x - 2y = 3 \]
+\[ -2y = -x + 3 \]
+\[ y = \frac{1}{2}x - \frac{3}{2} \]
+
+The slope of line \( l \) is \( \frac{1}{2} \). The slope of a line perpendicular to \( l \) is the negative reciprocal, which is \( -2 \).
+
+Using the point-slope form of the line equation \( y - y_1 = m(x - x_1) \) with point \( P(1, 2) \) and slope \( -2 \):
+
+\[ y - 2 = -2(x - 1) \]
+\[ y - 2 = -2x + 2 \]
+\[ y = -2x + 4 \]
+
+The equation of the line in slope-intercept form is \( \boxed{y = -2x + 4} \).",True,,cn_k12
+nm-5067,0,"First, determine the brother's current age. In 5 years, the brother will be 21 years old, so his current age is 21 - 5 = 16 years old.
+
+Next, find the combined age of Nick and his sister. Since the brother is half their combined age, the combined age of Nick and his sister is 16 * 2 = 32 years old.
+
+Let Nick's age be N. His sister's age is N + 6. Together, their combined age is N + (N + 6) = 32.
+
+Simplify the equation: 2N + 6 = 32.
+
+Subtract 6 from both sides: 2N = 26.
+
+Divide by 2: N = 13.
+
+So, Nick is \boxed{13} years old.",True,,orca_math
+nm-5079,0,"To find the sum of the coefficients of the terms in the expansion of \((1-x-5y)^5\) that do not contain \(x\), we can substitute \(x = 0\) into the expression. This simplifies the expression to \((1-5y)^5\).
+
+Next, we need to find the sum of the coefficients of the terms in the expansion of \((1-5y)^5\). The sum of the coefficients of a polynomial \(P(y)\) is found by evaluating \(P(1)\).
+
+So, we substitute \(y = 1\) into \((1-5y)^5\):
+
+\[
+(1-5 \cdot 1)^5 = (1-5)^5 = (-4)^5 = -1024
+\]
+
+Thus, the sum of the coefficients of the terms in the expansion of \((1-x-5y)^5\) that do not contain \(x\) is \(\boxed{-1024}\).",True,,cn_k12
+nm-5093,0,"First, determine the amount of salt in the 60% salt solution: 0.60x liters of salt.
+
+Next, calculate the total volume of the resulting mixture: 1 + x liters.
+
+The resulting mixture is a 10% salt solution, so the amount of salt in the mixture is 0.10(1 + x) liters.
+
+Set up the equation: 0.60x = 0.10(1 + x).
+
+Solve for x: 0.60x = 0.10 + 0.10x.
+
+Subtract 0.10x from both sides: 0.50x = 0.10.
+
+Divide both sides by 0.50: x = 0.20.
+
+The value of x is \boxed{0.20}.",True,,orca_math
+nm-5099,0,"First, recognize that \( \cos 2x = 2\cos^2 x - 1 \). Given \( f(\cos x) = \cos 2x \), we can substitute \( \cos x \) with \( y \), so \( f(y) = 2y^2 - 1 \).
+
+Now, we need to find \( f\left(-\frac{1}{2}\right) \). Substitute \( y = -\frac{1}{2} \) into the function:
+
+\[ f\left(-\frac{1}{2}\right) = 2\left(-\frac{1}{2}\right)^2 - 1 \]
+
+Calculate \( \left(-\frac{1}{2}\right)^2 \):
+
+\[ \left(-\frac{1}{2}\right)^2 = \frac{1}{4} \]
+
+Then multiply by 2:
+
+\[ 2 \cdot \frac{1}{4} = \frac{1}{2} \]
+
+Finally, subtract 1:
+
+\[ \frac{1}{2} - 1 = \frac{1}{2} - \frac{2}{2} = -\frac{1}{2} \]
+
+Thus, the value of \( f\left(-\frac{1}{2}\right) \) is \boxed{-\frac{1}{2}}.",True,,cn_k12
+nm-5177,0,"First, convert the speed from km/hr to m/s: 45 km/hr * (1000 m / 1 km) * (1 hr / 3600 s) = 12.5 m/s.
+
+Next, calculate the distance the train travels in 30 seconds: 12.5 m/s * 30 s = 375 meters.
+
+The total distance covered by the train is the sum of the length of the train and the length of the bridge. So, 375 meters = 130 meters (train length) + length of the bridge.
+
+Solving for the length of the bridge: length of the bridge = 375 meters - 130 meters = 245 meters.
+
+\boxed{245} meters.",True,,orca_math
+nm-5024,0,"The given hyperbola is \(x^2 - ky^2 = 1\). This is a standard form of a hyperbola centered at the origin with a horizontal transverse axis. The standard form for such a hyperbola is \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\).
+
+Comparing the given equation with the standard form, we identify:
+\[ a^2 = 1 \]
+\[ b^2 = \frac{1}{k} \]
+
+The distance from the center to each focus (c) is given by:
+\[ c = \sqrt{a^2 + b^2} \]
+
+Given that one focus is at \((3,0)\), we know \(c = 3\). Substituting the values of \(a^2\) and \(b^2\):
+\[ 3 = \sqrt{1 + \frac{1}{k}} \]
+
+Squaring both sides to eliminate the square root:
+\[ 9 = 1 + \frac{1}{k} \]
+
+Subtract 1 from both sides:
+\[ 8 = \frac{1}{k} \]
+
+Solving for \(k\):
+\[ k = \frac{1}{8} \]
+
+Thus, the value of \(k\) is \(\boxed{\frac{1}{8}}\).",True,,cn_k12
+nm-5043,0,"First, identify the terms involving $y$: $4xy^{3}$ and $-3x^{2}y^{2}$. Arrange these terms in descending order of $y$: $4xy^{3}$, $-3x^{2}y^{2}$.
+
+Next, consider the constant term $1$ and the term $-2x^{3}y$. Since $y$ is not present in $-2x^{3}y$, it remains as is.
+
+Combine the terms: $-2x^{3}y + 4xy^{3} - 3x^{2}y^{2} + 1$.
+
+The final answer is: $\boxed{-2x^{3}y + 4xy^{3} - 3x^{2}y^{2} + 1}$.",True,,cn_k12
+nm-5083,0,"Given the coordinates of point \( P(2, -1) \) with respect to the origin, we have:
+
+1. \( b - 1 = 2 \)
+2. \( a + 3 = -1 \)
+
+Solving the first equation:
+\[ b - 1 = 2 \]
+\[ b = 3 \]
+
+Solving the second equation:
+\[ a + 3 = -1 \]
+\[ a = -4 \]
+
+Now, we find \( a + b \):
+\[ a + b = -4 + 3 = -1 \]
+
+Thus, the value of \( a + b \) is \(\boxed{-1}\).",True,,cn_k12
+nm-5124,0,"First, let's denote the original price per kg of oil as \( P \).
+
+The housewife originally spent Rs. 600 to buy oil. After a 25% reduction, the new price per kg becomes \( 0.75P \).
+
+With the reduced price, she can now buy 5 kg more for Rs. 600. So, the amount of oil she could originally buy at the original price \( P \) is \( \frac{600}{P} \) kg.
+
+With the reduced price, she can buy \( \frac{600}{0.75P} \) kg of oil. According to the problem, this is 5 kg more than what she could originally buy:
+
+\[
+\frac{600}{0.75P} = \frac{600}{P} + 5
+\]
+
+Solving for \( P \):
+
+\[
+\frac{600}{0.75P} = \frac{600}{P} + 5
+\]
+
+Multiply both sides by \( 0.75P \):
+
+\[
+600 = 0.75 \times 600 + 5 \times 0.75P
+\]
+
+\[
+600 = 450 + 3.75P
+\]
+
+Subtract 450 from both sides:
+
+\[
+150 = 3.75P
+\]
+
+Divide both sides by 3.75:
+
+\[
+P = \frac{150}{3.75} = 40
+\]
+
+The original price per kg of oil was Rs. 40. The reduced price per kg is:
+
+\[
+0.75 \times 40 = 30
+\]
+
+So, the reduced price per kg of oil is \(\boxed{30}\).",True,,orca_math
+nm-5129,0,"First, we know the original number is 127. When 127 is divided by 25, the quotient and remainder are given as follows: quotient = some value, remainder = 2.
+
+We can express this relationship using the division algorithm: 
+\[ 127 = 25 \times \text{quotient} + 2 \]
+
+To find the quotient, we rearrange the equation:
+\[ 127 - 2 = 25 \times \text{quotient} \]
+\[ 125 = 25 \times \text{quotient} \]
+
+Next, we solve for the quotient by dividing both sides by 25:
+\[ \text{quotient} = \frac{125}{25} \]
+\[ \text{quotient} = 5 \]
+
+Thus, the quotient is \boxed{5}.",True,,orca_math
+nm-5158,0,"First, calculate each number:
+-2^4 = -16
++15 = 15
+-18 = -18
+(-4)^2 = 16
+
+Next, identify the largest and smallest numbers:
+Largest: 16
+Smallest: -18
+
+Finally, find the sum of the largest and smallest numbers:
+16 + (-18) = -2
+
+The final answer is \boxed{-2}.",True,,cn_k12
+nm-5021,0,"First, find the derivative of the function \( y = x^2 - 3x \). The derivative is \( y' = 2x - 3 \).
+
+Since the tangent line is parallel to the x-axis, the slope of the tangent line is 0. Set the derivative equal to 0: \( 2x - 3 = 0 \).
+
+Solve for \( x \): \( 2x = 3 \), so \( x = \frac{3}{2} \).
+
+Substitute \( x = \frac{3}{2} \) back into the original function to find \( y \): \( y = \left( \frac{3}{2} \right)^2 - 3 \left( \frac{3}{2} \right) = \frac{9}{4} - \frac{9}{2} = \frac{9}{4} - \frac{18}{4} = -\frac{9}{4} \).
+
+Thus, the coordinates of point \( P \) are \( \left( \frac{3}{2}, -\frac{9}{4} \right) \).
+
+\boxed{\left( \frac{3}{2}, -\frac{9}{4} \right)}",False,,cn_k12
+nm-5062,0,"First, find the value of a using the given information: 8 is 6% of a. This can be written as 0.06a = 8. Solving for a, we get a = 8 / 0.06 = 133.33.
+
+Next, we know that a certain percentage of b is 6. Let this percentage be x%. This can be written as (x/100) * b = 6. We need to find x.
+
+Since c = b / a, we can express b in terms of a and c: b = a * c. Substituting a = 133.33, we get b = 133.33 * c.
+
+Substituting b into the equation (x/100) * b = 6, we get (x/100) * (133.33 * c) = 6. Simplifying, we get (x/100) * 133.33 = 6 / c.
+
+Solving for x, we get x = (6 / c) * (100 / 133.33). Since c = b / a, and we don't have a specific value for c, we can't simplify further without additional information. However, we can express x in terms of c.
+
+Thus, the value of the percentage of b that gives 6 is \boxed{\frac{600}{c}}.",False,,orca_math
+nm-5134,0,"First, calculate each term individually:
+
+1. $\sqrt{2}$ remains as is.
+2. $|\sqrt[3]{-27}| = |-3| = 3$.
+3. $\sqrt{9} = 3$, so $2\sqrt{9} = 2 \cdot 3 = 6$.
+4. $\sqrt{2}(\sqrt{2} - 1) = \sqrt{2} \cdot \sqrt{2} - \sqrt{2} = 2 - \sqrt{2}$.
+
+Now, sum all the terms:
+
+$\sqrt{2} + 3 + 6 + (2 - \sqrt{2})$.
+
+Combine like terms:
+
+$\sqrt{2} - \sqrt{2} + 3 + 6 + 2 = 0 + 3 + 6 + 2 = 11$.
+
+The final answer is $\boxed{11}$.",True,,cn_k12
+nm-5040,0,"First, simplify the expression: $(4+\frac{4+x^2}{x})÷\frac{x+2}{x}$.
+
+Rewrite the division as multiplication by the reciprocal: $(4+\frac{4+x^2}{x}) \cdot \frac{x}{x+2}$.
+
+Combine the terms in the numerator: $(4x + 4 + x^2) \cdot \frac{x}{x+2}$.
+
+Factor out $x$ from the numerator: $(x^2 + 4x + 4) \cdot \frac{x}{x+2}$.
+
+Notice that $x^2 + 4x + 4$ is a perfect square: $(x+2)^2$.
+
+So, the expression becomes: $(x+2)^2 \cdot \frac{x}{x+2}$.
+
+Cancel out the common factor $(x+2)$: $x(x+2)$.
+
+Now, substitute $x=1$: $1(1+2) = 1 \cdot 3 = 3$.
+
+The final answer is $\boxed{3}$.",True,,cn_k12
+nm-5051,0,"Start with the total number of shirts: 49.
+Subtract the number of shirts sold: 49 - 21.
+The result is: 28.
+So, the number of shirts left in the store is \boxed{28}.",True,,orca_math
+nm-5070,0,"First, use the simple interest formula: Simple Interest (SI) = Principal (P) * Rate (R) * Time (T) / 100.
+
+Given:
+SI = 144
+R = 4.5%
+T = 4 years
+
+Rearrange the formula to solve for P: P = SI * 100 / (R * T).
+
+Substitute the given values: P = 144 * 100 / (4.5 * 4).
+
+Calculate the denominator: 4.5 * 4 = 18.
+
+Now, divide: 144 * 100 / 18 = 800.
+
+So, the principal amount is \boxed{800}.",True,,orca_math
+nm-5118,0,"First, determine the number of students per bus: 14.0 students.
+Next, find the total number of buses: 2.0 buses.
+Then, multiply the number of students per bus by the number of buses: 14.0 students/bus * 2.0 buses = 28.0 students.
+The total number of seats taken up by the students is \boxed{28.0}.",True,,orca_math
+nm-5119,0,"First, calculate the area of the larger cake: 21"" x 21"" = 441 square inches.
+
+Next, calculate the area of one smaller piece: 3"" x 3"" = 9 square inches.
+
+Then, divide the area of the larger cake by the area of one smaller piece: 441 / 9 = 49.
+
+Therefore, the maximum number of pieces is \boxed{49}.",True,,orca_math
+nm-5151,0,"First, let the radius of the medium pizza be \( r \).
+
+The radius of the large pizza is \( 1.6r \).
+
+The area of a circle is given by \( \pi r^2 \).
+
+The area of the medium pizza is \( \pi r^2 \).
+
+The area of the large pizza is \( \pi (1.6r)^2 = \pi (2.56r^2) = 2.56 \pi r^2 \).
+
+The increase in area is \( 2.56 \pi r^2 - \pi r^2 = 1.56 \pi r^2 \).
+
+The percent increase in area is \( \frac{1.56 \pi r^2}{\pi r^2} \times 100 = 156\% \).
+
+\boxed{156\%}",True,,orca_math
+nm-5054,0,"Let's denote the number of quarters as Q and the number of dimes as D.
+
+1. We know the total number of coins is 100:
+   Q + D = 100
+
+2. We also know the total value of the coins is $19.75. Since each quarter is worth $0.25 and each dime is worth $0.10:
+   0.25Q + 0.10D = 19.75
+
+3. From the first equation, we can express Q in terms of D:
+   Q = 100 - D
+
+4. Substitute Q in the second equation:
+   0.25(100 - D) + 0.10D = 19.75
+
+5. Simplify the equation:
+   25 - 0.25D + 0.10D = 19.75
+
+6. Combine like terms:
+   25 - 0.15D = 19.75
+
+7. Solve for D:
+   -0.15D = 19.75 - 25
+   -0.15D = -5.25
+   D = -5.25 / -0.15
+   D = 35
+
+So, there are 35 dimes.
+
+\boxed{35}",True,,orca_math
+nm-5101,0,"First, determine the passing marks. Mike scored 212 marks and fell short by 28 marks, so the passing marks are 212 + 28 = 240.
+
+Next, let the maximum marks be x. Mike needs 30% of x to pass, which is 0.3x. We know this equals 240, so we set up the equation: 0.3x = 240.
+
+Solving for x, we divide both sides by 0.3: x = 240 / 0.3 = 800.
+
+Thus, the maximum marks Mike could have got is \boxed{800}.",True,,orca_math
+nm-5166,0,"First, we express \(a_n\) as a partial fraction: \(a_n = \frac{1}{n(n+1)} = \frac{1}{n} - \frac{1}{n+1}\).
+
+Next, we calculate the first 5 terms:
+\[
+a_1 = \frac{1}{1} - \frac{1}{2} = 1 - \frac{1}{2} = \frac{1}{2}
+\]
+\[
+a_2 = \frac{1}{2} - \frac{1}{3} = \frac{3}{6} - \frac{2}{6} = \frac{1}{6}
+\]
+\[
+a_3 = \frac{1}{3} - \frac{1}{4} = \frac{4}{12} - \frac{3}{12} = \frac{1}{12}
+\]
+\[
+a_4 = \frac{1}{4} - \frac{1}{5} = \frac{5}{20} - \frac{4}{20} = \frac{1}{20}
+\]
+\[
+a_5 = \frac{1}{5} - \frac{1}{6} = \frac{6}{30} - \frac{5}{30} = \frac{1}{30}
+\]
+
+Now, we sum these terms:
+\[
+a_1 + a_2 + a_3 + a_4 + a_5 = \frac{1}{2} + \frac{1}{6} + \frac{1}{12} + \frac{1}{20} + \frac{1}{30}
+\]
+
+To add these fractions, we find a common denominator, which is 60:
+\[
+\frac{1}{2} = \frac{30}{60}, \quad \frac{1}{6} = \frac{10}{60}, \quad \frac{1}{12} = \frac{5}{60}, \quad \frac{1}{20} = \frac{3}{60}, \quad \frac{1}{30} = \frac{2}{60}
+\]
+
+Adding these fractions:
+\[
+\frac{30}{60} + \frac{10}{60} + \frac{5}{60} + \frac{3}{60} + \frac{2}{60} = \frac{30 + 10 + 5 + 3 + 2}{60} = \frac{50}{60} = \frac{5}{6}
+\]
+
+Thus, the sum of the first 5 terms is \(\boxed{\frac{5}{6}}\).",True,,cn_k12
+nm-5015,0,"First, list all possible outcomes of flipping a coin 3 times: HHH, HHT, HTH, HTT, THH, THT, TTH, TTT.
+
+Next, identify the outcomes where tails appear at least twice but not more than 3 times: HHT, HTH, HTT, THH, THT, TTH.
+
+Count the number of favorable outcomes: 6.
+
+Total possible outcomes: 8.
+
+Calculate the probability: 6/8 = 3/4.
+
+Final answer: \boxed{\frac{3}{4}}.",False,,orca_math
+nm-5095,0,"First, rewrite the given equation \(2x + y + 6 = xy\) as \(xy - 2x - y = 6\). Add 2 to both sides to get \(xy - 2x - y + 2 = 8\). Factor the left side: \((x-1)(y-2) = 8\).
+
+Let \(a = x-1\) and \(b = y-2\). Then \(ab = 8\). We need to minimize \(2x + y\), which translates to minimizing \(2(a+1) + (b+2) = 2a + b + 4\).
+
+Since \(ab = 8\), we can express \(b\) as \(b = \frac{8}{a}\). Substitute \(b\) into the expression to get \(2a + \frac{8}{a} + 4\).
+
+Define \(f(a) = 2a + \frac{8}{a} + 4\). To find the minimum, take the derivative and set it to zero: \(f'(a) = 2 - \frac{8}{a^2} = 0\). Solving for \(a\), we get \(2a^2 = 8\) or \(a^2 = 4\), so \(a = 2\) (since \(a\) is positive).
+
+Substitute \(a = 2\) back into \(b = \frac{8}{a}\) to get \(b = 4\). Thus, \(x = a + 1 = 3\) and \(y = b + 2 = 6\).
+
+Finally, calculate \(2x + y = 2(3) + 6 = 12\).
+
+The minimum value of \(2x + y\) is \(\boxed{12}\).",True,,cn_k12
+nm-5105,0,"To determine the domain of the function \( f(x) = \sqrt{\log_{10}(5 - x^2)} \), we need to ensure that the expression inside the square root is non-negative and that the argument of the logarithm is positive.
+
+1. The argument of the logarithm must be positive: \( 5 - x^2 > 0 \).
+2. Solving \( 5 - x^2 > 0 \) gives \( x^2 < 5 \), which implies \( -\sqrt{5} < x < \sqrt{5} \).
+
+Next, we need to ensure that the logarithm itself is non-negative: \( \log_{10}(5 - x^2) \geq 0 \).
+
+3. Since \( \log_{10}(y) \geq 0 \) when \( y \geq 1 \), we need \( 5 - x^2 \geq 1 \).
+4. Solving \( 5 - x^2 \geq 1 \) gives \( x^2 \leq 4 \), which implies \( -2 \leq x \leq 2 \).
+
+Combining both conditions, we find that \( x \) must satisfy both \( -\sqrt{5} < x < \sqrt{5} \) and \( -2 \leq x \leq 2 \). The intersection of these intervals is \( -2 \leq x \leq 2 \).
+
+Thus, the domain of the function \( f(x) = \sqrt{\log_{10}(5 - x^2)} \) is \( \boxed{[-2, 2]} \).",True,,cn_k12
+nm-5121,0,"Dave had 5 apps left after deleting 18. To find out how many apps he had at the start, we add the 18 deleted apps to the 5 remaining apps.
+
+5 + 18 = 23
+
+So, Dave had 23 apps on his phone at the start.
+
+\boxed{23}",True,,orca_math
+nm-5123,0,"First, calculate the total number of balls: 7 red + 5 blue + 4 green = 16 balls.
+
+Next, find the number of ways to choose 2 red balls from 7 red balls: C(7, 2) = 7! / (2!(7-2)!) = 21 ways.
+
+Then, find the total number of ways to choose 2 balls from 16 balls: C(16, 2) = 16! / (2!(16-2)!) = 120 ways.
+
+Finally, calculate the probability: Probability = Number of favorable outcomes / Total number of outcomes = 21 / 120 = 7 / 40.
+
+So, the probability that both balls picked are red is \boxed{\frac{7}{40}}.",True,,orca_math
+nm-5136,0,"First, calculate Bryan's deposit: 5 * $88 = $440. Then, subtract $40 from $440 to get Bryan's deposit: $440 - $40 = $400. Finally, add Mark's and Bryan's deposits: $88 + $400 = $488. The final answer is \boxed{488}.",True,,orca_math
+nm-5142,0,"First, calculate the speed of A and B.
+
+Speed of A = Distance / Time = 128 meters / 28 seconds ≈ 4.57 meters/second
+
+Speed of B = Distance / Time = 128 meters / 32 seconds = 4 meters/second
+
+Next, determine the time it takes for A to finish the race.
+
+Time for A = Distance / Speed = 128 meters / 4.57 meters/second ≈ 28 seconds
+
+Since B finishes the race in 32 seconds, A beats B by:
+
+32 seconds - 28 seconds = 4 seconds
+
+Therefore, A beats B by \boxed{4} seconds.",False,,orca_math
+nm-5186,0,"Bruce loses 70 eggs and will have 5 eggs left. To find out how many eggs Bruce had initially, we add the 70 eggs he lost to the 5 eggs he has left.
+
+5 + 70 = 75
+
+So, Bruce initially had 75 eggs.
+
+\boxed{75}",True,,orca_math
+nm-5029,0,"To find the zeros of the function \( f(x) = \frac{x-1}{x^2} \), we set the numerator equal to zero: \( x - 1 = 0 \). Solving for \( x \), we get \( x = 1 \). Therefore, the zero of the function is \( \boxed{1} \).
+
+To find the extreme points, we first find the derivative of \( f(x) \). Using the quotient rule, \( f'(x) = \frac{(x^2)(1) - (x-1)(2x)}{x^4} = \frac{x^2 - 2x^2 + 2x}{x^4} = \frac{-x^2 + 2x}{x^4} = \frac{-x + 2}{x^3} \).
+
+Setting the derivative equal to zero to find critical points: \( \frac{-x + 2}{x^3} = 0 \). Solving for \( x \), we get \( -x + 2 = 0 \), so \( x = 2 \).
+
+To determine if this critical point is a maximum or minimum, we can use the second derivative test. The second derivative is \( f''(x) = \frac{d}{dx} \left( \frac{-x + 2}{x^3} \right) = \frac{(-1)(x^3) - (-x + 2)(3x^2)}{x^6} = \frac{-x^3 + 3x^3 - 6x^2}{x^6} = \frac{2x^3 - 6x^2}{x^6} = \frac{2x - 6}{x^4} \).
+
+Evaluating the second derivative at \( x = 2 \): \( f''(2) = \frac{2(2) - 6}{2^4} = \frac{4 - 6}{16} = \frac{-2}{16} = -\frac{1}{8} \). Since \( f''(2) < 0 \), \( x = 2 \) is a local maximum.
+
+The extreme point is \( \boxed{2} \).",True,,cn_k12
+nm-5157,0,"First, determine Jerome's total money: 43 * 2 = 86 dollars.
+
+Next, calculate the amount given to Meg: 8 dollars.
+
+Then, calculate the amount given to Bianca: 8 * 3 = 24 dollars.
+
+Add the amounts given to Meg and Bianca: 8 + 24 = 32 dollars.
+
+Subtract the total amount given from Jerome's total money: 86 - 32 = 54 dollars.
+
+So, Jerome has \boxed{54} dollars left.",True,,orca_math
+nm-5004,0,"First, determine the number of sides \( n \) of the polygon. The formula for the interior angle of a regular \( n \)-sided polygon is:
+
+\[
+\frac{(n-2) \cdot 180^\circ}{n}
+\]
+
+Given that each interior angle is \( 120^\circ \):
+
+\[
+\frac{(n-2) \cdot 180^\circ}{n} = 120^\circ
+\]
+
+Solving for \( n \):
+
+\[
+(n-2) \cdot 180 = 120n
+\]
+
+\[
+180n - 360 = 120n
+\]
+
+\[
+60n = 360
+\]
+
+\[
+n = 6
+\]
+
+So, the polygon is a hexagon. The number of diagonals in an \( n \)-sided polygon is given by:
+
+\[
+\frac{n(n-3)}{2}
+\]
+
+For a hexagon (\( n = 6 \)):
+
+\[
+\frac{6(6-3)}{2} = \frac{6 \cdot 3}{2} = 9
+\]
+
+Thus, the polygon has \(\boxed{9}\) diagonals.",True,,cn_k12
+nm-5039,0,"Let's denote Aaron's current age as \( A \) and Julie's current age as \( J \).
+
+1. Julie is 4 times older than Aaron: \( J = 4A \).
+2. In 10 years, Julie will be twice as old as Aaron: \( J + 10 = 2(A + 10) \).
+
+Substitute \( J = 4A \) into the second equation:
+\[ 4A + 10 = 2(A + 10) \]
+
+Simplify and solve for \( A \):
+\[ 4A + 10 = 2A + 20 \]
+\[ 4A - 2A = 20 - 10 \]
+\[ 2A = 10 \]
+\[ A = 5 \]
+
+Now, find Julie's current age using \( J = 4A \):
+\[ J = 4 \times 5 \]
+\[ J = 20 \]
+
+So, Julie is currently \(\boxed{20}\) years old.",True,,orca_math
+nm-5048,0,"First, we need to find the domain of the function \( y = \sqrt{x-3} + \sqrt{3-x} + 1 \). For the square roots to be defined, both \( x-3 \geq 0 \) and \( 3-x \geq 0 \) must hold true. This gives us \( x \geq 3 \) and \( x \leq 3 \), respectively. Therefore, the only value that satisfies both conditions is \( x = 3 \).
+
+Next, we substitute \( x = 3 \) into the function to find \( y \):
+\[ y = \sqrt{3-3} + \sqrt{3-3} + 1 = 0 + 0 + 1 = 1 \]
+
+Now, we need to find the square root of \( x + y \):
+\[ x + y = 3 + 1 = 4 \]
+\[ \sqrt{x + y} = \sqrt{4} = 2 \]
+
+Thus, the square root of \( x + y \) is \(\boxed{2}\).",False,,cn_k12
+nm-5060,0,"First, identify the four numbers: 1, 3, 7, and 9.
+
+Next, find the greatest difference between any two numbers. Calculate the differences:
+- 9 - 1 = 8
+- 9 - 3 = 6
+- 9 - 7 = 2
+- 7 - 1 = 6
+- 7 - 3 = 4
+- 7 - 1 = 6
+- 3 - 1 = 2
+- 3 - 1 = 2
+
+The greatest difference is 8, which occurs between 9 and 1.
+
+Finally, add the two numbers with the greatest difference: 9 + 1 = 10.
+
+The final answer is \boxed{10}.",True,,orca_math
+nm-5199,0,"To find the first and second terms of the geometric sequence, we start by identifying the common ratio \( r \).
+
+Given:
+- Third term \( a_3 = 12 \)
+- Fourth term \( a_4 = 18 \)
+
+The relationship between consecutive terms in a geometric sequence is given by:
+\[ a_n = a_1 \cdot r^{n-1} \]
+
+For the third term:
+\[ a_3 = a_1 \cdot r^2 = 12 \]
+
+For the fourth term:
+\[ a_4 = a_1 \cdot r^3 = 18 \]
+
+We can divide the equation for the fourth term by the equation for the third term to eliminate \( a_1 \):
+\[ \frac{a_4}{a_3} = \frac{a_1 \cdot r^3}{a_1 \cdot r^2} = r \]
+\[ r = \frac{18}{12} = 1.5 \]
+
+Now, substitute \( r = 1.5 \) back into the equation for the third term:
+\[ a_1 \cdot (1.5)^2 = 12 \]
+\[ a_1 \cdot 2.25 = 12 \]
+\[ a_1 = \frac{12}{2.25} = 5.3333 \]
+
+The first term \( a_1 \) is approximately \( 5.3333 \).
+
+To find the second term \( a_2 \):
+\[ a_2 = a_1 \cdot r = 5.3333 \cdot 1.5 = 8 \]
+
+Thus, the first and second terms of the geometric sequence are:
+\[ \boxed{5.3333 \text{ and } 8} \]",False,,cn_k12
+nm-5094,0,"First, substitute x = 6 / y into the equation x + y = -4:
+
+(6 / y) + y = -4
+
+Multiply through by y to clear the fraction:
+
+6 + y^2 = -4y
+
+Rearrange to form a quadratic equation:
+
+y^2 + 4y + 6 = 0
+
+Solve the quadratic equation using the quadratic formula y = [-b ± sqrt(b^2 - 4ac)] / (2a):
+
+y = [-4 ± sqrt(4^2 - 4 * 1 * 6)] / (2 * 1)
+y = [-4 ± sqrt(16 - 24)] / 2
+y = [-4 ± sqrt(-8)] / 2
+y = [-4 ± 2i√2] / 2
+y = -2 ± i√2
+
+Now, find x using x = 6 / y:
+
+For y = -2 + i√2:
+x = 6 / (-2 + i√2)
+
+For y = -2 - i√2:
+x = 6 / (-2 - i√2)
+
+Simplify x for both cases:
+
+x = 6 / (-2 + i√2) * (-2 - i√2) / (-2 - i√2)
+x = (6 * (-2 - i√2)) / ((-2)^2 - (i√2)^2)
+x = (6 * (-2 - i√2)) / (4 + 2)
+x = (6 * (-2 - i√2)) / 6
+x = -2 - i√2
+
+x = 6 / (-2 - i√2) * (-2 + i√2) / (-2 + i√2)
+x = (6 * (-2 + i√2)) / ((-2)^2 - (i√2)^2)
+x = (6 * (-2 + i√2)) / (4 + 2)
+x = (6 * (-2 + i√2)) / 6
+x = -2 + i√2
+
+Now, calculate x^2 + y^2 for both solutions:
+
+For y = -2 + i√2 and x = -2 - i√2:
+x^2 + y^2 = (-2 - i√2)^2 + (-2 + i√2)^2
+= (4 + 4i√2 - 2) + (4 - 4i√2 - 2)
+= 2 + 4i√2 + 2 - 4i√2
+= 4
+
+For y = -2 - i√2 and x = -2 + i√2:
+x^2 + y^2 = (-2 + i√2)^2 + (-2 - i√2)^2
+= (4 - 4i√2 - 2) + (4 + 4i√2 - 2)
+= 2 - 4i√2 + 2 + 4i√2
+= 4
+
+Thus, the value of x^2 + y^2 is \boxed{4}.",True,,orca_math
+nm-5013,0,"Let the number be \( x \).
+
+1. Calculate 30% of 120: \( 0.30 \times 120 = 36 \).
+2. Set up the equation: \( 0.20x = 36 + 80 \).
+3. Simplify the right side: \( 0.20x = 116 \).
+4. Solve for \( x \): \( x = \frac{116}{0.20} \).
+5. Calculate the value: \( x = 580 \).
+
+The number is \( \boxed{580} \).",True,,orca_math
+nm-5018,0,"First, find the derivative of \( y = e^x + 1 \). The derivative is \( y' = e^x \).
+
+Next, evaluate the derivative at \( x = 0 \):
+\[ y'(0) = e^0 = 1 \]
+
+The slope of the tangent line at \( (0, 2) \) is 1.
+
+Using the point-slope form of the line equation \( y - y_1 = m(x - x_1) \), where \( m \) is the slope and \( (x_1, y_1) \) is the point, we get:
+\[ y - 2 = 1(x - 0) \]
+\[ y - 2 = x \]
+\[ y = x + 2 \]
+
+The equation of the tangent line is \(\boxed{y = x + 2}\).",True,,cn_k12
+nm-5146,0,"First, find the GCD of 187 and 119 using the Euclidean algorithm:
+
+1. 187 ÷ 119 = 1 remainder 68
+2. 119 ÷ 68 = 1 remainder 51
+3. 68 ÷ 51 = 1 remainder 17
+4. 51 ÷ 17 = 3 remainder 0
+
+The GCD is 17.
+
+Next, convert 17 from base 10 to base 5:
+
+1. 17 ÷ 5 = 3 remainder 2
+2. 3 ÷ 5 = 0 remainder 3
+
+Reading the remainders from bottom to top, 17 in base 5 is 32.
+
+\boxed{32}",True,,cn_k12
+nm-5046,0,"To find the domain of the function \( y = \sqrt{2^x - 4} \), we need to determine the values of \( x \) for which the expression inside the square root is non-negative. This means we need to solve the inequality:
+
+\[ 2^x - 4 \geq 0 \]
+
+First, isolate \( 2^x \):
+
+\[ 2^x \geq 4 \]
+
+Next, recognize that \( 4 \) can be written as \( 2^2 \):
+
+\[ 2^x \geq 2^2 \]
+
+Since the bases are the same, we can compare the exponents:
+
+\[ x \geq 2 \]
+
+Thus, the domain of the function is all \( x \) such that \( x \geq 2 \). In interval notation, this is:
+
+\[ [2, \infty) \]
+
+So, the final answer is:
+
+\boxed{[2, \infty)}",True,,cn_k12
+nm-5053,0,"First, recognize that the inequality \( |x-1| < 1 \) means that the distance between \( x \) and 1 is less than 1. This can be rewritten as:
+\[ -1 < x - 1 < 1 \]
+
+Next, add 1 to all parts of the inequality:
+\[ -1 + 1 < x - 1 + 1 < 1 + 1 \]
+\[ 0 < x < 2 \]
+
+Thus, the solution set is:
+\[
+\boxed{(0, 2)}
+\]",True,,cn_k12
+nm-5000,0,"To find the number, we start with the equation:
+
+75 ÷ x = 1500
+
+To solve for x, we multiply both sides by x:
+
+75 = 1500x
+
+Next, we divide both sides by 1500:
+
+x = 75 ÷ 1500
+
+Simplifying the division:
+
+x = 0.05
+
+So, the number is \boxed{0.05}.",True,,orca_math
+nm-5014,0,"Given that the sum of \( a \) and its absolute value is zero, we have:
+
+\[ a + |a| = 0 \]
+
+This implies that \( a \) must be negative because the absolute value of a negative number is positive, and the sum of a negative number and its positive counterpart is zero. Therefore, \( a \) must be a negative number.
+
+Next, we need to find \( a - |2a| \). Since \( a \) is negative, \( 2a \) is also negative, and thus \( |2a| = -2a \). Substituting this into the expression, we get:
+
+\[ a - |2a| = a - (-2a) = a + 2a = 3a \]
+
+Since \( a \) is negative, \( 3a \) is also negative. Therefore, the final answer is:
+
+\[
+\boxed{-3a}
+\]",False,,cn_k12
+nm-5191,0,"First, note that a regular octagon has 8 vertices. The total number of ways to choose 3 vertices from 8 is given by the combination formula \( \binom{8}{3} \):
+
+\[
+\binom{8}{3} = \frac{8!}{3!(8-3)!} = 56
+\]
+
+Next, we need to determine how many of these triangles are right triangles. A right triangle in a regular octagon can be formed by selecting one vertex and two adjacent vertices, or by selecting two vertices that are two apart and the third vertex being the vertex opposite the first two.
+
+1. Selecting one vertex and two adjacent vertices: There are 8 choices for the first vertex, and for each choice, there are 2 adjacent vertices, giving \( 8 \times 2 = 16 \) right triangles.
+2. Selecting two vertices that are two apart and the third vertex being the vertex opposite the first two: There are 8 choices for the first vertex, and for each choice, there is exactly 1 such right triangle, giving \( 8 \) right triangles.
+
+Adding these, we have \( 16 + 8 = 24 \) right triangles.
+
+The probability that a randomly selected triangle is a right triangle is the number of right triangles divided by the total number of triangles:
+
+\[
+\frac{24}{56} = \frac{3}{7}
+\]
+
+Thus, the final answer is:
+
+\[
+\boxed{\frac{3}{7}}
+\]",False,,cn_k12
+nm-5007,0,"To determine where the function \( y = \frac{\ln x}{x} \) is strictly increasing, we need to find where its first derivative is positive.
+
+1. Compute the first derivative \( y' \):
+   \[
+   y = \frac{\ln x}{x}
+   \]
+   Using the quotient rule, \( \left( \frac{u}{v} \right)' = \frac{u'v - uv'}{v^2} \), where \( u = \ln x \) and \( v = x \):
+   \[
+   u' = \frac{1}{x}, \quad v' = 1
+   \]
+   \[
+   y' = \frac{\left( \frac{1}{x} \right) x - (\ln x) \cdot 1}{x^2} = \frac{1 - \ln x}{x^2}
+   \]
+
+2. Set the first derivative greater than zero:
+   \[
+   \frac{1 - \ln x}{x^2} > 0
+   \]
+
+3. Since \( x^2 > 0 \) for all \( x > 0 \), the inequality simplifies to:
+   \[
+   1 - \ln x > 0
+   \]
+
+4. Solve the inequality:
+   \[
+   1 > \ln x
+   \]
+   \[
+   e^1 > x
+   \]
+   \[
+   x < e
+   \]
+
+5. The function is strictly increasing on the interval \( (0, e) \).
+
+Thus, the interval where the function \( y = \frac{\ln x}{x} \) is strictly increasing is \( \boxed{(0, e)} \).",True,,cn_k12
+nm-5052,0,"First, expand the equation: $(x-3)^2 = 4$ becomes $x^2 - 6x + 9 = 4$.
+
+Next, subtract 4 from both sides: $x^2 - 6x + 9 - 4 = 0$.
+
+Simplify: $x^2 - 6x + 5 = 0$.
+
+The final answer is $\boxed{x^2 - 6x + 5 = 0}$.",True,,cn_k12
+nm-5131,0,"Let the cost price (CP) be 4x and the selling price (SP) be 5x.
+
+Profit = SP - CP = 5x - 4x = x
+
+Profit percent = (Profit / CP) * 100 = (x / 4x) * 100 = 25%
+
+\boxed{25\%}",True,,orca_math
+nm-5055,0,"Let the side length of the first square be \( a \). Then, the diagonal of the first square is \( a\sqrt{2} \).
+
+The side length of the second square, which has a diagonal twice that of the first square, is \( a\sqrt{2} \times 2 = 2a\sqrt{2} \).
+
+The perimeter of the first square is \( 4a \).
+
+The perimeter of the second square is \( 4 \times 2a\sqrt{2} = 8a\sqrt{2} \).
+
+The ratio of the perimeters is:
+\[
+\frac{4a}{8a\sqrt{2}} = \frac{1}{2\sqrt{2}} = \frac{\sqrt{2}}{4}
+\]
+
+Thus, the ratio between the perimeters of the two squares is \(\boxed{\frac{\sqrt{2}}{4}}\).",False,,orca_math
+nm-5087,0,"To convert the decimal number 50 to a ternary (base-3) number, follow these steps:
+
+1. Divide 50 by 3, which gives a quotient of 16 and a remainder of 2.
+2. Divide 16 by 3, which gives a quotient of 5 and a remainder of 1.
+3. Divide 5 by 3, which gives a quotient of 1 and a remainder of 2.
+4. Divide 1 by 3, which gives a quotient of 0 and a remainder of 1.
+
+Reading the remainders from bottom to top, the ternary representation of 50 is 1212.
+
+\boxed{1212}",False,,cn_k12
+nm-5163,0,"First, we start with the inequality \( |x-1| < 2 \).
+
+1. Recall that \( |x-1| < 2 \) means \( -2 < x-1 < 2 \).
+2. Add 1 to all parts of the inequality: \( -2 + 1 < x < 2 + 1 \).
+3. Simplify: \( -1 < x < 3 \).
+
+Thus, the solution set is \( \boxed{(-1, 3)} \).",True,,cn_k12

@@ -1,0 +1,67 @@
+seed: 42
+student: Qwen/Qwen3-1.7B-Base
+pilot_student: Qwen/Qwen3-0.6B-Base
+teachers:
+  t1:
+    model: Qwen/Qwen3-4B
+    quantization: null
+  t2:
+    model: microsoft/Phi-4-mini-instruct
+    quantization: null
+  t3:
+    model: HuggingFaceTB/SmolLM3-3B
+    quantization: null
+backup_teacher:
+  model: allenai/Olmo-3-7B-Instruct
+  quantization: bitsandbytes
+data:
+  numina: AI-MO/NuminaMath-1.5
+  smallmath: MathArena/smallmath
+  sources:
+    cn_k12: 0.5
+    orca_math: 0.5
+  max_answer_len: 30
+  max_problem_len: 500
+  n_train: 5000
+  n_val: 200
+  n_test: 500
+  min_pool: 2000
+gen:
+  n_best: 4
+  n_other: 1
+  n_used: 3
+  temperature: 0.7
+  top_p: 0.95
+  max_tokens: 640
+  batch_size: 32
+  quorum: 0.95
+  hours_budget: 9.0
+eval:
+  max_tokens: 768
+  batch_size: 32
+  batch_size_fewshot: 8
+  n_fewshot: 4
+  splits:
+  - test
+sft:
+  lora_r: 64
+  lora_alpha: 128
+  lora_dropout: 0.05
+  lr: 0.0001
+  epochs: 2
+  per_device_bs: 4
+  grad_accum: 8
+  max_length: 2048
+opd:
+  steps: 100
+  prompts_per_step: 32
+  gen_chunk: 16
+  max_new_tokens: 640
+  temperature: 1.0
+  lr: 0.0001
+  grad_clip: 1.0
+  save_every: 50
+pilot:
+  n_teacher_check: 200
+  n_sft: 800
+  max_teacher_gap: 10.0

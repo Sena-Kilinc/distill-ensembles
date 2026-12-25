@@ -1,0 +1,19 @@
+{
+  "pilot_teacher_t1": 0.104,
+  "pilot_teacher_t2": 0.082,
+  "pilot_teacher_t3": 0.09,
+  "pilot_generation": 0.373,
+  "eval_val": 1.629,
+  "sft_pilot_sft": 0.067,
+  "generation_t2": 2.058,
+  "generation_t3": 2.007,
+  "generation_t1": 5.264,
+  "sft_s1": 0.232,
+  "sft_s2": 0.261,
+  "sft_s3": 1.931,
+  "sft_best": 0.821,
+  "sft_mix": 6.767,
+  "eval_pool": 3.685,
+  "opd": 8.15,
+  "eval_test": 3.208
+}

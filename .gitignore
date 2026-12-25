@@ -1,0 +1,14 @@
+# Notebook'un ürettiği büyük dosyalar (notebook bunları yeniden oluşturur)
+data/
+generations/
+models/
+results/preds/
+eski_deneme_1/
+eski_deneme_2/
+*.part
+
+# Ortam ve geçici dosyalar
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
