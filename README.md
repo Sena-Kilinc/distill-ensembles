@@ -54,7 +54,7 @@ VS Code'da notebook kernel'i olarak `.venv`'i seç. Veri setleri ve modeller her
 | 8. OPD (ilk yapılandırma) | Assistant'ların havuzu çözmesi, 100 adım eğitim, checkpoint seçimi | 11,8 saat |
 | 9. Değerlendirme | 7 model, 500 test sorusu | 3,2 saat |
 | 10. Analiz | Tablolar, istatistik testleri, şekil | birkaç dakika |
-| 11. OPD (son yapılandırma) | Qwen3-4B (4-bit) ve assistant'lar hedefte, 378 zor soru, 120 adım; doğrulama ve test. 11.5, `main_table.csv` ve `claims.csv`'yi bu modelle yeniden yazar | 4,0 saat |
+| 11. OPD (son yapılandırma) | Qwen3-4B (4-bit) ve assistant'lar hedefte, 378 zor soru, 120 adım; doğrulama ve test. 11.5, `main_table.csv`, `claims.csv` ve `test_accuracy.png`'yi bu modelle yeniden yazar | 4,0 saat |
 
 Bölüm 8 ile 10 arasındaki doğrulama değerlendirmeleri (toplam 1,6 saat) bölümlere dağılmış durumda; bütün çalıştırma yaklaşık 41 saat sürdü. Her bölüm sonuçlarını diske yazar. Notebook yarıda kalırsa baştan çalıştırman yeterli: notebook biten adımları atlar, yarım kalan üretime kaldığı yerden devam eder (OPD eğitimi hariç).
 
