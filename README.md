@@ -1,6 +1,6 @@
 # Distill Ensembles
 
-Kolektif Öğrenme 2026/1 dönem projesi (Proje 3), Yıldız Teknik Üniversitesi, Bilgisayar Mühendisliği.
+Kolektif Öğrenme dönem final projesi (Proje 3), Yıldız Teknik Üniversitesi, Bilgisayar Mühendisliği.
 
 Üç açık kaynak teacher modelin (Qwen3-4B, Phi-4-mini-instruct, SmolLM3-3B) matematik çözümleriyle Qwen3-1.7B-Base student modelini LoRA ile eğittim. Her teacher'dan ayrı bir student (S1, S2, S3), en iyi teacher'ın soru başına üç çözümünden bir student (BEST) ve üç teacher'ın birer çözümünden bir student (MIX) elde ettim. MIX'i, en iyi teacher Qwen3-4B ile S1, S2, S3 assistant'larını hedef alan on-policy distillation (OPD) ile geliştirdim; S1, S2 ve S3'ü ayrıca majority vote (MV_S) ile birleştirdim. Yöntemin ve sonuçların ayrıntısı raporda: [`report/Distill_Ensembles_IEEE.pdf`](report/Distill_Ensembles_IEEE.pdf).
 
