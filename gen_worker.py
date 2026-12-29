@@ -16,8 +16,8 @@ ap.add_argument("--n", type=int, default=1)
 ap.add_argument("--temperature", type=float, default=0.0)
 ap.add_argument("--top_p", type=float, default=1.0)
 ap.add_argument("--max_tokens", type=int, default=1024)
-ap.add_argument("--batch_size", type=int, default=32)     # aynı anda üretilen çözüm (dizi) sayısı
-ap.add_argument("--quorum", type=float, default=1.0)     # 0.95: grubun %95'i bitince kalanlar kesilir
+ap.add_argument("--batch_size", type=int, default=32)     # aynı anda ürettiği çözüm (dizi) sayısı
+ap.add_argument("--quorum", type=float, default=1.0)     # 0.95: grubun %95'i bitince kalanları keser
 ap.add_argument("--seed", type=int, default=42)
 a = ap.parse_args()
 torch.manual_seed(a.seed)
@@ -95,7 +95,7 @@ def run(out_path):
         done = {json.loads(l)["qid"] for l in open(part, encoding="utf-8") if l.strip()}
     todo = sorted([q for q in prompts if q not in done], key=lambda q: -lengths[q])   # uzunlar önce: bellek sorunu erken çıksın
     print(f"{len(done)} soru daha önce bitmiş, {len(todo)} soru kaldı.", flush=True)
-    bs, i, t0, made = a.batch_size, 0, time.time(), 0        # bs: aynı anda üretilen dizi sayısı
+    bs, i, t0, made = a.batch_size, 0, time.time(), 0        # bs: aynı anda ürettiği dizi sayısı
     with open(part, "a", encoding="utf-8") as f:
         while i < len(todo):
             batch = todo[i:i + max(1, bs // a.n)]                # soru sayısı = dizi sayısı / soru başına çözüm

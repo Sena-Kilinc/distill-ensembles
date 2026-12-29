@@ -1,0 +1,11 @@
+{
+  "opd2_checkpoint": "opd2_step100",
+  "val_acc": {
+    "opd2_step20": 62.0,
+    "opd2_step40": 63.0,
+    "opd2_step60": 63.0,
+    "opd2_step80": 65.5,
+    "opd2_step100": 66.0,
+    "opd2_step120": 65.0
+  }
+}

@@ -7,6 +7,9 @@ eski_deneme_1/
 eski_deneme_2/
 *.part
 
+# Teslim dosyaları (sunum ve YZ kullanım belgeleri); repoya gitmez
+teslim/
+
 # Ortam ve geçici dosyalar
 .venv/
 .ipynb_checkpoints/
