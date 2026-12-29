@@ -7,8 +7,9 @@ eski_deneme_1/
 eski_deneme_2/
 *.part
 
-# Teslim dosyaları (sunum ve YZ kullanım belgeleri); repoya gitmez
+# Teslim dosyaları (sunum, YZ kullanım belgeleri ve raporun LaTeX kaynağı); repoya gitmez
 teslim/
+report/*.zip
 
 # Ortam ve geçici dosyalar
 .venv/

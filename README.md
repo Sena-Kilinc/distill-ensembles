@@ -75,7 +75,7 @@ results/                  tablolar, şekil, süreler ve puanlı tahminler
   opd2_choice.json        son OPD yapılandırmasının checkpoint seçimi
   opd2_compare.csv        son OPD'nin S2, MIX, ilk OPD ve base ile karşılaştırması
   graded/                 her modelin puanlı tahminleri
-report/                   IEEE formatında rapor ve LaTeX kaynağı
+report/                   IEEE formatında rapor (PDF)
 ```
 
 Notebook çalışırken `data/`, `generations/` ve `models/` klasörlerini de oluşturur. Bunlar büyük olduğu için repoda yok; notebook onları yeniden üretir.
