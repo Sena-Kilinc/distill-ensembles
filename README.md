@@ -1,36 +1,59 @@
-# Distill Ensembles
+# distill-ensembles
 
-Kolektif Öğrenme dönem final projesi (Proje 3), Yıldız Teknik Üniversitesi, Bilgisayar Mühendisliği.
+Can several small teachers, or an ensemble of the students trained from them, beat a single distilled student at math problems?
 
-Üç açık kaynak teacher modelin (Qwen3-4B, Phi-4-mini-instruct, SmolLM3-3B) matematik çözümleriyle Qwen3-1.7B-Base student modelini LoRA ile eğittim. Her teacher'dan ayrı bir student (S1, S2, S3), en iyi teacher'ın soru başına üç çözümünden bir student (BEST) ve üç teacher'ın birer çözümünden bir student (MIX) elde ettim. MIX'i, en iyi teacher Qwen3-4B ile S1, S2, S3 assistant'larını hedef alan on-policy distillation (OPD) ile geliştirdim; S1, S2 ve S3'ü ayrıca majority vote (MV_S) ile birleştirdim. Yöntemin ve sonuçların ayrıntısı raporda: [`report/Distill_Ensembles_IEEE.pdf`](report/Distill_Ensembles_IEEE.pdf).
+I trained Qwen3-1.7B-Base with LoRA on solutions written by three open teachers: Qwen3-4B, Phi-4-mini-instruct and SmolLM3-3B. Each teacher gave one student (S1, S2, S3). I also trained a student on three solutions per question from the best teacher (BEST) and one on a single solution from each teacher (MIX). MIX was then improved with on-policy distillation (OPD), where Qwen3-4B and the assistants S1, S2 and S3 form the target. MV_S is a majority vote of S1, S2 and S3.
 
-## Sonuçlar
+## Results
 
-NuminaMath-1.5'ten ayırdığım 500 soruluk test kümesinde doğruluk (%):
+Accuracy (%) on 500 test questions that I held out from NuminaMath-1.5:
 
-| Model | Test | %95 GA | cn_k12 | orca_math |
+| Model | Test | 95% CI | cn_k12 | orca_math |
 |---|---|---|---|---|
-| base (4 örnekle) | 50,2 | 45,8 ile 54,6 | 40,1 | 61,9 |
-| S1 (Qwen3-4B) | 58,6 | 54,2 ile 62,8 | 53,2 | 64,9 |
-| S2 (Phi-4-mini) | 60,8 | 56,4 ile 65,0 | 53,9 | 68,8 |
-| S3 (SmolLM3) | 58,6 | 54,2 ile 62,8 | 50,9 | 67,5 |
-| BEST | 60,4 | 56,0 ile 64,6 | 56,5 | 64,9 |
-| MIX | 61,6 | 57,2 ile 66,0 | 56,9 | 67,1 |
-| OPD (100. adım) | 62,6 | 58,4 ile 66,8 | 58,4 | 67,5 |
-| MV_S | 62,8 | 58,6 ile 67,0 | 56,9 | 69,7 |
+| base (4-shot) | 50.2 | 45.8 to 54.6 | 40.1 | 61.9 |
+| S1 (Qwen3-4B) | 58.6 | 54.2 to 62.8 | 53.2 | 64.9 |
+| S2 (Phi-4-mini) | 60.8 | 56.4 to 65.0 | 53.9 | 68.8 |
+| S3 (SmolLM3) | 58.6 | 54.2 to 62.8 | 50.9 | 67.5 |
+| BEST | 60.4 | 56.0 to 64.6 | 56.5 | 64.9 |
+| MIX | 61.6 | 57.2 to 66.0 | 56.9 | 67.1 |
+| OPD (step 100) | 62.6 | 58.4 to 66.8 | 58.4 | 67.5 |
+| MV_S | 62.8 | 58.6 to 67.0 | 56.9 | 69.7 |
 
-- **H1** (her model base'i geçer): destekliyorum. Altı modelin hepsi base'i 8,4 ile 12,4 puan geçti; farkların hepsi Holm düzeltmesinden sonra da anlamlı.
-- **H2** (MV_S her student'tan iyi): kısmen destekliyorum. MV_S, S1 ve S3'ü anlamlı biçimde geçti (+4,2); S2'ye karşı farkı (+2,0) anlamlı değil.
-- **H3** (OPD en iyi student'tan iyi): desteklemiyorum. OPD en yüksek doğruluklu tek model, ama S2'ye karşı +1,8 puanlık farkı anlamlı değil.
-- BEST ile MIX arasında anlamlı fark yok.
+![Test accuracy](results/test_accuracy.png)
 
-Ayrıntılı tablolar `results/main_table.csv` ve `results/claims.csv` dosyalarında. OPD'nin ilk yapılandırması (hedefte yalnız assistant'lar, learning rate 1e-4) testte %61,0'da kalmıştı; Bölüm 8 bu yapılandırmayı, Bölüm 11 tablodaki son yapılandırmayı çalıştırır.
+I had three hypotheses:
 
-## Kurulum
+1. Every model beats the base model. Supported: the gains are 8.4 to 12.4 points and stay significant after Holm's correction.
+2. The majority vote beats every single student. Partly supported: it is significantly better than S1 and S3 (+4.2), but the difference to S2 (+2.0) is not significant.
+3. OPD beats the best student. Not supported: OPD is the most accurate single model, but it is only 1.8 points above S2 and that is not significant.
 
-Bütün işi tek bir dizüstü bilgisayarda yaptım: NVIDIA RTX 5080 Laptop GPU (16 GB), Windows, Python sanal ortamı uv ile. Bütün üretimi Hugging Face transformers ile yaptım.
+BEST and MIX do not differ significantly, so I could not show a benefit from mixing teachers over sampling the best one three times.
 
-```
+The first OPD configuration (only the assistants in the target, learning rate 1e-4) stopped at 61.0%. The notebook keeps both: Section 8 runs the first configuration and Section 11 the one in the table.
+
+The full report is in [`report/Distill_Ensembles_IEEE.pdf`](report/Distill_Ensembles_IEEE.pdf) (in Turkish).
+
+## Repository
+
+| Path | Contents |
+|---|---|
+| `distill_ensembles.ipynb` | All the code, saved with its outputs |
+| `gen_worker.py` | Generation script; the notebook writes this file again |
+| `config.yaml` | Settings of the final run |
+| `results/main_table.csv` | Accuracy of every model |
+| `results/claims.csv` | Hypothesis tests: difference, 95% CI, McNemar, Holm |
+| `results/opd_log.csv`, `results/opd2_log.csv` | Training logs of the two OPD configurations |
+| `results/opd2_choice.json`, `results/opd2_compare.csv` | Checkpoint choice and comparisons of the final OPD model |
+| `results/timings.json` | Time per stage |
+| `results/graded/` | Graded predictions of every model |
+
+The notebook also creates `data/`, `generations/` and `models/`. They are large, so they are not in the repo.
+
+## Setup
+
+I ran everything on one laptop: NVIDIA RTX 5080 Laptop GPU (16 GB), Windows, Python environment managed with uv.
+
+```powershell
 git clone https://github.com/Sena-Kilinc/distill-ensembles.git
 cd distill-ensembles
 uv venv
@@ -39,54 +62,38 @@ uv pip install torch --index-url https://download.pytorch.org/whl/cu128
 uv pip install -r requirements.txt
 ```
 
-VS Code'da notebook kernel'i olarak `.venv`'i seç. Veri setleri ve modeller herkese açık, Hugging Face'e giriş yapmak gerekmiyor.
+The datasets and models are public, so no Hugging Face login is needed.
 
-## Çalıştırma
+## Running
 
-`distill_ensembles.ipynb` notebook'unu yukarıdan aşağıya çalıştır. Bütün ayarlar Bölüm 1'deki `CFG` sözlüğünde; notebook bunları `config.yaml` dosyasına da yazar.
+Open `distill_ensembles.ipynb`, pick the `.venv` kernel and run it from top to bottom. All settings are in the `CFG` dictionary in Section 1.
 
-| Bölüm | Ne yapar | Son çalıştırmada süre (RTX 5080 Laptop) |
+| Section | What it does | Time in the final run |
 |---|---|---|
-| 4. Veri | NuminaMath-1.5'ten soruları seçer ve böler | birkaç dakika |
-| 5. Pilot | Teacher'ları ve 0.6B ile SFT'yi küçük ölçekte dener, soru sayısını süre bütçesine göre seçer | 0,7 saat |
-| 6. Teacher çözümleri | İki aşamalı üretim ve ortak havuz | 9,3 saat |
-| 7. SFT | S1, S2, S3, BEST, MIX | 10,0 saat |
-| 8. OPD (ilk yapılandırma) | Assistant'ların havuzu çözmesi, 100 adım eğitim, checkpoint seçimi | 11,8 saat |
-| 9. Değerlendirme | 7 model, 500 test sorusu | 3,2 saat |
-| 10. Analiz | Tablolar, istatistik testleri, şekil | birkaç dakika |
-| 11. OPD (son yapılandırma) | Qwen3-4B (4-bit) ve assistant'lar hedefte, 378 zor soru, 120 adım; doğrulama ve test. 11.5, `main_table.csv`, `claims.csv` ve `test_accuracy.png`'yi bu modelle yeniden yazar | 4,0 saat |
+| 4. Data | Selects and splits the questions | a few minutes |
+| 5. Pilot | Tries the teachers and SFT with a 0.6B model on a small scale, then picks the number of questions for the time budget | 0.7 h |
+| 6. Teacher solutions | Two-stage generation and the shared pool | 9.3 h |
+| 7. SFT | S1, S2, S3, BEST, MIX | 10.0 h |
+| 8. OPD, first configuration | The assistants solve the pool, 100 training steps, checkpoint choice | 11.8 h |
+| 9. Evaluation | 7 models on 500 test questions | 3.2 h |
+| 10. Analysis | Tables, tests, figure | a few minutes |
+| 11. OPD, final configuration | Qwen3-4B (4-bit) and the assistants as the target, 378 hard questions, 120 steps; rewrites the main table, the tests and the figure | 4.0 h |
 
-Bölüm 8 ile 10 arasındaki doğrulama değerlendirmeleri (toplam 1,6 saat) bölümlere dağılmış durumda; bütün çalıştırma yaklaşık 41 saat sürdü. Her bölüm sonuçlarını diske yazar. Notebook yarıda kalırsa baştan çalıştırman yeterli: notebook biten adımları atlar, yarım kalan üretime kaldığı yerden devam eder (OPD eğitimi hariç).
+With the validation runs in Sections 8 to 10 (1.6 h), the whole run took about 41 hours. Each section saves its results. If the notebook is interrupted, run it again from the start: it skips finished steps and continues a half-finished generation. OPD training is the exception and starts over.
 
-## Klasörler
+## Limitations
 
-```
-distill_ensembles.ipynb   bütün kod (tek notebook)
-gen_worker.py             notebook'un yazdığı üretim betiği (notebook yeniden yazar)
-config.yaml               son çalıştırmanın ayarları
-requirements.txt          paketler
-results/                  tablolar, şekil, süreler ve puanlı tahminler
-  main_table.csv          model doğrulukları
-  claims.csv              hipotez testleri (fark, %95 GA, McNemar, Holm)
-  test_accuracy.png       test doğruluğu grafiği
-  timings.json            aşama süreleri
-  opd_log.csv             ilk OPD yapılandırmasının eğitim kaydı (KL, çözüm uzunluğu)
-  opd2_log.csv            son OPD yapılandırmasının eğitim kaydı (Şekil 4)
-  opd2_choice.json        son OPD yapılandırmasının checkpoint seçimi
-  opd2_compare.csv        son OPD'nin S2, MIX, ilk OPD ve base ile karşılaştırması
-  graded/                 her modelin puanlı tahminleri
-report/                   IEEE formatında rapor (PDF)
-```
+The test set has 500 questions, so differences of two points are within the noise. Each model was trained once, with one seed.
 
-Notebook çalışırken `data/`, `generations/` ve `models/` klasörlerini de oluşturur. Bunlar büyük olduğu için repoda yok; notebook onları yeniden üretir.
+## Data and models
 
-## Veri ve modeller
-
-| | Kaynak | Lisans |
+| Role | Source | Licence |
 |---|---|---|
-| Veri | [AI-MO/NuminaMath-1.5](https://huggingface.co/datasets/AI-MO/NuminaMath-1.5) (cn_k12 ve orca_math) | Apache-2.0 |
-| Leakage kontrolü | [MathArena/smallmath](https://huggingface.co/datasets/MathArena/smallmath) | CC BY-NC-SA 4.0 |
+| Data | [AI-MO/NuminaMath-1.5](https://huggingface.co/datasets/AI-MO/NuminaMath-1.5) (cn_k12 and orca_math) | Apache-2.0 |
+| Leakage check | [MathArena/smallmath](https://huggingface.co/datasets/MathArena/smallmath) | CC BY-NC-SA 4.0 |
 | Student | [Qwen/Qwen3-1.7B-Base](https://huggingface.co/Qwen/Qwen3-1.7B-Base) | Apache-2.0 |
 | Teacher | [Qwen/Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B) | Apache-2.0 |
 | Teacher | [microsoft/Phi-4-mini-instruct](https://huggingface.co/microsoft/Phi-4-mini-instruct) | MIT |
 | Teacher | [HuggingFaceTB/SmolLM3-3B](https://huggingface.co/HuggingFaceTB/SmolLM3-3B) | Apache-2.0 |
+
+I did this as the final project of the Ensemble Learning course at Yıldız Technical University. The code is under the [MIT licence](LICENSE).

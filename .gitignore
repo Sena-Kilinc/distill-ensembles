@@ -1,18 +1,18 @@
-# Notebook'un ürettiği büyük dosyalar (notebook bunları yeniden oluşturur)
+# Large files written by the notebook (running it recreates them)
 data/
 generations/
 models/
 results/preds/
-eski_deneme_1/
-eski_deneme_2/
 *.part
 
-# Teslim dosyaları (sunum, YZ kullanım belgeleri ve raporun LaTeX kaynağı); repoya gitmez
-teslim/
-report/*.zip
-
-# Ortam ve geçici dosyalar
+# Environment and temporary files
 .venv/
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+
+# Local only
+eski_deneme_1/
+eski_deneme_2/
+teslim/
+report/*.zip

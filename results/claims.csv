@@ -1,4 +1,4 @@
-iddia,küme,a,b,fark,ga_alt,ga_ust,p,p_holm,destekleniyor
+hypothesis,split,a,b,diff,ci_low,ci_high,p,p_holm,supported
 1,test,s1,base,8.4,4.0,12.8,0.0003,0.0023,True
 1,test,s2,base,10.6,6.4,15.0,0.0,0.0,True
 1,test,s3,base,8.4,4.0,12.8,0.0003,0.0023,True
@@ -9,4 +9,4 @@ iddia,küme,a,b,fark,ga_alt,ga_ust,p,p_holm,destekleniyor
 2,test,mv_s,s2,2.0,-1.6,5.6,0.3261,0.9783,False
 2,test,mv_s,s3,4.2,1.2,7.2,0.0092,0.0369,True
 3,test,opd,s2,1.8,-1.8,5.4,0.3964,0.9783,False
-gözlem,test,best,mix,-1.2,-4.8,2.4,0.5854,0.9783,False
+observation,test,best,mix,-1.2,-4.8,2.4,0.5854,0.9783,False

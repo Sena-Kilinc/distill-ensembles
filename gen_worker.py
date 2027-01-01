@@ -1,5 +1,5 @@
-# Hugging Face transformers ile toplu üretim. Ayrı bir süreçte çalışır; bitince GPU belleği tamamen boşalır.
-# Yarıda kalırsa (kapanma, hata) aynı komutu tekrar çalıştır: kaldığı yerden devam eder.
+# Batch generation with Hugging Face transformers. Runs in a separate process, which frees all GPU memory when it ends.
+# If it is interrupted (shutdown, error), run the same command again and it continues where it left off.
 import argparse, json, os, time
 import torch
 from transformers import (AutoTokenizer, AutoModelForCausalLM, BitsAndBytesConfig, GenerationConfig,
@@ -11,18 +11,18 @@ ap.add_argument("--quantization", default=None)          # "bitsandbytes" -> 4-b
 ap.add_argument("--mode", choices=["chat", "completion"], required=True)
 ap.add_argument("--input", required=True)
 ap.add_argument("--output", required=True)
-ap.add_argument("--loras", default=None)                 # "s1=yol,s2=yol"
+ap.add_argument("--loras", default=None)                 # "s1=path,s2=path"
 ap.add_argument("--n", type=int, default=1)
 ap.add_argument("--temperature", type=float, default=0.0)
 ap.add_argument("--top_p", type=float, default=1.0)
 ap.add_argument("--max_tokens", type=int, default=1024)
-ap.add_argument("--batch_size", type=int, default=32)     # aynı anda ürettiği çözüm (dizi) sayısı
-ap.add_argument("--quorum", type=float, default=1.0)     # 0.95: grubun %95'i bitince kalanları keser
+ap.add_argument("--batch_size", type=int, default=32)     # number of solutions (sequences) generated at once
+ap.add_argument("--quorum", type=float, default=1.0)     # 0.95: cut the rest once 95% of the batch is done
 ap.add_argument("--seed", type=int, default=42)
 a = ap.parse_args()
 torch.manual_seed(a.seed)
-# Worker VRAM'in en fazla %85'ini kullanır. Windows, VRAM dolunca hata vermek yerine sistem RAM'ine taşıyor ve
-# üretim kat kat yavaşlıyor; bu sınır taşma yerine bellek hatası verdirir ve batch kendiliğinden küçülür.
+# The worker uses at most 85% of the VRAM. When VRAM is full, Windows moves data to system RAM instead of raising an error and
+# generation becomes many times slower. With this limit it raises an out-of-memory error and the batch shrinks by itself.
 torch.cuda.set_per_process_memory_fraction(0.85)
 STOP = "\nProblem:"
 
@@ -32,7 +32,7 @@ tok.padding_side = "left"
 if tok.pad_token is None:
     tok.pad_token = tok.eos_token
 
-# Bütün modeller (Qwen3, Phi-4-mini, SmolLM3, OLMo-3) transformers'ın içinde var; depodaki özel koda gerek yok.
+# transformers supports all of these models (Qwen3, Phi-4-mini, SmolLM3, OLMo-3), so no custom code from the model repos is needed.
 kw = dict(dtype=torch.bfloat16, device_map="cuda")
 if a.quantization == "bitsandbytes":
     kw["quantization_config"] = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
@@ -40,13 +40,13 @@ if a.quantization == "bitsandbytes":
                                                    bnb_4bit_use_double_quant=True)
 model = AutoModelForCausalLM.from_pretrained(a.model, **kw).eval()
 
-# Üretim ayarlarını her modelde aynı tutmak için modelin kendi varsayılanları yerine açıkça veriyorum.
+# I set the generation options explicitly, so that every model uses the same ones and not its own defaults.
 eos = model.generation_config.eos_token_id or tok.eos_token_id
 EOS_IDS = torch.tensor(eos if isinstance(eos, list) else [eos], device="cuda")
 
 class StopWhenMostDone(StoppingCriteria):
-    # Gruptaki bütün diziler en uzun dizi bitene kadar bekler. Dizilerin %95'i bitince kalan uzun
-    # çözümleri worker keser: bunlar neredeyse hep yanlış, "length" etiketi aldıkları için de eğitime girmez.
+    # Every sequence in a batch waits for the longest one. Once 95% are done, the worker cuts the remaining long
+    # solutions. These are almost always wrong, and their "length" label keeps them out of training.
     def __init__(self, n_seq):
         self.done = torch.zeros(n_seq, dtype=torch.bool, device="cuda")
     def __call__(self, input_ids, scores, **kw):
@@ -79,7 +79,7 @@ def generate(qids):
     new = out[:, enc["input_ids"].shape[1]:]
     texts = tok.batch_decode(new, skip_special_tokens=True)
     n_tok = (new != tok.pad_token_id).sum(dim=1).tolist()
-    ended = torch.isin(new, EOS_IDS).any(dim=1).tolist()     # dizi kendi bitirdi mi (EOS üretti mi)?
+    ended = torch.isin(new, EOS_IDS).any(dim=1).tolist()     # did the sequence end by itself (with EOS)?
     return texts, n_tok, ended
 
 def run(out_path):
@@ -87,18 +87,18 @@ def run(out_path):
     if os.path.exists(out_path):
         have = {json.loads(l)["qid"] for l in open(out_path, encoding="utf-8") if l.strip()}
         if set(prompts) <= have:
-            print("zaten var, atlanıyor:", out_path, flush=True)
+            print("already there, skipping:", out_path, flush=True)
             return
-        os.replace(out_path, part)          # listeye yeni sorular eklenmiş: eksikleri üret
+        os.replace(out_path, part)          # new questions were added to the list: generate the missing ones
     done = set()
     if os.path.exists(part):
         done = {json.loads(l)["qid"] for l in open(part, encoding="utf-8") if l.strip()}
-    todo = sorted([q for q in prompts if q not in done], key=lambda q: -lengths[q])   # uzunlar önce: bellek sorunu erken çıksın
-    print(f"{len(done)} soru daha önce bitmiş, {len(todo)} soru kaldı.", flush=True)
-    bs, i, t0, made = a.batch_size, 0, time.time(), 0        # bs: aynı anda ürettiği dizi sayısı
+    todo = sorted([q for q in prompts if q not in done], key=lambda q: -lengths[q])   # longest first, so that memory problems show up early
+    print(f"{len(done)} questions already done, {len(todo)} left.", flush=True)
+    bs, i, t0, made = a.batch_size, 0, time.time(), 0        # bs: number of sequences generated at once
     with open(part, "a", encoding="utf-8") as f:
         while i < len(todo):
-            batch = todo[i:i + max(1, bs // a.n)]                # soru sayısı = dizi sayısı / soru başına çözüm
+            batch = todo[i:i + max(1, bs // a.n)]                # number of questions = number of sequences / solutions per question
             try:
                 texts, n_tok, ended = generate(batch)
             except torch.cuda.OutOfMemoryError:
@@ -106,7 +106,7 @@ def run(out_path):
                 if bs <= a.n and len(batch) == 1:
                     raise
                 bs = max(1, bs // 2)
-                print("Bellek yetmedi, aynı anda üretilen çözüm sayısı", bs, "yapıldı.", flush=True)
+                print("Out of memory. Solutions generated at once reduced to", bs, "now.", flush=True)
                 continue
             for k, q in enumerate(batch):
                 for j in range(a.n):
@@ -123,10 +123,10 @@ def run(out_path):
             f.flush()
             i += len(batch)
             el = time.time() - t0
-            # Worker uzun soruları önce işlediği için kalan süre tahmini başta karamsardır, zamanla düşer.
-            print(f"{i}/{len(todo)} soru | {made / el:.0f} token/sn | kalan ~{el / i * (len(todo) - i) / 60:.0f} dk", flush=True)
+            # The worker takes long questions first, so the estimate of the remaining time is pessimistic at the start.
+            print(f"{i}/{len(todo)} questions | {made / el:.0f} tokens/s | ~{el / i * (len(todo) - i) / 60:.0f} min left", flush=True)
     os.replace(part, out_path)
-    print("yazıldı:", out_path, flush=True)
+    print("written:", out_path, flush=True)
 
 if a.loras:
     from peft import PeftModel
